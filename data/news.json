@@ -1,89 +1,116 @@
 {
-  "updated": "2026-11-20T20:59:11.046Z",
+  "updated": "2026-11-21T19:59:53.977Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-20",
+        "published": "2026-11-21",
+        "source": "Associated Press",
+        "summary": "President Donald Trump said U.S. companies building AI data centers abroad would face a “tremendous tax,” but offered no details. The proposal comes amid growing domestic debate over the energy and local impacts of data-center construction.",
+        "title": "Trump seeks to penalize US companies that build AI data centers abroad, even as they face backlash",
+        "url": "https://apnews.com/article/trump-ai-data-centers-abroad-tax-2026",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-11-21",
         "source": "Reuters",
-        "summary": "Anthropic shares fell on Friday after their record-setting public debut, reflecting broader weakness in AI and technology stocks. Reuters reported the company raised $93.5 billion after underwriters exercised their option to buy additional shares.",
-        "title": "Anthropic's post-debut stumble delivers reality check for AI trade",
-        "url": "https://www.tri-cityherald.com/news/business/article318170984.html",
+        "summary": "The U.S. has tightened restrictions on Chinese access to advanced AI chips, including computing capacity accessed through overseas data centers. The administration is also considering requiring U.S. companies to disclose their use of Chinese AI models.",
+        "title": "As Trump basks in summit pomp, China’s Xi strengthens his hand",
+        "url": "https://www.reuters.com/3fec1b0a85a0/world/china/trump-basks-summit-pomp-chinas-xi-strengthens-his-hand-2026-11-21",
         "category": "ai",
-        "image": "https://www.mcclatchy-wires.com/public/incoming/dea6xh/picture318170769/alternates/LANDSCAPE_1200/44b7ed78-0433-4302-9ef5-03d933eae4d0"
+        "image": "https://www.reuters.com/resizer/v2/ECJI75GGQVOY3BZZQIFEXOODJ4.jpg?auth=14fc6256a2386fc35f4e883766e2a6fd5ed57a41621a516449eab87fb456adbc&amp;height=1005&amp;width=1920&amp;quality=80&amp;smart=true"
       },
       {
-        "published": "2026-11-20",
-        "source": "Reuters",
-        "summary": "Nvidia reported quarterly revenue of $115.8 billion, up 103% year over year, beating its prior forecast. The result underscores the scale of demand for AI computing infrastructure.",
-        "title": "Nvidia quarterly results and AI chip demand",
-        "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-column-roi-2026-11-20/",
+        "published": "2026-11-21",
+        "source": "Associated Press",
+        "summary": "Anthropic mathematician Levent Alpöge says he used Claude to help produce a proposed proof of the Riemann Hypothesis, encoded in Lean. The claim has not been independently verified, so the result remains unconfirmed.",
+        "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
+        "url": "https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-20",
-        "source": "The New News in AI",
-        "summary": "At its Ignite conference, Microsoft introduced a suite of AI models, including a coding model and a cybersecurity-focused model. The launch expands Microsoft's effort to compete with established AI model providers.",
-        "title": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI",
-        "url": "https://markmcneilly.substack.com/p/the-new-news-in-ai-112026-edition",
+        "published": "2026-11-21",
+        "source": "Associated Press",
+        "summary": "Sen. John Hickenlooper is urging the next Senate Democratic leader to establish a dedicated committee on AI, arguing for a plan to advance responsible regulation early in the next Congress. The proposal reflects a push to make AI oversight a legislative priority.",
+        "title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
+        "url": "https://www.inquirer.com/wires/ap/ap-top-technology-news-902-am-est-20261121.html",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-20",
-        "source": "What Claude Users Should Expect after the IPO",
-        "summary": "OpenAI released GPT-6.2 Astra for demanding professional tasks and GPT-6.2 Sol for everyday use, with both available through its products and API. The report says Astra's API prices are 20% below those of its predecessor.",
-        "title": "What Claude Users Should Expect after the IPO",
-        "url": "https://dcthemedian.substack.com/p/what-claude-users-should-expect-after",
+        "published": "2026-11-21",
+        "source": "AI News Briefing for Saturday",
+        "summary": "OpenAI says its newer safeguards sharply reduced success in internal tests designed to recover protected model reasoning: reported attack success fell from 54% on GPT-6 Astra to 0.2% on GPT-6.2 Astra. The company also says its updated policy prohibits using its models or outputs to prepare training material for competing models.",
+        "title": "OpenAI usage policy bans using its models to train rivals",
+        "url": "https://aibriefs.news/briefing/2026-11-21",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-20",
-        "source": "Morning edition — Friday 20 November 2026",
-        "summary": "A U.S. Senate permitting bill passed 62–33; the report says it would speed energy-project reviews and require data centers to pay for grid upgrades. The measure addresses infrastructure pressures associated with rising electricity demand, including from AI data centers.",
-        "title": "Morning edition — Friday 20 November 2026",
-        "url": "https://luongnv.com/news/reports/2026-11-20-morning.html",
+        "published": "2026-11-21",
+        "source": "NextFish",
+        "summary": "Alibaba CEO Eddie Wu said the company is training its next-generation Qwen models on chips from its in-house semiconductor unit, T-Head. The move highlights efforts by Chinese AI firms to rely more on domestic hardware amid tighter U.S. chip-access controls.",
+        "title": "Alibaba is training its next Qwen model on its own T-Head chips",
+        "url": "https://nextfish.tech/today",
         "category": "ai",
-        "image": ""
+        "image": "https://nextfish.tech/opengraph-image?51ac275c27093dac"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-20",
-        "source": "Google Quantum AI / Science",
-        "summary": "Google researchers reported contextuality experiments on Willow processors, including a 98.3% win rate in a four-qubit magic-square game—above the 88.9% classical limit—and tests on systems up to 105 qubits. The work offers a possible hardware diagnostic; it does not establish a general quantum-computing advantage.",
-        "title": "Google demonstrates quantum contextuality on Willow processors",
-        "url": "https://quantumcomputingreport.com/news/",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-11-20",
-        "source": "Harvard Gazette",
-        "summary": "A Harvard-led collaboration received $12 million from the U.S. Department of Energy for ASQC, a project using AI to tailor quantum error-correction codes and decoders to scientific workloads. The team plans to test the methods on hardware at Harvard, MIT, and QuEra.",
-        "title": "Harvard-led team receives $12 million to advance quantum computing with AI",
-        "url": "https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/",
-        "category": "quantum",
-        "image": "https://news.harvard.edu/wp-content/uploads/2026/11/sophie-and-Muqing-quantum-genesis-1280.jpg"
-      },
-      {
-        "published": "2026-11-20",
+        "published": "2026-11-21",
         "source": "Quantum Computing Report",
-        "summary": "A French National Quantum Strategy-backed consortium led by VIQTHOR received €14 million to develop integrated qubit-control and readout systems using photonic and superconducting interconnects. Its stated targets include demonstrators for 1,000 qubits by 2028 and 10,000 by 2030.",
-        "title": "French strategy backs €14 million Qubit Control 2030 consortium",
-        "url": "https://www.quantumcomputingreport.com/news/",
+        "summary": "Researchers from Harvard, QuEra, Caltech, the University of Maryland and MIT proposed a magic-state factory for quantum LDPC codes. The modeled design reports 10–40× lower space-time overhead than compared approaches; it has not yet been validated on hardware.",
+        "title": "Harvard, MIT and QuEra Cut Magic State Costs Up to 40x With qLDPC Factory",
+        "url": "https://contentbuffer.com/news/harvard-mit-quera-cut-magic-state-costs-up-40x-qldpc-factory-da501f73",
         "category": "quantum",
-        "image": ""
+        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/harvard-mit-quera-cut-magic-state-costs-up-40x-qldpc-factory-da501f73"
       },
       {
-        "published": "2026-11-20",
-        "source": "HUN-REN Wigner Research Centre for Physics",
-        "summary": "The AI4QT Hungarian-German project announced results including Simphony, a noise-aware simulator, and QUASAR, a compiler for star-topology architectures. The consortium also reported benchmarking 12 processors from six manufacturers using new metrics, with Quantinuum’s H2-1 achieving the highest Clifford volume in its tests.",
-        "title": "AI4QT project announces tools and benchmarks for quantum processors",
-        "url": "https://wigner.hu/en/artificial-intelligence-makes-quantum-computers-more-efficient-ai4qt-project-successfully-completed",
+        "published": "2026-11-21",
+        "source": "Quantum Computing Report",
+        "summary": "A University of Innsbruck, ParityQC and QuEra team reported a decoder that uses structure already present in neutral-atom optimization embeddings for error correction. In tests on QuEra’s Aquila hardware, it recovered optimal solutions for some large instances where raw measurements did not yield valid solutions.",
+        "title": "Researchers Embed Error Correction in Neutral-Atom Optimization, Hit 27.5% Threshold",
+        "url": "https://contentbuffer.com/news/researchers-embed-error-correction-neutral-atom-optimization-hit-275-threshold-08ab096b",
         "category": "quantum",
-        "image": "https://wigner.hu/sites/default/files/inline-images/K%C3%A9p4_.png"
+        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/researchers-embed-error-correction-neutral-atom-optimization-hit-275-threshold-08ab096b"
+      },
+      {
+        "published": "2026-11-21",
+        "source": "Quantum Computing Report",
+        "summary": "A Nature study by QuEra, Lawrence Berkeley National Laboratory and university collaborators used neutral-atom arrays of up to 180 atoms to investigate out-of-equilibrium quantum dynamics. The team reported prethermal behavior and a dynamical phase transition in two-dimensional experiments.",
+        "title": "QuEra Computing and Lawrence Berkeley National Lab Observe Prethermal Dynamical Phase Transitions on 180 Qubits in Nature Study",
+        "url": "https://quantumcomputingreport.com/quera-computing-and-lawrence-berkeley-national-lab-observe-prethermal-dynamical-phase-transitions-on-180-qubits-in-nature-study/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-166.png"
+      },
+      {
+        "published": "2026-11-21",
+        "source": "QuantumZeitgeist",
+        "summary": "Researchers proposed non-binary detector error models that represent a fault’s full range of possible outcomes, rather than decomposing it into binary events. Their simulations reported fewer model edges and faster decoding in tested code families, including a CPU speedup of up to 9.4× for bivariate bicycle codes.",
+        "title": "Fewer Edges in Error Models Aid Hardware for Quantum Error Correction",
+        "url": "https://quantumzeitgeist.com/communications-navigation-fewer-demonstration-quantum-edges/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/fewer-edges-error-aid-hardware-quantum-1200x630.png"
+      },
+      {
+        "published": "2026-11-21",
+        "source": "The Manila Times",
+        "summary": "NVIDIA, IBM and Fermilab are developing a platform integrating IBM quantum processors with accelerated computing systems for research on error correction, decoding and hybrid applications. The report also describes a new NVIDIA decoding algorithm and expanded Slurm integration for scheduling quantum and conventional computing resources.",
+        "title": "NVIDIA, IBM, Fermilab Build Quantum Platform",
+        "url": "https://www.manilatimes.net/2026/11/22/business/sunday-business-it/nvidia-ibm-fermilab-build-quantum-platform/2475425",
+        "category": "quantum",
+        "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1"
+      },
+      {
+        "published": "2026-11-21",
+        "source": "Harvard-led project, reported by Hyper.ai",
+        "summary": "A Harvard-led collaboration received a reported $12 million U.S. Department of Energy award for application-aware error-correction codesign. The project plans to use AI to develop codes, decoders and compilation methods tailored to scientific workloads, with testing on quantum hardware.",
+        "title": "Harvard-Led Team Receives $12M Federal Grant to Advance AI Quantum Computing",
+        "url": "https://hyper.ai/en/stories/aab5bbc662108efc0519eb8d91f05a9d",
+        "category": "quantum",
+        "image": ""
       }
     ]
   }
