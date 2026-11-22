@@ -23,7 +23,7 @@
       {
         "published": "2026-11-21",
         "source": "Associated Press",
-        "summary": "Anthropic mathematician Levent Alpöge says he used Claude to help produce a proposed proof of the Riemann Hypothesis, encoded in Lean. The claim has not been independently verified, so the result remains unconfirmed.",
+        "summary": "Levent Alpöge released a Lean proof developed with Claude. The Lean and Mathlib communities independently certified the formal statement and proof of the classical Riemann hypothesis. A readable exposition and conventional mathematical review are separate steps.",
         "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
         "url": "https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8",
         "category": "ai",
