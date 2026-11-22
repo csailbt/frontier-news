@@ -1,116 +1,107 @@
 {
-  "updated": "2026-11-21T19:59:53.977Z",
+  "updated": "2026-11-22T20:15:04.590Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-21",
-        "source": "Associated Press",
-        "summary": "President Donald Trump said U.S. companies building AI data centers abroad would face a “tremendous tax,” but offered no details. The proposal comes amid growing domestic debate over the energy and local impacts of data-center construction.",
-        "title": "Trump seeks to penalize US companies that build AI data centers abroad, even as they face backlash",
-        "url": "https://apnews.com/article/trump-ai-data-centers-abroad-tax-2026",
+        "published": "2026-11-22",
+        "source": "Reuters (via Business Standard)",
+        "summary": "Reuters reported that Chinese intelligence has spent at least two years trying to obtain advanced AI chips and gather semiconductor-sector intelligence, citing current and former security officials. The report describes alleged acquisition and smuggling efforts as part of a broader push to close China’s AI-computing gap.",
+        "title": "China’s spies set sights on AI semiconductors years before Nvidia scandal",
+        "url": "https://www.business-standard.com/world-news/china-s-spies-set-sights-on-ai-semiconductors-years-before-nvidia-scandal-126112200539_1.html",
+        "category": "ai",
+        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/22/thumb/fitandfill/1200X628/1795351771-9328.jpg"
+      },
+      {
+        "published": "2026-11-22",
+        "source": "CNN",
+        "summary": "Trump and Xi publicly discussed AI safety, but the leaders’ meeting produced little concrete technology cooperation, CNN reported. Fresh U.S. licensing requirements for advanced-chip access underscore the tensions between AI dialogue and strategic competition.",
+        "title": "In China’s tech mecca, Trump and Xi touted AI cooperation. Now comes the harsh reality",
+        "url": "https://www.cnn.com/2026/11/22/business/trump-xi-apec-tech-rivalry-intl-hnk",
+        "category": "ai",
+        "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2305282267.jpg?c=16x9&q=w_800,c_fill"
+      },
+      {
+        "published": "2026-11-22",
+        "source": "The Hindu",
+        "summary": "A report on the new U.S. export rule says it requires licenses for certain advanced-chip shipments to overseas data centers that provide substantial computing access to companies in China and other restricted destinations. It also adds licensing requirements for shipments to several countries identified as diversion risks.",
+        "title": "How U.S. curbs flow of latest chips to China",
+        "url": "https://samacharias.com/news/2026-11-22/how-u-s-curbs-flow-of-latest-chips-to-d36c72/",
+        "category": "ai",
+        "image": "https://samacharias.com/wp-content/uploads/samachar-desk/2026-11-22/share/63a48788b2a0aead37b865e169b4899e.jpg?v=1795305173"
+      },
+      {
+        "published": "2026-11-22",
+        "source": "Tri-City Herald",
+        "summary": "The article reports that Trump threatened penalties on U.S. technology firms that build data centers abroad, but said no rule, tax rate, or scope had yet been defined. It distinguishes that proposal from the Commerce Department’s separate licensing rule targeting overseas access to advanced-chip computing by Chinese firms.",
+        "title": "Donald Trump announces new penalties for U.S tech firms",
+        "url": "https://www.tri-cityherald.com/news/business/article318203303.html",
+        "category": "ai",
+        "image": "https://www.mcclatchy-wires.com/public/incoming/2hutof/picture318203259/alternates/LANDSCAPE_1200/00fb6d88-56ed-4804-90ca-6864fa09020d"
+      },
+      {
+        "published": "2026-11-22",
+        "source": "The World of AI (citing Nikkei Asia)",
+        "summary": "The roundup says new U.S. export controls may reach beyond advanced AI accelerators to some consumer-system chips, with industry executives warning of supply-chain disruption. The underlying Nikkei report is linked from the article; the extent of the impact remains a reported industry concern.",
+        "title": "US export rules restrict a wider range of chips including those for consumer electronics",
+        "url": "https://asia.nikkei.com/business/tech/semiconductors/chip-supply-chain-warns-of-broader-disruption-from-new-us-export-controls",
         "category": "ai",
         "image": ""
-      },
-      {
-        "published": "2026-11-21",
-        "source": "Reuters",
-        "summary": "The U.S. has tightened restrictions on Chinese access to advanced AI chips, including computing capacity accessed through overseas data centers. The administration is also considering requiring U.S. companies to disclose their use of Chinese AI models.",
-        "title": "As Trump basks in summit pomp, China’s Xi strengthens his hand",
-        "url": "https://www.reuters.com/3fec1b0a85a0/world/china/trump-basks-summit-pomp-chinas-xi-strengthens-his-hand-2026-11-21",
-        "category": "ai",
-        "image": "https://www.reuters.com/resizer/v2/ECJI75GGQVOY3BZZQIFEXOODJ4.jpg?auth=14fc6256a2386fc35f4e883766e2a6fd5ed57a41621a516449eab87fb456adbc&amp;height=1005&amp;width=1920&amp;quality=80&amp;smart=true"
-      },
-      {
-        "published": "2026-11-21",
-        "source": "Associated Press",
-        "summary": "Levent Alpöge released a Lean proof developed with Claude. The Lean and Mathlib communities independently certified the formal statement and proof of the classical Riemann hypothesis. A readable exposition and conventional mathematical review are separate steps.",
-        "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
-        "url": "https://apnews.com/article/4fe8b69a891f160f9e7f0c85af8c55c8",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-11-21",
-        "source": "Associated Press",
-        "summary": "Sen. John Hickenlooper is urging the next Senate Democratic leader to establish a dedicated committee on AI, arguing for a plan to advance responsible regulation early in the next Congress. The proposal reflects a push to make AI oversight a legislative priority.",
-        "title": "Senator proposes select committee on AI as Democrats hope to move quickly to regulate it",
-        "url": "https://www.inquirer.com/wires/ap/ap-top-technology-news-902-am-est-20261121.html",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-11-21",
-        "source": "AI News Briefing for Saturday",
-        "summary": "OpenAI says its newer safeguards sharply reduced success in internal tests designed to recover protected model reasoning: reported attack success fell from 54% on GPT-6 Astra to 0.2% on GPT-6.2 Astra. The company also says its updated policy prohibits using its models or outputs to prepare training material for competing models.",
-        "title": "OpenAI usage policy bans using its models to train rivals",
-        "url": "https://aibriefs.news/briefing/2026-11-21",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-11-21",
-        "source": "NextFish",
-        "summary": "Alibaba CEO Eddie Wu said the company is training its next-generation Qwen models on chips from its in-house semiconductor unit, T-Head. The move highlights efforts by Chinese AI firms to rely more on domestic hardware amid tighter U.S. chip-access controls.",
-        "title": "Alibaba is training its next Qwen model on its own T-Head chips",
-        "url": "https://nextfish.tech/today",
-        "category": "ai",
-        "image": "https://nextfish.tech/opengraph-image?51ac275c27093dac"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-21",
-        "source": "Quantum Computing Report",
-        "summary": "Researchers from Harvard, QuEra, Caltech, the University of Maryland and MIT proposed a magic-state factory for quantum LDPC codes. The modeled design reports 10–40× lower space-time overhead than compared approaches; it has not yet been validated on hardware.",
-        "title": "Harvard, MIT and QuEra Cut Magic State Costs Up to 40x With qLDPC Factory",
-        "url": "https://contentbuffer.com/news/harvard-mit-quera-cut-magic-state-costs-up-40x-qldpc-factory-da501f73",
+        "published": "2026-11-22",
+        "source": "Google / Science study (coverage: PIQ Markets)",
+        "summary": "Google reported that its Willow processor won the four-qubit Mermin–Peres magic-square game 98.3% of the time, above the 88.9% classical limit. Separate 71- and 105-qubit tests probed other tasks; the results are benchmarks, not evidence of fault-tolerant or commercially useful computing.",
+        "title": "Google says Willow quantum chip beat classical limit in coordination game",
+        "url": "https://piqmarkets.com/story/google-says-willow-quantum-chip-beat-classical-limit-in-coordination-game",
         "category": "quantum",
-        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/harvard-mit-quera-cut-magic-state-costs-up-40x-qldpc-factory-da501f73"
+        "image": "https://piqmarkets.com/story/google-says-willow-quantum-chip-beat-classical-limit-in-coordination-game/opengraph-image?e8c9552b12d0ac57"
       },
       {
-        "published": "2026-11-21",
-        "source": "Quantum Computing Report",
-        "summary": "A University of Innsbruck, ParityQC and QuEra team reported a decoder that uses structure already present in neutral-atom optimization embeddings for error correction. In tests on QuEra’s Aquila hardware, it recovered optimal solutions for some large instances where raw measurements did not yield valid solutions.",
-        "title": "Researchers Embed Error Correction in Neutral-Atom Optimization, Hit 27.5% Threshold",
-        "url": "https://contentbuffer.com/news/researchers-embed-error-correction-neutral-atom-optimization-hit-275-threshold-08ab096b",
+        "published": "2026-11-22",
+        "source": "CNBC",
+        "summary": "Quantum companies are testing energy-related uses, including grid optimization, solar materials, hydrogen fuel cells and carbon capture. The report frames energy as a possible early application area, while noting that major practical breakthroughs may remain years away.",
+        "title": "Quantum computing’s first real-world payoff may come in energy, not drug discovery",
+        "url": "https://www.cnbc.com/2026/11/22/quantum-computing-energy-applications.html",
         "category": "quantum",
-        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/researchers-embed-error-correction-neutral-atom-optimization-hit-275-threshold-08ab096b"
+        "image": "https://image.cnbcfm.com/api/v1/image/108554063-1795006580677-gettyimages-2271702239-futuristic-microchip-glowing-data-connections.jpeg?v=1795006768&amp;w=1920&amp;h=1080"
       },
       {
-        "published": "2026-11-21",
-        "source": "Quantum Computing Report",
-        "summary": "A Nature study by QuEra, Lawrence Berkeley National Laboratory and university collaborators used neutral-atom arrays of up to 180 atoms to investigate out-of-equilibrium quantum dynamics. The team reported prethermal behavior and a dynamical phase transition in two-dimensional experiments.",
-        "title": "QuEra Computing and Lawrence Berkeley National Lab Observe Prethermal Dynamical Phase Transitions on 180 Qubits in Nature Study",
-        "url": "https://quantumcomputingreport.com/quera-computing-and-lawrence-berkeley-national-lab-observe-prethermal-dynamical-phase-transitions-on-180-qubits-in-nature-study/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-166.png"
-      },
-      {
-        "published": "2026-11-21",
-        "source": "QuantumZeitgeist",
-        "summary": "Researchers proposed non-binary detector error models that represent a fault’s full range of possible outcomes, rather than decomposing it into binary events. Their simulations reported fewer model edges and faster decoding in tested code families, including a CPU speedup of up to 9.4× for bivariate bicycle codes.",
-        "title": "Fewer Edges in Error Models Aid Hardware for Quantum Error Correction",
-        "url": "https://quantumzeitgeist.com/communications-navigation-fewer-demonstration-quantum-edges/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/fewer-edges-error-aid-hardware-quantum-1200x630.png"
-      },
-      {
-        "published": "2026-11-21",
-        "source": "The Manila Times",
-        "summary": "NVIDIA, IBM and Fermilab are developing a platform integrating IBM quantum processors with accelerated computing systems for research on error correction, decoding and hybrid applications. The report also describes a new NVIDIA decoding algorithm and expanded Slurm integration for scheduling quantum and conventional computing resources.",
-        "title": "NVIDIA, IBM, Fermilab Build Quantum Platform",
-        "url": "https://www.manilatimes.net/2026/11/22/business/sunday-business-it/nvidia-ibm-fermilab-build-quantum-platform/2475425",
-        "category": "quantum",
-        "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1"
-      },
-      {
-        "published": "2026-11-21",
-        "source": "Harvard-led project, reported by Hyper.ai",
-        "summary": "A Harvard-led collaboration received a reported $12 million U.S. Department of Energy award for application-aware error-correction codesign. The project plans to use AI to develop codes, decoders and compilation methods tailored to scientific workloads, with testing on quantum hardware.",
-        "title": "Harvard-Led Team Receives $12M Federal Grant to Advance AI Quantum Computing",
-        "url": "https://hyper.ai/en/stories/aab5bbc662108efc0519eb8d91f05a9d",
+        "published": "2026-11-22",
+        "source": "BigGo Finance",
+        "summary": "IBM and NVIDIA, with Fermilab, plan research linking an IBM quantum processor with NVIDIA GPU systems to support quantum error-correction work and hybrid scientific computing. The report also describes decoder-speed results for a particular research task; those figures do not mean the quantum processor itself computes that much faster.",
+        "title": "Nvidia and IBM to Use AI to Correct Quantum Computing Errors, Paving Way for Practical Drug and Materials Discovery",
+        "url": "https://finance.biggo.com/news/8eea16ee-0979-431b-ba1f-286a027f4891",
         "category": "quantum",
         "image": ""
+      },
+      {
+        "published": "2026-11-22",
+        "source": "The World of AI",
+        "summary": "A reported $12 million U.S. Department of Energy grant will support a Harvard-led project on application-aware error-correction codesign. The collaboration aims to develop AI-assisted codes and decoders and test them on partner hardware.",
+        "title": "Mikhail Lukin leads a $12 million Harvard project to link quantum computing with AI",
+        "url": "https://theworldofai.org/ai-news/be72a2a8/",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-11-21",
+        "source": "Quantum Zeitgeist",
+        "summary": "Chalmers researchers reportedly modeled interactions in a 96-transmon array in under an hour on a single GPU. The work offers a way to predict chip behavior at scale, potentially aiding hardware design and calibration.",
+        "title": "Chalmers University Models 100-qubit Chips To Predict Their Behaviour",
+        "url": "https://quantumzeitgeist.com/chalmers-university-demonstration-100-qubit-their/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/chalmers-university-100-qubit-chips-their-1200x630.jpg"
+      },
+      {
+        "published": "2026-11-22",
+        "source": "Quantum Brief",
+        "summary": "A team from UC Berkeley and Harvard reported Rapids, a neural decoder implemented on an FPGA, processing a distance-19 surface-code round in 0.944 microseconds. The preprint reports improved decoding accuracy against named baseline methods, but this is a decoder result rather than a demonstration of a fault-tolerant quantum computer.",
+        "title": "A single FPGA decodes a distance-19 surface code in 0.944 microseconds",
+        "url": "https://www.quantum-brief.com/blog/news-2026-11-22-rapids-fpga-neural-decoder/",
+        "category": "quantum",
+        "image": "https://www.quantum-brief.com/images/og-default.png"
       }
     ]
   }
