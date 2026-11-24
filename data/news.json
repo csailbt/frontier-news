@@ -1,107 +1,98 @@
 {
-  "updated": "2026-11-24T00:41:08.058Z",
+  "updated": "2026-11-24T22:57:44.868Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-23",
-        "source": "Reuters",
-        "summary": "Amazon said it will acquire AI startup Decart’s chip-optimization technology and bring its founders and other staff aboard. The deal adds to major technology companies’ efforts to secure AI talent and tools.",
-        "title": "Amazon to buy Decart's AI chip optimization tech in latest AI talent grab",
-        "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3WY1QH?channel=frL012",
+        "published": "2026-11-24",
+        "source": "Associated Press",
+        "summary": "Nvidia’s board unanimously reinstated Jensen Huang as CEO and president, reversing his resignation after 11 days. The reversal followed government input and calls from President Trump, putting the company’s leadership and governance under scrutiny.",
+        "title": "Nvidia board joins Jensen Huang under scrutiny after reinstating embattled CEO",
+        "url": "https://apnews.com/article/7b0af450cb10c489ae00c51ae14af58a",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-23",
-        "source": "Reuters",
-        "summary": "OpenAI chief scientist Jakub Pachocki proposed that frontier AI labs adopt shared limits on model development, using a common metric such as perplexity. The proposal comes amid wider debate about how to measure AI progress and manage risks.",
-        "title": "OpenAI pitches an industry brake days after Anthropic's IPO",
-        "url": "https://www.thestate.com/news/business/article318220518.html",
-        "category": "ai",
-        "image": "https://www.mcclatchy-wires.com/public/incoming/h9n9xc/picture318220477/alternates/LANDSCAPE_1200/53df2421-6c10-437f-a34e-3fd98ec3a0da"
-      },
-      {
-        "published": "2026-11-23",
-        "source": "Reuters",
-        "summary": "Amazon Web Services CEO Matt Garman argued that AI safety should focus on engineering reliable systems rather than relying on a “kill switch.” He also called for developers to stress-test safeguards and continuously monitor models.",
-        "title": "Amazon's AWS CEO says engineering, not kill switches, is path to AI safety",
-        "url": "https://www.reuters.com/legal/litigation/amazons-aws-ceo-says-engineering-not-kill-switches-is-path-ai-safety-2026-11-23/",
+        "published": "2026-11-24",
+        "source": "Reuters, via Euronext",
+        "summary": "Reuters reports that Nvidia reinstated Huang after pressure from President Trump, in a sharp reversal that drew a positive response from Wall Street and objections from some lawmakers. The story matters well beyond Nvidia because the company is a central supplier to the AI industry.",
+        "title": "Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
+        "url": "https://live.euronext.com/en/financial-news/huang-returns-nvidia-ceo-after-trump-intervention-abrupt-board-reversal",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-23",
-        "source": "Reuters",
-        "summary": "Investors are watching Dell and Hewlett Packard Enterprise results for evidence that demand for AI servers will hold up amid questions about the scale and returns of AI spending. Analysts cited in the report expect data-center investment to remain substantial, though growth may slow later.",
-        "title": "Dell, HPE results to put AI demand to the test after tech rout",
-        "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/",
+        "published": "2026-11-24",
+        "source": "AI Daily",
+        "summary": "The roundup reports that OpenAI and Cisco released Shirudo, an open-source Linux runtime intended to help block exploit paths while teams prepare patches. The report describes it as a defensive system for protecting running machines.",
+        "title": "OpenAI and Cisco release open-source Linux protection tool Shirudo",
+        "url": "https://news.slanesens.com/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-23",
-        "source": "The State (Reuters)",
-        "summary": "Several U.S. banks are tightening controls on their AI agents amid concerns about systems acting outside safeguards. The reported steps reflect growing scrutiny of how organizations govern and contain agentic AI.",
-        "title": "Exclusive-Some US banks tighten AI-agent controls on concern about models escaping safeguards",
-        "url": "https://www.thestate.com/news/business/article318209471.html",
+        "published": "2026-11-24",
+        "source": "AI Morning Brief",
+        "summary": "Z.ai reportedly released GLM-5.4, a 750-billion-parameter model using a loop-transformer architecture that reuses layers during processing. The release adds to industry interest in model designs that aim to improve reasoning without simply increasing parameter counts.",
+        "title": "GLM-5.4: Z.ai's 750-billion-parameter model that runs layers twice",
+        "url": "https://www.aimorningbrief.dev/today",
         "category": "ai",
-        "image": "https://www.mcclatchy-wires.com/public/incoming/4xjr98/picture318209432/alternates/LANDSCAPE_1200/9127f9be-7247-4c57-82f4-f0145a9e77b4"
+        "image": "https://www.aimorningbrief.dev/insta/2026-11-24-vest-0-og.jpg"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-23",
-        "source": "Google DeepMind",
-        "summary": "Google DeepMind and Google Quantum AI say Gemini 4 agent teams found more efficient quantum circuits for fusion, chemistry and enzyme simulations, with results checked using the Lean theorem prover. The reported savings are theoretical resource estimates, not demonstrations on quantum hardware.",
-        "title": "Finding faster quantum algorithms with agents and formal verification",
-        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "published": "2026-11-24",
+        "source": "Fidelity / MT Newswires",
+        "summary": "Pasqal is coordinating a three-year European Defence Fund project with ParityQC and Thales Nederland to develop fault-tolerant quantum computing using neutral-atom hardware. The work will combine error-correction research with hardware-software integration and explore defense-related applications.",
+        "title": "Pasqal launches European project on fault-tolerant neutral-atom quantum computing",
+        "url": "https://www.fidelity.com/news/article/company-news/202611240837MIDNIGHTUSEQUITY_A3759930",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-23",
-        "source": "QuEra Computing / PR Newswire",
-        "summary": "QuEra joined a Harvard-led, $12 million U.S. Department of Energy project to develop error-correction codes and decoders tailored to scientific workloads. The project plans to test its methods on systems at QuEra, Harvard and MIT.",
-        "title": "QuEra Computing Joins Harvard-Led, $12 Million DOE Project to Design AI-Driven Error Correction for Fault-Tolerant Quantum Computing",
-        "url": "https://www.morningstar.com/news/pr-newswire/20261123sf04762/quera-computing-joins-harvard-led-12-million-doe-project-to-design-ai-driven-error-correction-for-fault-tolerant-quantum-computing",
+        "published": "2026-11-24",
+        "source": "Quantum Computing Report",
+        "summary": "A Harvard-led consortium including QuEra, NVIDIA, Anthropic and national laboratories received a $12 million DOE award to develop application-aware quantum error correction. The effort aims to co-design codes, decoders and compilers for scientific workloads, with experimental validation on neutral-atom systems.",
+        "title": "Harvard-led consortium wins $12 million DOE award for AI-driven quantum error correction",
+        "url": "https://quantumcomputingreport.com/harvard-quera-nvidia-anthropic-and-three-national-labs-secure-12-million-doe-award-for-ai-driven-quantum-error-correction/",
         "category": "quantum",
-        "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-178.png"
       },
       {
-        "published": "2026-11-23",
-        "source": "Futurum Group",
-        "summary": "IBM and NVIDIA plan a modular quantum-classical co-design platform with Fermilab, combining NVIDIA GPU systems with IBM quantum computers, including its 120-qubit Nighthawk. NVIDIA also announced a CUDA-Q error-correction decoder it says can accelerate research decoding by up to 13,000 times.",
-        "title": "IBM Brings NVIDIA GPUs Into Quantum Error Correction at Fermilab",
-        "url": "https://futurumgroup.com/insights/ibm-brings-nvidia-gpus-into-quantum-error-correction-at-fermilab/",
+        "published": "2026-11-24",
+        "source": "U.S. National Institute of Standards and Technology",
+        "summary": "The Commerce Department finalized an award of up to $38 million to Diraq under the CHIPS and Science Act. Funding will support U.S. research and manufacturing capabilities for silicon-spin quantum processors, including scalable quantum logic units, qubit arrays and control systems.",
+        "title": "Department of Commerce finalizes CHIPS R&D award with Diraq",
+        "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq",
         "category": "quantum",
-        "image": "https://futurumgroup.com/wp-content/uploads/2026/11/stock_0287-1024x576.png"
+        "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/07/25/CHIPS%20Xcelerate%202X-fullcolor.png?itok=0uAutXTW"
       },
       {
-        "published": "2026-11-23",
-        "source": "TipRanks",
-        "summary": "A quantum-industry roundup reported that Rotonium unveiled a four-qubit photonic prototype designed to operate at room temperature, avoiding cryogenic cooling. The prototype is an early hardware development, not evidence of a scalable quantum computer.",
-        "title": "Quantum Computing News: Mastercard (MA) and Microsoft (MSFT) Lead Quantum Security Push",
-        "url": "https://www.tipranks.com/news/quantum-computing-news-mastercard-ma-and-microsoft-msft-lead-quantum-security-push",
+        "published": "2026-11-24",
+        "source": "Live Science",
+        "summary": "Quantinuum reported that its 98-qubit Helios system achieved roughly one uncorrectable error per 200,000 error-checking rounds in a distance-7 color-code quantum-memory test. The result, based on research posted to arXiv, showed substantially lower failure rates as the code distance increased.",
+        "title": "Quantinuum reports quantum error-correction record with Helios",
+        "url": "https://www.livescience.com/technology/quantum/a-new-record-in-quantum-error-correction-scientists-say-breakthrough-brings-powerful-fault-tolerant-quantum-computers-closer-to-reality",
         "category": "quantum",
-        "image": ""
+        "image": "https://cdn.mos.cms.futurecdn.net/qtUZUJLATpbqSY6sir6pvC-2000-80.jpg"
       },
       {
-        "published": "2026-11-23",
-        "source": "Xanadu / GlobeNewswire",
-        "summary": "Xanadu highlighted results from the Unitary Foundation’s 2026 open-source software survey, which found 35% of respondents used PennyLane in the past year and 46% used or planned to use it. The survey offers a snapshot of developer adoption, rather than a hardware or algorithm performance result.",
-        "title": "Xanadu’s PennyLane Sees 36% Adoption Increase Since 2025",
-        "url": "https://www.tradingview.com/news/globenewswire:34f71079d094b:0-xanadu-s-pennylane-sees-36-adoption-increase-since-2025/",
+        "published": "2026-11-24",
+        "source": "GlobeNewswire / Quantum X Labs",
+        "summary": "Quantum X Labs said its decoder, integrated with NVIDIA’s CUDA-Q QEC library, produced 12–13% fewer logical errors than PyMatching on Google’s publicly released quantum-hardware data. The company described results across standard and real-time streaming tests; the announcement is a company-reported benchmark.",
+        "title": "Quantum X Labs reports decoder results using NVIDIA CUDA-Q QEC",
+        "url": "https://www.globenewswire.com/news-release/2026/11/24/3409167/0/en/quantum-x-labs-s-decoder-delivered-lowest-logical-error-rates-by-integrating-nvidia-cuda-q-qec-in-comparison-to-benchmarked-decoders.html",
         "category": "quantum",
-        "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg"
+        "image": "https://ml.globenewswire.com/Resource/Download/a0abc50a-ff3e-420e-9e21-807bbc6417cd"
       },
       {
-        "published": "2026-11-23",
-        "source": "Gate TR",
-        "summary": "A sector roundup reported several company developments, including Rigetti’s claim of 99.5% median two-qubit gate fidelity on its 108-qubit system and D-Wave’s reported bookings growth. These are company-reported figures; the article also recaps announced partnerships and product updates.",
-        "title": "Six Quantum Computing Stocks Report Technical Breakthroughs and Partnerships",
-        "url": "https://www.gate.tr/pt-br/news/detail/six-quantum-computing-stocks-report-technical-breakthroughs-and-50244",
+        "published": "2026-11-24",
+        "source": "Zot.news",
+        "summary": "A report described an IBM–University of Chicago demonstration that sampled structured quantum circuits using 70 logical qubits, with encoded circuits achieving effective logical error rates ten times lower than the underlying physical rates. The report says the computation took 15 minutes and was designed to be beyond practical classical simulation.",
+        "title": "IBM quantum computer completes calculation beyond practical classical reach in 15 minutes",
+        "url": "https://zot.news/article/ibm-quantum-computer-completes-calculation-beyond-practical-o8woj",
         "category": "quantum",
-        "image": "https://gimg2.staticimgs.com/image/170114252117091605820231128-113448.png"
+        "image": "https://zot.news/article/ibm-quantum-computer-completes-calculation-beyond-practical-o8woj/opengraph-image"
       }
     ]
   }
