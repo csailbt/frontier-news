@@ -1,98 +1,107 @@
 {
-  "updated": "2026-11-24T22:57:44.868Z",
+  "updated": "2026-11-25T22:18:32.737Z",
   "categories": {
     "ai": [
       {
+        "published": "2026-11-25",
+        "source": "U.S. Bureau of Industry and Security (reported in AIBriefs)",
+        "summary": "The U.S. reportedly issued an interim rule requiring licenses for transfers of advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand, citing diversion risks. The measure targets remote-computing arrangements that could let restricted parties access chip capacity through third-country data centers.",
+        "title": "U.S. tightens controls on remote access to advanced AI chips",
+        "url": "https://aibriefs.news/briefing/2026-11-25",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-11-25",
+        "source": "TechNode",
+        "summary": "Baidu released ERNIE 5.5 Flash Preview weights under the Apache 2.0 license, making the model available for developers to run on their own infrastructure. The mixture-of-experts model has 280 billion total parameters, 14 billion active per token and a context window of up to one million tokens.",
+        "title": "Baidu opens ERNIE 5.5 Flash Preview weights with million-token context",
+        "url": "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/",
+        "category": "ai",
+        "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
+      },
+      {
         "published": "2026-11-24",
-        "source": "Associated Press",
-        "summary": "Nvidia’s board unanimously reinstated Jensen Huang as CEO and president, reversing his resignation after 11 days. The reversal followed government input and calls from President Trump, putting the company’s leadership and governance under scrutiny.",
-        "title": "Nvidia board joins Jensen Huang under scrutiny after reinstating embattled CEO",
-        "url": "https://apnews.com/article/7b0af450cb10c489ae00c51ae14af58a",
+        "source": "OpenAI",
+        "summary": "OpenAI reported that 35 of 322 AI-designed minibinders tested with research partner Onava bound to their intended targets in laboratory experiments. The work suggests general-purpose models can contribute to protein design, though the reported results do not establish a fully end-to-end design process without specialized tools.",
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "url": "https://openai.com/index/gpt-6-protein-design/",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-11-24",
-        "source": "Reuters, via Euronext",
-        "summary": "Reuters reports that Nvidia reinstated Huang after pressure from President Trump, in a sharp reversal that drew a positive response from Wall Street and objections from some lawmakers. The story matters well beyond Nvidia because the company is a central supplier to the AI industry.",
-        "title": "Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal",
-        "url": "https://live.euronext.com/en/financial-news/huang-returns-nvidia-ceo-after-trump-intervention-abrupt-board-reversal",
+        "source": "TechCrunch",
+        "summary": "A new benchmark for everyday digital tasks found that the leading tested AI agent completed 62.5% of tasks, while 15.7% of attempts across the test failed at least one safety check. The results are from the benchmark’s creators and indicate that agents can still struggle with messy, multi-step work involving personal files and records.",
+        "title": "Even the best AI agents struggle with everyday life",
+        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
         "category": "ai",
-        "image": ""
+        "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2296543552.jpg?w=1024"
       },
       {
         "published": "2026-11-24",
-        "source": "AI Daily",
-        "summary": "The roundup reports that OpenAI and Cisco released Shirudo, an open-source Linux runtime intended to help block exploit paths while teams prepare patches. The report describes it as a defensive system for protecting running machines.",
-        "title": "OpenAI and Cisco release open-source Linux protection tool Shirudo",
-        "url": "https://news.slanesens.com/",
+        "source": "OpenClaw Foundation",
+        "summary": "OpenAI and Cisco introduced Shirudo, an open-source runtime intended to help protect Linux systems from attacks while organizations deploy patches. The release is aimed at reducing exposure during the interval between discovery of a flaw and installation of a fix.",
+        "title": "OpenAI and Cisco launch Shirudo runtime",
+        "url": "https://openai.com/index/shirudo/",
         "category": "ai",
         "image": ""
-      },
-      {
-        "published": "2026-11-24",
-        "source": "AI Morning Brief",
-        "summary": "Z.ai reportedly released GLM-5.4, a 750-billion-parameter model using a loop-transformer architecture that reuses layers during processing. The release adds to industry interest in model designs that aim to improve reasoning without simply increasing parameter counts.",
-        "title": "GLM-5.4: Z.ai's 750-billion-parameter model that runs layers twice",
-        "url": "https://www.aimorningbrief.dev/today",
-        "category": "ai",
-        "image": "https://www.aimorningbrief.dev/insta/2026-11-24-vest-0-og.jpg"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-24",
-        "source": "Fidelity / MT Newswires",
-        "summary": "Pasqal is coordinating a three-year European Defence Fund project with ParityQC and Thales Nederland to develop fault-tolerant quantum computing using neutral-atom hardware. The work will combine error-correction research with hardware-software integration and explore defense-related applications.",
-        "title": "Pasqal launches European project on fault-tolerant neutral-atom quantum computing",
-        "url": "https://www.fidelity.com/news/article/company-news/202611240837MIDNIGHTUSEQUITY_A3759930",
+        "published": "2026-11-25",
+        "source": "European Commission",
+        "summary": "The Commission proposed a Quantum Act to turn European research into industrial capacity, strengthen supply chains and prepare systems for post-quantum cryptography. The package includes a proposed Sovereign Tech Equity Fund.",
+        "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+        "category": "quantum",
+        "image": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages_1432962983__AliseFox_3_AdA4r1fKSbIFxnVtR297euEzt0_253113.jpg?itok=g0T4lxIE"
+      },
+      {
+        "published": "2026-11-25",
+        "source": "IQM / Nasdaq Helsinki",
+        "summary": "IQM announced an order from South Korean quantum-AI company QAI for a full 54-qubit Radiance R3 system at QAI’s Seoul data center. Delivery and installation are expected by the end of 2027.",
+        "title": "IQM receives order for 54-qubit quantum computer for Seoul data center",
+        "url": "https://view.news.eu.nasdaq.com/view?id=bf9ba2155c1b6ed1e001b93e0acc829cd&lang=en&src=listed",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-24",
-        "source": "Quantum Computing Report",
-        "summary": "A Harvard-led consortium including QuEra, NVIDIA, Anthropic and national laboratories received a $12 million DOE award to develop application-aware quantum error correction. The effort aims to co-design codes, decoders and compilers for scientific workloads, with experimental validation on neutral-atom systems.",
-        "title": "Harvard-led consortium wins $12 million DOE award for AI-driven quantum error correction",
-        "url": "https://quantumcomputingreport.com/harvard-quera-nvidia-anthropic-and-three-national-labs-secure-12-million-doe-award-for-ai-driven-quantum-error-correction/",
+        "published": "2026-11-25",
+        "source": "Quantum Zeitgeist",
+        "summary": "Riverlane researchers reported simulated directional error-correcting codes that use up to roughly one-third fewer qubits than a standard comparison while matching its protection on common superconducting-chip layouts. The results could lower the hardware overhead of error correction.",
+        "title": "New quantum codes cut qubit count for error correction by a third",
+        "url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut/",
         "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-178.png"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-codes-cut-qubit-count-error-1200x630.png"
+      },
+      {
+        "published": "2026-11-25",
+        "source": "ScienceDaily",
+        "summary": "Researchers from IBM and the University of Chicago reported a quantum-computing experiment completed in 15 minutes, using encoded circuits and error detection to establish a lower bound on result fidelity. The team described the result as a verifiable quantum-advantage demonstration.",
+        "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+        "category": "quantum",
+        "image": "https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp"
       },
       {
         "published": "2026-11-24",
-        "source": "U.S. National Institute of Standards and Technology",
-        "summary": "The Commerce Department finalized an award of up to $38 million to Diraq under the CHIPS and Science Act. Funding will support U.S. research and manufacturing capabilities for silicon-spin quantum processors, including scalable quantum logic units, qubit arrays and control systems.",
-        "title": "Department of Commerce finalizes CHIPS R&D award with Diraq",
-        "url": "https://www.nist.gov/news-events/news/2026/11/department-commerce-announces-finalization-chips-rd-award-diraq",
+        "source": "Quantum State",
+        "summary": "The U.S. Department of Energy awarded $12 million to a Harvard-led collaboration for research into AI-designed quantum error correction. The project includes QuEra, NVIDIA, Anthropic, MIT, Cornell and national laboratories.",
+        "title": "DOE awards $12 million to Harvard-led team for AI-designed quantum error correction",
+        "url": "https://quantumstate.news/",
         "category": "quantum",
-        "image": "https://www.nist.gov/sites/default/files/styles/social/public/images/2025/07/25/CHIPS%20Xcelerate%202X-fullcolor.png?itok=0uAutXTW"
+        "image": "https://quantumstate.news/opengraph-image?ef9f1bfa4db36a31"
       },
       {
-        "published": "2026-11-24",
-        "source": "Live Science",
-        "summary": "Quantinuum reported that its 98-qubit Helios system achieved roughly one uncorrectable error per 200,000 error-checking rounds in a distance-7 color-code quantum-memory test. The result, based on research posted to arXiv, showed substantially lower failure rates as the code distance increased.",
-        "title": "Quantinuum reports quantum error-correction record with Helios",
-        "url": "https://www.livescience.com/technology/quantum/a-new-record-in-quantum-error-correction-scientists-say-breakthrough-brings-powerful-fault-tolerant-quantum-computers-closer-to-reality",
+        "published": "2026-11-25",
+        "source": "QuantumWire",
+        "summary": "Quantum X Labs said its error-correction decoder is available through NVIDIA’s CUDA-Q QEC library. In the company’s reported benchmark on Google’s public hardware data, it produced 12–13% fewer logical errors than PyMatching.",
+        "title": "Quantum X Labs decoder integrated with NVIDIA CUDA-Q QEC",
+        "url": "http://quantumwire.com/index.php/article/17955795508144.html",
         "category": "quantum",
-        "image": "https://cdn.mos.cms.futurecdn.net/qtUZUJLATpbqSY6sir6pvC-2000-80.jpg"
-      },
-      {
-        "published": "2026-11-24",
-        "source": "GlobeNewswire / Quantum X Labs",
-        "summary": "Quantum X Labs said its decoder, integrated with NVIDIA’s CUDA-Q QEC library, produced 12–13% fewer logical errors than PyMatching on Google’s publicly released quantum-hardware data. The company described results across standard and real-time streaming tests; the announcement is a company-reported benchmark.",
-        "title": "Quantum X Labs reports decoder results using NVIDIA CUDA-Q QEC",
-        "url": "https://www.globenewswire.com/news-release/2026/11/24/3409167/0/en/quantum-x-labs-s-decoder-delivered-lowest-logical-error-rates-by-integrating-nvidia-cuda-q-qec-in-comparison-to-benchmarked-decoders.html",
-        "category": "quantum",
-        "image": "https://ml.globenewswire.com/Resource/Download/a0abc50a-ff3e-420e-9e21-807bbc6417cd"
-      },
-      {
-        "published": "2026-11-24",
-        "source": "Zot.news",
-        "summary": "A report described an IBM–University of Chicago demonstration that sampled structured quantum circuits using 70 logical qubits, with encoded circuits achieving effective logical error rates ten times lower than the underlying physical rates. The report says the computation took 15 minutes and was designed to be beyond practical classical simulation.",
-        "title": "IBM quantum computer completes calculation beyond practical classical reach in 15 minutes",
-        "url": "https://zot.news/article/ibm-quantum-computer-completes-calculation-beyond-practical-o8woj",
-        "category": "quantum",
-        "image": "https://zot.news/article/ibm-quantum-computer-completes-calculation-beyond-practical-o8woj/opengraph-image"
+        "image": ""
       }
     ]
   }
