@@ -1,107 +1,107 @@
 {
-  "updated": "2026-11-25T22:18:32.737Z",
+  "updated": "2026-11-26T22:12:53.486Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-25",
-        "source": "U.S. Bureau of Industry and Security (reported in AIBriefs)",
-        "summary": "The U.S. reportedly issued an interim rule requiring licenses for transfers of advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand, citing diversion risks. The measure targets remote-computing arrangements that could let restricted parties access chip capacity through third-country data centers.",
-        "title": "U.S. tightens controls on remote access to advanced AI chips",
-        "url": "https://aibriefs.news/briefing/2026-11-25",
+        "published": "2026-11-26",
+        "source": "Reuters",
+        "summary": "Nvidia has told manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, Reuters reported, citing the Financial Times. The move follows new US export-licensing requirements for advanced chips in the region, intended to restrict Chinese access.",
+        "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports",
+        "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-25",
-        "source": "TechNode",
-        "summary": "Baidu released ERNIE 5.5 Flash Preview weights under the Apache 2.0 license, making the model available for developers to run on their own infrastructure. The mixture-of-experts model has 280 billion total parameters, 14 billion active per token and a context window of up to one million tokens.",
-        "title": "Baidu opens ERNIE 5.5 Flash Preview weights with million-token context",
-        "url": "https://technode.com/2026/11/25/baidu-opens-ernie-5-5-flash-preview-weights-with-million-token-context/",
-        "category": "ai",
-        "image": "https://i0.wp.com/technode.com/wp-content/uploads/2021/08/technode-news-feed-1-1.png?fit=540%2C540&ssl=1"
-      },
-      {
-        "published": "2026-11-24",
-        "source": "OpenAI",
-        "summary": "OpenAI reported that 35 of 322 AI-designed minibinders tested with research partner Onava bound to their intended targets in laboratory experiments. The work suggests general-purpose models can contribute to protein design, though the reported results do not establish a fully end-to-end design process without specialized tools.",
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "url": "https://openai.com/index/gpt-6-protein-design/",
+        "published": "2026-11-26",
+        "source": "Reuters",
+        "summary": "US chip restrictions and safeguards against model distillation are putting pressure on Chinese AI developers, Reuters reported. Z.AI’s planned GLM-5.5 release has slipped, while Moonshot AI reportedly expects its model-release interval could lengthen if access to overseas computing is cut off.",
+        "title": "US chip curbs and distillation crackdown threaten Chinese AI model development",
+        "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-24",
-        "source": "TechCrunch",
-        "summary": "A new benchmark for everyday digital tasks found that the leading tested AI agent completed 62.5% of tasks, while 15.7% of attempts across the test failed at least one safety check. The results are from the benchmark’s creators and indicate that agents can still struggle with messy, multi-step work involving personal files and records.",
-        "title": "Even the best AI agents struggle with everyday life",
-        "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "category": "ai",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2296543552.jpg?w=1024"
-      },
-      {
-        "published": "2026-11-24",
-        "source": "OpenClaw Foundation",
-        "summary": "OpenAI and Cisco introduced Shirudo, an open-source runtime intended to help protect Linux systems from attacks while organizations deploy patches. The release is aimed at reducing exposure during the interval between discovery of a flaw and installation of a fix.",
-        "title": "OpenAI and Cisco launch Shirudo runtime",
-        "url": "https://openai.com/index/shirudo/",
+        "published": "2026-11-26",
+        "source": "Bank of England",
+        "summary": "The Bank of England warned that the scale and complexity of AI-related financing could amplify financial stress. It estimated hyperscalers’ debt and off-balance-sheet commitments at just over $4 trillion, and said their 2026 bond issuance is set to exceed $305 billion.",
+        "title": "Financial Stability Report — November 2026",
+        "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
         "category": "ai",
         "image": ""
+      },
+      {
+        "published": "2026-11-26",
+        "source": "Reuters",
+        "summary": "Switzerland’s Federal Office for Cybersecurity reported five recent attacks involving AI agents against companies and critical-infrastructure operators. In four cases, systems were compromised, according to the agency.",
+        "title": "AI agents used in five cyber attacks in Switzerland, government says",
+        "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-11-26",
+        "source": "Press Information Bureau, Government of India",
+        "summary": "India launched the Chariot-1 model suite under its IndiaAI Mission, comprising an 11-billion-parameter language model and a text-to-speech model. The government said both were pretrained from scratch in India, with development tailored to the country’s linguistic diversity.",
+        "title": "India AI Mission-supported Chariot-1 Foundation Models Launched",
+        "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2341725&reg=6&lang=1",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-11-26",
+        "source": "Reuters",
+        "summary": "The Bank of England’s warning, reported by Reuters, put hyperscalers’ total debt and off-balance-sheet commitments at more than $4 trillion and highlighted the risks of increasingly complex AI financing. The report said a reassessment of expected AI revenues could put pressure on these commitments.",
+        "title": "BOE warns scale and breadth of AI financing poses threat to financial stability",
+        "url": "https://www.morningstar.com/news/dow-jones/202611262294/boe-warns-scale-and-breadth-of-ai-financing-poses-threat-to-financial-stability-update",
+        "category": "ai",
+        "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-25",
-        "source": "European Commission",
-        "summary": "The Commission proposed a Quantum Act to turn European research into industrial capacity, strengthen supply chains and prepare systems for post-quantum cryptography. The package includes a proposed Sovereign Tech Equity Fund.",
-        "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund",
-        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+        "published": "2026-11-26",
+        "source": "Interesting Engineering",
+        "summary": "Researchers at the University of Science and Technology of China reported entanglement across 123 qubits encoded in the positions of ultracold rubidium atoms. They demonstrated one- and two-qubit operations on smaller clusters, but did not run a computation across all 123 qubits.",
+        "title": "Chinese researchers achieve quantum entanglement in a network with 123 qubits",
+        "url": "https://tech.yahoo.com/science/articles/chinese-researchers-achieve-quantum-entanglement-130804157.html",
         "category": "quantum",
-        "image": "https://digital-strategy.ec.europa.eu/sites/default/files/styles/newsroom_large/public/newsroom/items/GettyImages_1432962983__AliseFox_3_AdA4r1fKSbIFxnVtR297euEzt0_253113.jpg?itok=g0T4lxIE"
+        "image": "https://s.yimg.com/lo/mysterio/api/72ec753c9ec4d363046d60d311def281393444d0c7873533788e304d7f42d509/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finteresting_engineering_646%2F66c1f32d48d9e9bac07a8b381425f069.jpg"
       },
       {
-        "published": "2026-11-25",
-        "source": "IQM / Nasdaq Helsinki",
-        "summary": "IQM announced an order from South Korean quantum-AI company QAI for a full 54-qubit Radiance R3 system at QAI’s Seoul data center. Delivery and installation are expected by the end of 2027.",
-        "title": "IQM receives order for 54-qubit quantum computer for Seoul data center",
-        "url": "https://view.news.eu.nasdaq.com/view?id=bf9ba2155c1b6ed1e001b93e0acc829cd&lang=en&src=listed",
+        "published": "2026-11-26",
+        "source": "Techstrong IT",
+        "summary": "JPMorgan Chase and Quantinuum researchers reported running two algorithms with fault-tolerant components on trapped-ion processors, including a portfolio-optimization experiment using 12 logical qubits encoded in 97 physical qubits. They also found that active error correction improved some results, though the work does not establish fault tolerance for an entire computation.",
+        "title": "Quantum Error Correction Research Accelerates as Industry Eyes Fault Tolerance",
+        "url": "https://techstrong.it/featured/quantum-error-correction-research-accelerates-as-industry-eyes-fault-tolerance/",
+        "category": "quantum",
+        "image": "https://techstrong.it/wp-content/uploads/2026/11/Quantum-Error-Correction-Sphere.jpg"
+      },
+      {
+        "published": "2026-11-26",
+        "source": "Quantum.world",
+        "summary": "Pasqal, ParityQC and Thales Nederland launched CoPaNA, a three-year European Defence Fund project to develop a blueprint for scalable, fault-tolerant quantum computing. The project focuses on neutral-atom hardware and error correction.",
+        "title": "Pasqal leads EU defense project on neutral-atom error correction",
+        "url": "https://quantum.world/it/daily/2026-11-26",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-25",
+        "published": "2026-11-26",
+        "source": "NVIDIA, IBM and Fermilab announcement (reported by TechSabado)",
+        "summary": "The organizations announced a quantum-classical codesign effort linking NVIDIA accelerated-computing systems with IBM quantum computers to support work on error correction and scientific applications. The announcement also highlighted a GPU-based decoding algorithm and software for evaluating error-correction designs.",
+        "title": "NVIDIA, IBM and Fermilab develop platform for quantum computing",
+        "url": "https://techsabado.com/2026/11/26/tech-news-nvidia-ibm-and-fermilab-develop-platform-for-quantum-computing/",
+        "category": "quantum",
+        "image": "https://techsabado.com/wp-content/uploads/2026/11/ibm-nvidia-fermilab.jpeg"
+      },
+      {
+        "published": "2026-11-26",
         "source": "Quantum Zeitgeist",
-        "summary": "Riverlane researchers reported simulated directional error-correcting codes that use up to roughly one-third fewer qubits than a standard comparison while matching its protection on common superconducting-chip layouts. The results could lower the hardware overhead of error correction.",
-        "title": "New quantum codes cut qubit count for error correction by a third",
-        "url": "https://quantumzeitgeist.com/riverlane-quantum-error-correction-codes-cut/",
+        "summary": "A Riverlane team described directional quantum error-correcting codes designed for square-grid superconducting hardware, with performance assessed in simulations. The outlet reports the code families could reduce physical-qubit requirements relative to the rotated toric code; this is a simulated result, not a hardware demonstration.",
+        "title": "Riverlane’s Code Cuts Qubit Count For Error Correction By A Third",
+        "url": "https://quantumzeitgeist.com/qubit-count-error-correction-riverlane-code/",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-codes-cut-qubit-count-error-1200x630.png"
-      },
-      {
-        "published": "2026-11-25",
-        "source": "ScienceDaily",
-        "summary": "Researchers from IBM and the University of Chicago reported a quantum-computing experiment completed in 15 minutes, using encoded circuits and error detection to establish a lower bound on result fidelity. The team described the result as a verifiable quantum-advantage demonstration.",
-        "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-        "category": "quantum",
-        "image": "https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp"
-      },
-      {
-        "published": "2026-11-24",
-        "source": "Quantum State",
-        "summary": "The U.S. Department of Energy awarded $12 million to a Harvard-led collaboration for research into AI-designed quantum error correction. The project includes QuEra, NVIDIA, Anthropic, MIT, Cornell and national laboratories.",
-        "title": "DOE awards $12 million to Harvard-led team for AI-designed quantum error correction",
-        "url": "https://quantumstate.news/",
-        "category": "quantum",
-        "image": "https://quantumstate.news/opengraph-image?ef9f1bfa4db36a31"
-      },
-      {
-        "published": "2026-11-25",
-        "source": "QuantumWire",
-        "summary": "Quantum X Labs said its error-correction decoder is available through NVIDIA’s CUDA-Q QEC library. In the company’s reported benchmark on Google’s public hardware data, it produced 12–13% fewer logical errors than PyMatching.",
-        "title": "Quantum X Labs decoder integrated with NVIDIA CUDA-Q QEC",
-        "url": "http://quantumwire.com/index.php/article/17955795508144.html",
-        "category": "quantum",
-        "image": ""
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-code-cuts-qubit-count-for-error-correction.png"
       }
     ]
   }
