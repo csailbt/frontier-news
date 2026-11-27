@@ -1,107 +1,71 @@
 {
-  "updated": "2026-11-26T22:12:53.486Z",
+  "updated": "2026-11-27T21:52:49.932Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-26",
+        "published": "2026-11-27",
         "source": "Reuters",
-        "summary": "Nvidia has told manufacturing partners to halt shipments of servers containing its chips to Malaysia, Singapore, Thailand and Indonesia, Reuters reported, citing the Financial Times. The move follows new US export-licensing requirements for advanced chips in the region, intended to restrict Chinese access.",
-        "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports",
-        "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/",
+        "summary": "New U.S. restrictions on access to advanced computing are adding pressure to Chinese AI developers’ model roadmaps. Reuters reports Z.AI’s next flagship may slip into 2027, while Moonshot AI says losing overseas compute could stretch its major-release cycle from six months to a year or longer.",
+        "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868457",
         "category": "ai",
-        "image": ""
+        "image": "https://img.taipeitimes.com/images/2026/11/27/P09-261127-326.jpg"
       },
       {
-        "published": "2026-11-26",
+        "published": "2026-11-27",
+        "source": "Bloomberg",
+        "summary": "SAP is reportedly preparing a restructuring that could eliminate at least 10,000 jobs, about 9% of its workforce, as it reshapes its software business for the AI era. The number and scope of cuts have not been finalized.",
+        "title": "SAP weighs cutting at least 10,000 positions in AI restructuring",
+        "url": "https://bworldonline.com/bloomberg/2026/11/27/797239/sap-weighs-cutting-at-least-10000-positions-in-ai-restructuring/",
+        "category": "ai",
+        "image": "http://bworldonline.com/wp-content/uploads/2026/11/476721400.jpg"
+      },
+      {
+        "published": "2026-11-27",
         "source": "Reuters",
-        "summary": "US chip restrictions and safeguards against model distillation are putting pressure on Chinese AI developers, Reuters reported. Z.AI’s planned GLM-5.5 release has slipped, while Moonshot AI reportedly expects its model-release interval could lengthen if access to overseas computing is cut off.",
-        "title": "US chip curbs and distillation crackdown threaten Chinese AI model development",
-        "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/",
+        "summary": "SAP is preparing to cut a sizeable number of jobs, according to people familiar with the matter. Reuters’ report follows Bloomberg’s report of potential cuts of at least 10,000 as the company restructures around AI.",
+        "title": "Software giant SAP weighs major job cuts as AI transforms sector, sources say",
+        "url": "https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-11-26",
-        "source": "Bank of England",
-        "summary": "The Bank of England warned that the scale and complexity of AI-related financing could amplify financial stress. It estimated hyperscalers’ debt and off-balance-sheet commitments at just over $4 trillion, and said their 2026 bond issuance is set to exceed $305 billion.",
-        "title": "Financial Stability Report — November 2026",
-        "url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
+        "published": "2026-11-27",
+        "source": "NVIDIA / Hugging Face release, reported by Deyron Labs",
+        "summary": "Nvidia published weights, a tokenizer and inference code for Nemotron-Labs-Image-30B-A3B, an autoregressive image-generation model. The release is licensed for non-commercial research and evaluation.",
+        "title": "NVIDIA Nemotron-Labs-Image-30B-A3B: open weights",
+        "url": "https://deyronlabs.com/en/news/nvidia-nemotron-labs-image-30b-a3b/",
         "category": "ai",
-        "image": ""
+        "image": "https://deyronlabs.com/images/news/nvidia-nemotron-labs-image-30b-a3b.jpg"
       },
       {
-        "published": "2026-11-26",
-        "source": "Reuters",
-        "summary": "Switzerland’s Federal Office for Cybersecurity reported five recent attacks involving AI agents against companies and critical-infrastructure operators. In four cases, systems were compromised, according to the agency.",
-        "title": "AI agents used in five cyber attacks in Switzerland, government says",
-        "url": "https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/",
+        "published": "2026-11-27",
+        "source": "CNBC",
+        "summary": "SAP said it is continuously reviewing how its organization and workforce need to evolve as AI changes its business environment, while emphasizing that no further measures have been decided. Bloomberg’s report put possible cuts at 10,000 or more.",
+        "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+        "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
         "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-11-26",
-        "source": "Press Information Bureau, Government of India",
-        "summary": "India launched the Chariot-1 model suite under its IndiaAI Mission, comprising an 11-billion-parameter language model and a text-to-speech model. The government said both were pretrained from scratch in India, with development tailored to the country’s linguistic diversity.",
-        "title": "India AI Mission-supported Chariot-1 Foundation Models Launched",
-        "url": "https://pib.gov.in/PressReleseDetail.aspx?PRID=2341725&reg=6&lang=1",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-11-26",
-        "source": "Reuters",
-        "summary": "The Bank of England’s warning, reported by Reuters, put hyperscalers’ total debt and off-balance-sheet commitments at more than $4 trillion and highlighted the risks of increasingly complex AI financing. The report said a reassessment of expected AI revenues could put pressure on these commitments.",
-        "title": "BOE warns scale and breadth of AI financing poses threat to financial stability",
-        "url": "https://www.morningstar.com/news/dow-jones/202611262294/boe-warns-scale-and-breadth-of-ai-financing-poses-threat-to-financial-stability-update",
-        "category": "ai",
-        "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
+        "image": "https://image.cnbcfm.com/api/v1/image/108120789-1742904573651-gettyimages-159129388-72801932.jpeg?v=1758797166&amp;w=1920&amp;h=1080"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-26",
-        "source": "Interesting Engineering",
-        "summary": "Researchers at the University of Science and Technology of China reported entanglement across 123 qubits encoded in the positions of ultracold rubidium atoms. They demonstrated one- and two-qubit operations on smaller clusters, but did not run a computation across all 123 qubits.",
-        "title": "Chinese researchers achieve quantum entanglement in a network with 123 qubits",
-        "url": "https://tech.yahoo.com/science/articles/chinese-researchers-achieve-quantum-entanglement-130804157.html",
-        "category": "quantum",
-        "image": "https://s.yimg.com/lo/mysterio/api/72ec753c9ec4d363046d60d311def281393444d0c7873533788e304d7f42d509/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finteresting_engineering_646%2F66c1f32d48d9e9bac07a8b381425f069.jpg"
-      },
-      {
-        "published": "2026-11-26",
-        "source": "Techstrong IT",
-        "summary": "JPMorgan Chase and Quantinuum researchers reported running two algorithms with fault-tolerant components on trapped-ion processors, including a portfolio-optimization experiment using 12 logical qubits encoded in 97 physical qubits. They also found that active error correction improved some results, though the work does not establish fault tolerance for an entire computation.",
-        "title": "Quantum Error Correction Research Accelerates as Industry Eyes Fault Tolerance",
-        "url": "https://techstrong.it/featured/quantum-error-correction-research-accelerates-as-industry-eyes-fault-tolerance/",
-        "category": "quantum",
-        "image": "https://techstrong.it/wp-content/uploads/2026/11/Quantum-Error-Correction-Sphere.jpg"
-      },
-      {
-        "published": "2026-11-26",
-        "source": "Quantum.world",
-        "summary": "Pasqal, ParityQC and Thales Nederland launched CoPaNA, a three-year European Defence Fund project to develop a blueprint for scalable, fault-tolerant quantum computing. The project focuses on neutral-atom hardware and error correction.",
-        "title": "Pasqal leads EU defense project on neutral-atom error correction",
-        "url": "https://quantum.world/it/daily/2026-11-26",
+        "published": "2026-11-27",
+        "source": "U.S. Department of Commerce (covered by Quantum.world)",
+        "summary": "The Department of Commerce finalized an award of up to $38 million for Diraq’s silicon-spin quantum-computing research. The funding supports quantum logic units, qubit arrays and manufacturing capabilities.",
+        "title": "Diraq secures up to $38 million in CHIPS R&D funding",
+        "url": "https://quantum.world/it/daily/2026-11-27",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-26",
-        "source": "NVIDIA, IBM and Fermilab announcement (reported by TechSabado)",
-        "summary": "The organizations announced a quantum-classical codesign effort linking NVIDIA accelerated-computing systems with IBM quantum computers to support work on error correction and scientific applications. The announcement also highlighted a GPU-based decoding algorithm and software for evaluating error-correction designs.",
-        "title": "NVIDIA, IBM and Fermilab develop platform for quantum computing",
-        "url": "https://techsabado.com/2026/11/26/tech-news-nvidia-ibm-and-fermilab-develop-platform-for-quantum-computing/",
+        "published": "2026-11-27",
+        "source": "AP News / Business Wire",
+        "summary": "Heuremen announced a service that measures a cloud quantum processor’s current errors before a customer run and uses those measurements to calibrate circuits. In company-reported tests on three processors, calibration improved results across several workloads; the claims are from the company’s release.",
+        "title": "Heuremen launches quantum-hardware audit and calibration service",
+        "url": "https://apnews.com/press-release/business-wire/press-release-9e2df4b9280645f1acd584249e80bde6",
         "category": "quantum",
-        "image": "https://techsabado.com/wp-content/uploads/2026/11/ibm-nvidia-fermilab.jpeg"
-      },
-      {
-        "published": "2026-11-26",
-        "source": "Quantum Zeitgeist",
-        "summary": "A Riverlane team described directional quantum error-correcting codes designed for square-grid superconducting hardware, with performance assessed in simulations. The outlet reports the code families could reduce physical-qubit requirements relative to the rotated toric code; this is a simulated result, not a hardware demonstration.",
-        "title": "Riverlane’s Code Cuts Qubit Count For Error Correction By A Third",
-        "url": "https://quantumzeitgeist.com/qubit-count-error-correction-riverlane-code/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/riverlanes-code-cuts-qubit-count-for-error-correction.png"
+        "image": ""
       }
     ]
   }
