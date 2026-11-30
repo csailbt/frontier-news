@@ -13,75 +13,48 @@
       },
       {
         "published": "2026-11-27",
-        "source": "DeepSeek (as covered by AI Majlis Daily)",
-        "summary": "DeepSeek released DeepSeekMath-V2 with downloadable weights, presenting it as an open model that reached gold-medal-level performance on International Mathematical Olympiad problems. Its approach uses a verifier to assess proofs and feed evaluations back into training; the performance claim is the company’s, as summarized by the source.",
-        "title": "DeepSeek releases open math model claiming Olympiad gold-level performance",
-        "url": "https://aimajlisdaily.com/articles/2026-11-29/",
-        "category": "ai",
-        "image": "https://aimajlisdaily.com/assets/og-image.png"
-      },
-      {
-        "published": "2026-11-29",
-        "source": "The Decoder (via Uncle Cat AI Radar)",
-        "summary": "A UK parliamentary committee asked Anthropic to provide an unredacted METR report concerning the pace of AI-assisted research and development. The request puts transparency around frontier-model safety and capability assessments under public scrutiny.",
+        "source": "UK Parliament · Business, Innovation, Science and Trade Committee",
+        "summary": "Committee chair Liam Byrne asked Anthropic for the unredacted METR report or the omitted material and an explanation of the redactions. The letter requested a response by December 4. It does not disclose the omitted findings.",
         "title": "UK Parliament seeks unredacted Anthropic-linked METR report",
-        "url": "https://mmlong818.github.io/ai-pulse/day/2026-11-29.html",
+        "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
         "category": "ai",
-        "image": "https://mmlong818.github.io/ai-pulse/assets/og-en.png"
+        "image": ""
       }
     ],
     "quantum": [
       {
         "published": "2026-11-29",
         "source": "Phys.org",
-        "summary": "Two independent teams demonstrated autonomous quantum error correction, restoring protected states without repeatedly measuring error syndromes or using real-time feedback. The experiments extended logical-qubit lifetimes beyond those of the best uncorrected physical qubits in their systems.",
-        "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+        "summary": "This November 29 feature compares two Nature Physics papers published November 16. The teams tested ways to protect stored quantum information without repeated error-syndrome measurements. The coverage is not a new experiment.",
+        "title": "Phys.org compares two studies on autonomous quantum error correction",
         "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
         "category": "quantum",
         "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/two-distinct-studies-e.jpg"
       },
       {
-        "published": "2026-11-29",
-        "source": "Quantum Network",
-        "summary": "Researchers from Qedma, IBM, RIKEN and BlueQubit reported observing long-lived magnetization oscillations in a 74-qubit Floquet system using error mitigation on quantum processors. The report says leading classical simulations did not reliably converge on the circuits; this is a research result, not a general demonstration of practical quantum advantage.",
-        "title": "Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits",
-        "url": "https://quantumnet.org.in/news/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-conv",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-217.png"
-      },
-      {
-        "published": "2026-11-29",
-        "source": "Quantum Crier",
-        "summary": "A report describes a 123-qubit ultracold-atom optical-lattice processor developed by researchers at the University of Science and Technology of China, using spin-selective orbital qubits. The result adds to neutral-atom hardware scaling efforts, though the report notes that further improvements are needed for error-corrected systems.",
-        "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits",
-        "url": "https://quantumcrier.com/posts/8a2c78ec.html",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-223.png"
-      },
-      {
-        "published": "2026-11-29",
-        "source": "Quantum Crier",
-        "summary": "Researchers reportedly ran holographic quantum error-correcting codes on IonQ trapped-ion hardware and measured entropy patterns associated with theoretical models of wormhole connectivity and gravitational backreaction. The work uses a quantum processor to explore ideas from quantum information and gravity; it does not demonstrate physical wormholes.",
-        "title": "Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware",
-        "url": "https://quantumcrier.com/posts/5097bebf.html",
+        "published": "2026-11-25",
+        "source": "Corlett, Linden and Skrzypczyk · arXiv preprint",
+        "summary": "The proposal adds an auxiliary transmon to speed measurement. The authors estimate about 40% shorter readout in their modeled best case. They do not report a measured device speedup.",
+        "title": "Bristol preprint models faster superconducting-qubit readout",
+        "url": "https://arxiv.org/abs/2611.34235",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-29",
-        "source": "Quantum Crier",
-        "summary": "A University of Bristol proposal describes ancilla-assisted dispersive readout for superconducting transmons, with the report claiming measurement times about 40% shorter than standard readout. Faster measurement could help address syndrome-extraction timing in quantum error correction, but the item is presented as a proposed method rather than a deployed system.",
-        "title": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%",
-        "url": "https://quantumcrier.com/posts/8b52a278.html",
+        "published": "2026-11-24",
+        "source": "Physical Review Letters",
+        "summary": "The team measured entanglement in a 123-orbit-qubit cluster state in an ultracold-atom optical lattice. The paper also reports single- and two-qubit logical gates. This is an experimental architecture result, not a demonstration of a fault-tolerant computer.",
+        "title": "USTC researchers report entanglement across 123 orbit qubits",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/fxpf-vzxx",
         "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-222.png"
+        "image": ""
       },
       {
-        "published": "2026-11-29",
-        "source": "Quantum Crier",
-        "summary": "BlueQubit announced $150,000 in compute and AI-token grants for eight research teams, selected from more than 160 proposals, according to the report. The supported work includes AI-assisted error correction and quantum simulation, an industry move to fund tools and research alongside hardware development.",
-        "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
-        "url": "https://quantumcrier.com/posts/e6f1c267.html",
+        "published": "2026-11-16",
+        "source": "BlueQubit",
+        "summary": "The $150,000 programme offers three months of AI-token and classical and quantum compute credits. Eight teams were selected from more than 160 proposals. The grants do not establish delivered quantum workloads or experimental results.",
+        "title": "BlueQubit names eight Quantum Flywheel grant teams",
+        "url": "https://www.bluequbit.io/blog/quantum-flywheel-awardees-aws-ibm-nvidia",
         "category": "quantum",
         "image": ""
       }
