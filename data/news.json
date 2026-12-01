@@ -1,62 +1,107 @@
 {
-  "updated": "2026-11-29T21:13:19.743Z",
+  "updated": "2026-12-01T03:43:19.498Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-11-28",
-        "source": "RNA (reporting prior coverage by the Financial Times and Reuters)",
-        "summary": "Nvidia reportedly told manufacturing partners to pause shipments of AI servers to Malaysia, Singapore, Thailand and Indonesia amid tighter U.S. controls intended to limit China’s access to advanced computing. The move could affect data-center investment and highlights the expanding reach of chip export rules.",
-        "title": "Nvidia reportedly halts AI-server shipments to four Southeast Asian countries",
-        "url": "https://www.rnamedia.in/cyber/nvidia-freezes-ai-server-shipments-to-four-asian-nations-as-us-tightens-technology-blockade-on-china/27613",
+        "published": "2026-11-30",
+        "source": "NVIDIA",
+        "summary": "NVIDIA said it is working with Crusoe, Highrise AI, Nebius and SDS AI on AI data-center projects in Israel, with more than 200,000 Blackwell and Rubin GPUs expected to come online in phases through 2030. The buildout would add substantial training and inference capacity in the region.",
+        "title": "NVIDIA and partners power Israel’s AI infrastructure buildout",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx",
         "category": "ai",
-        "image": "https://www.rnamedia.in/wp-content/uploads/2026/11/NVIDIA-Server-Shipments-Halted-at-Port-1024x682.jpg"
+        "image": "https://ml.globenewswire.com/media/2ef25a79-0e69-4f3b-915f-a2c4818d2623/medium/nvidia-ai-infrastructure-buildout-in-israel.jpg"
       },
       {
-        "published": "2026-11-27",
-        "source": "UK Parliament · Business, Innovation, Science and Trade Committee",
-        "summary": "Committee chair Liam Byrne asked Anthropic for the unredacted METR report or the omitted material and an explanation of the redactions. The letter requested a response by December 4. It does not disclose the omitted findings.",
-        "title": "UK Parliament seeks unredacted Anthropic-linked METR report",
-        "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+        "published": "2026-11-30",
+        "source": "SBS News",
+        "summary": "OpenAI leaders Sam Altman and Greg Brockman called for shared, evolving limits on how far AI systems may surpass human capabilities, with stronger safeguards required before systems cross new thresholds. They suggested model monitoring and measures such as perplexity could help inform those limits.",
+        "title": "OpenAI calls for limits on superintelligence to preserve human control",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008871123",
         "category": "ai",
-        "image": ""
+        "image": "https://img.sbs.co.kr/newimg/news/20260527/202187268_1280.jpg"
+      },
+      {
+        "published": "2026-11-30",
+        "source": "Take News",
+        "summary": "Anthropic said it has pushed pretraining of its next frontier model back by at least six weeks, from November to January, as it works on safety and security. The move accompanies a broader shift of staff and resources toward those efforts.",
+        "title": "Anthropic delayed pretraining of upcoming model to improve security, CEO says",
+        "url": "https://take.news/news/f5d970bbd80a-nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel/",
+        "category": "ai",
+        "image": "https://take.news/api/v1/og.php?id=f5d970bbd80a&amp;v=a3716c1aca"
+      },
+      {
+        "published": "2026-12-01",
+        "source": "AI;DR",
+        "summary": "Chinese AI company StepFun released Step 5, a mixture-of-experts model with 600 billion total parameters and 27 billion active parameters, according to the roundup. It supports a one-million-token context window and text, image and video input.",
+        "title": "StepFun releases Step 5, a 600B-parameter multimodal model",
+        "url": "https://aidr.today:8443/date/2026-12-01?lang=en",
+        "category": "ai",
+        "image": "https://aidr.today/api/og/date/2026-12-01.png?lang=en"
+      },
+      {
+        "published": "2026-12-01",
+        "source": "Paktechstan AI",
+        "summary": "OpenAI proposed that frontier AI developers adopt shared capability thresholds and demonstrate adequate safeguards before advancing beyond them. The proposal emphasizes whether increasingly capable models can be reliably monitored, but does not specify enforcement or a timetable.",
+        "title": "OpenAI calls for shared limits on superintelligence to keep humans in control",
+        "url": "https://paktechstan.com/article/openai-calls-for-shared-limits-on-superintelligence-to-keep-humans-in-control",
+        "category": "ai",
+        "image": "https://paktechstan.com/uploads/20261201050535-1378069f73e4.webp"
       }
     ],
     "quantum": [
       {
-        "published": "2026-11-29",
-        "source": "Phys.org",
-        "summary": "This November 29 feature compares two Nature Physics papers published November 16. The teams tested ways to protect stored quantum information without repeated error-syndrome measurements. The coverage is not a new experiment.",
-        "title": "Phys.org compares two studies on autonomous quantum error correction",
-        "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-        "category": "quantum",
-        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/two-distinct-studies-e.jpg"
-      },
-      {
-        "published": "2026-11-25",
-        "source": "Corlett, Linden and Skrzypczyk · arXiv preprint",
-        "summary": "The proposal adds an auxiliary transmon to speed measurement. The authors estimate about 40% shorter readout in their modeled best case. They do not report a measured device speedup.",
-        "title": "Bristol preprint models faster superconducting-qubit readout",
-        "url": "https://arxiv.org/abs/2611.34235",
+        "published": "2026-12-01",
+        "source": "Infleqtion",
+        "summary": "Infleqtion says it will install its Sqale neutral-atom quantum computer at NVIDIA’s Accelerated Quantum Research Center. The companies plan to pair the system with NVIDIA GPUs for research on error correction and hybrid quantum-classical applications.",
+        "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center",
+        "url": "https://infleqtion.com/newsroom/announcements/infleqtion-neutral-atom-quantum-computer-at-nvidia-nvaqc/",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-24",
-        "source": "Physical Review Letters",
-        "summary": "The team measured entanglement in a 123-orbit-qubit cluster state in an ultracold-atom optical lattice. The paper also reports single- and two-qubit logical gates. This is an experimental architecture result, not a demonstration of a fault-tolerant computer.",
-        "title": "USTC researchers report entanglement across 123 orbit qubits",
-        "url": "https://journals.aps.org/prl/abstract/10.1103/fxpf-vzxx",
+        "published": "2026-11-30",
+        "source": "Business Wire (via Morningstar)",
+        "summary": "Quantum error-correction company Riverlane announced a $140 million Series D round, saying it will fund development of its hardware and software and expansion in the U.S. and Asia-Pacific. The round includes strategic technology partners and investors; Riverlane says its tools are designed to work across qubit technologies.",
+        "title": "Riverlane Raises $140 Million Series D Round to Deepen Its Global Lead in Quantum Error Correction Technology",
+        "url": "https://www.morningstar.com/news/business-wire/20261130035218/riverlane-raises-140-million-series-d-round-to-deepen-its-global-lead-in-quantum-error-correction-qec-technology",
         "category": "quantum",
-        "image": ""
+        "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
       },
       {
-        "published": "2026-11-16",
-        "source": "BlueQubit",
-        "summary": "The $150,000 programme offers three months of AI-token and classical and quantum compute credits. Eight teams were selected from more than 160 proposals. The grants do not establish delivered quantum workloads or experimental results.",
-        "title": "BlueQubit names eight Quantum Flywheel grant teams",
-        "url": "https://www.bluequbit.io/blog/quantum-flywheel-awardees-aws-ibm-nvidia",
+        "published": "2026-11-30",
+        "source": "Rigetti Computing (press release via Morningstar)",
+        "summary": "Rigetti disclosed a $15 million investment in Riverlane as part of the funding round and said the companies plan to expand work on real-time error correction for superconducting processors. Their announced plans include integrating Riverlane’s system with Rigetti’s Cepheus-1-108Q processor.",
+        "title": "Rigetti Announces $15M Investment in Riverlane to Accelerate Quantum Error Correction R&D",
+        "url": "https://www.morningstar.com/news/globe-newswire/9885077/rigetti-announces-15m-investment-in-riverlane-to-accelerate-quantum-error-correction-rd",
         "category": "quantum",
-        "image": ""
+        "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png"
+      },
+      {
+        "published": "2026-11-30",
+        "source": "EuroHPC Joint Undertaking",
+        "summary": "EuroHPC selected 16 European quantum-computing startups for the first phase of its Quantum Computing Grand Challenge. The projects will develop technical and industrial roadmaps across approaches including cat qubits, photonics, spin-optical systems and fault-tolerant computing.",
+        "title": "16 European Startups Selected for the Quantum Grand Challenge to Advance European Quantum Computing",
+        "url": "https://www.eurohpc-ju.europa.eu/16-european-startups-selected-quantum-grand-challenge-advance-european-quantum-computing-2026-11-30_en",
+        "category": "quantum",
+        "image": "https://www.eurohpc-ju.europa.eu/sites/default/files/styles/ewcms_metatag_image/public/2026-11/Quantum%20Computing%20Grand%20Challenge.png?h=745bb08b&amp;itok=E3ecFuVN"
+      },
+      {
+        "published": "2026-11-30",
+        "source": "Phys.org (University of Tokyo)",
+        "summary": "University of Tokyo researchers reported a quantum approach to modeling cloud-droplet collisions that matched classical-method accuracy in a proof of concept while using fewer computational resources in their model. The authors note that useful atmospheric-scale applications would require more qubits and operations than current technology can provide.",
+        "title": "Modeling raindrops of all sizes—a quantum computing approach",
+        "url": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
+        "category": "quantum",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/modeling-raindrops-of.jpg"
+      },
+      {
+        "published": "2026-11-30",
+        "source": "Quantum Zeitgeist",
+        "summary": "A report describes Rapids, an FPGA-based decoder designed for real-time surface-code error correction, and says it processed syndrome rounds in under a microsecond. The article reports a 240-fold reduction in logical error rate versus existing real-time hardware decoders for the distance-19 surface code.",
+        "title": "Rapids Decoder Cuts Quantum Error Rate By 240x On FPGAs",
+        "url": "https://quantumzeitgeist.com/rapids-decoder-fpga-cuts-quantum-error/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/rapids-decoder-cuts-quantum-error-rate-1200x630.png"
       }
     ]
   }
