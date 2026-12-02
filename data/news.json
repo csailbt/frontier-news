@@ -3,60 +3,42 @@
   "categories": {
     "ai": [
       {
-        "published": "2026-12-02",
-        "source": "Bloomberg",
-        "summary": "Nvidia CEO Jensen Huang acknowledged under oath that some company chips had been diverted to China, according to lawmakers who questioned him. The admission sharpens scrutiny of export-control enforcement and Nvidia’s role in preventing restricted hardware from reaching China.",
-        "title": "Huang says Nvidia chips were diverted to China, reversing denials",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
         "category": "ai",
-        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iTI2Qg3ilj.U/v0/1200x800.jpg"
-      },
-      {
-        "published": "2026-12-02",
-        "source": "The Register",
-        "summary": "Amazon introduced Ergo, an open-weights model aimed at software engineering and agentic enterprise tasks. Its weights can be downloaded and customized, though the license sets additional terms for some model-as-a-service providers.",
-        "title": "Amazon is back in the LLM race with open-weights Ergo",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-        "category": "ai",
-        "image": "https://image.theregister.com/5313868.jpg?imageId=5313868&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
-      },
-      {
-        "published": "2026-12-02",
-        "source": "Reuters",
-        "summary": "Nvidia general counsel Tim Teter is scheduled to face a closed-door interview with House committees investigating suspected chip diversion to China. The inquiry follows lawmakers’ questioning of Huang and is expected to examine the company’s export-control practices.",
-        "title": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China",
-        "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-        "category": "ai",
+        "published": "2026-12-01",
+        "source": "House Foreign Affairs Committee",
+        "title": "House committee summarizes Huang interview on chip diversion",
+        "summary": "The Republican committee summary says Huang did not deny reports of chip smuggling. It also points to a separate December 2 interview with NVIDIA general counsel Tim Teter. The summary is not the transcript or a finding of a violation.",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
         "image": ""
       },
       {
-        "published": "2026-12-02",
-        "source": "AP",
-        "summary": "The UK’s AI Security Institute warned that AI-assisted development of AI systems is advancing faster than safeguards, according to reporting in the day’s news roundup. The concern highlights the growing policy challenge of keeping oversight aligned with rapidly evolving capabilities.",
-        "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-        "url": "https://www.rutlandherald.com/news/business/ap-technology-summarybrief-at-7-03-a-m-est/article_bf1b7b4d-5848-5664-92dc-612d4fcabe5b.html",
         "category": "ai",
-        "image": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/custom/image/21fa4cf2-cde4-11eb-949b-3b99a2a8f984.jpg?resize=600%2C600"
+        "published": "2026-12-01",
+        "source": "Amazon",
+        "title": "Amazon releases Ergo under an open-weights license",
+        "summary": "Amazon released model weights for Ergo, aimed at software engineering and agent workflows. Its license imposes additional terms on some hosted model services; benchmark claims come from Amazon.",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "image": ""
       },
       {
-        "published": "2026-12-02",
-        "source": "The Verge (via AI IQ)",
-        "summary": "Google is reportedly considering turning Search into a more personal AI agent from 2027, able to use information about a user and take actions on their behalf. The reported direction could reshape Search while raising questions about privacy and how such services are monetized.",
-        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-        "url": "https://myaiiq.com/hi/news/2026-12-02",
         "category": "ai",
-        "image": "https://myaiiq.com/og/ai-iq-v2.png"
+        "published": "2026-12-01",
+        "source": "Cerebras / NVIDIA",
+        "title": "Cerebras and NVIDIA split inference across two kinds of chips",
+        "summary": "The companies say customer data-center deployments have begun. They did not disclose named customers or measured gains over a GPU-only system.",
+        "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+        "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-02",
-        "source": "Soon",
-        "summary": "Researchers reported an end-to-end demonstration of universal fault-tolerant quantum computation using a high-rate error-correcting code. The team linked Quantinuum’s 98-qubit Helios processor to an NVIDIA GPU for real-time decoding, using “quantum kirigami” techniques to perform logical operations.",
-        "title": "Researchers demonstrate quantum computing with real-time error decoding",
-        "url": "https://soon.tech/stories/1337995-quantum-kirigami-demo-uses-real-time-error-decoding",
         "category": "quantum",
-        "image": "https://soon.tech/assets/brand/soon-share-4df3cd7b.png"
+        "published": "2026-12-01",
+        "source": "Brown et al. · arXiv",
+        "title": "Helios tests real-time quantum error decoding",
+        "summary": "The authors report an experimental demonstration pairing a trapped-ion processor with a GPU to decode errors during computation. This is a hardware experiment, not a commercial workload.",
+        "url": "https://arxiv.org/abs/2612.02257",
+        "image": ""
       },
       {
         "published": "2026-12-01",
@@ -68,31 +50,31 @@
         "image": "https://news.mit.edu/sites/default/files/images/202611/MIT-QuantumCodes-01-press.jpg"
       },
       {
-        "published": "2026-12-02",
-        "source": "Quantum Zeitgeist",
-        "summary": "A proposed system called QCXL uses Compute Express Link to connect quantum processors and error-correction controllers. In simulation, it achieved a full feedback-loop latency of 0.91 microseconds at the 99.9th percentile, with up to 410 controllers tested.",
-        "title": "CXL Could Speed Quantum Error Correction Loops to Under 1 Microsecond",
-        "url": "https://quantumzeitgeist.com/quantum-error-correction-sub-microsecond-feedback-loops/",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/cxl-could-speed-quantum-error-correction-loops-to-under-1-microsecond-1200x630.png"
+        "published": "2026-11-30",
+        "source": "Giortamis et al. · arXiv",
+        "title": "A simulated quantum feedback loop runs under a microsecond",
+        "summary": "The preprint reports 0.91 microseconds at the 99.9th percentile in simulation, with 13 to 410 controllers. It does not report this latency on a physical quantum system.",
+        "url": "https://arxiv.org/abs/2612.00193",
+        "image": ""
       },
       {
-        "published": "2026-12-02",
-        "source": "QuantumWire",
-        "summary": "Q-CTRL launched Fire Opal FTQC, a software suite aimed at fault-tolerant quantum computing. Its first announced capability is an algorithmic synthesizer designed to compile operations into fault-tolerant gate sets while reducing overhead.",
-        "title": "Q-CTRL Expands Fire Opal into Fault-Tolerant Quantum Computing",
-        "url": "http://quantumwire.com/article/17961880068177.html",
         "category": "quantum",
+        "published": "2026-12-01",
+        "source": "Q-CTRL",
+        "title": "Q-CTRL releases a compiler tool for fault-tolerant circuits",
+        "summary": "The first Fire Opal FTQC module reduced logical T-gate counts against open-source comparison tools in company benchmarks. This measures the compiled circuits, not a speedup running on quantum hardware.",
+        "url": "https://q-ctrl.com/blog/fire-opal-ftqc-brings-performance-software-to-fault-tolerant-quantum-computing",
         "image": ""
       },
       {
         "published": "2026-12-01",
-        "source": "GlobeNewswire",
+        "source": "Classiq / Diraq",
         "summary": "Classiq and silicon-spin-qubit company Diraq announced a collaboration to connect quantum software development with Diraq’s hardware architecture. They said the work will focus on a hardware-aligned path from application development through fault-tolerant compilation and execution planning.",
-        "title": "Classiq and Diraq Collaborate to Advance Fault-Tolerant Quantum Computing on Silicon",
+        "title": "Classiq and Diraq plan a fault-tolerant software workflow for silicon qubits",
         "url": "https://www.globenewswire.com/news-release/2026/12/01/3412763/0/en/classiq-and-diraq-collaborate-to-advance-fault-tolerant-quantum-computing-on-silicon.html",
         "category": "quantum",
-        "image": "https://ml-eu.globenewswire.com/Resource/Download/eccc68cd-52eb-423e-873d-407a7d18dada"
+        "image": ""
       }
     ]
   }
