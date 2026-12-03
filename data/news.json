@@ -1,78 +1,87 @@
 {
-  "updated": "2026-12-02T11:41:46.938Z",
+  "updated": "2026-12-03T15:45:36.280Z",
   "categories": {
     "ai": [
       {
+        "published": "2026-12-03",
+        "source": "Reuters",
+        "summary": "Nvidia CEO Jensen Huang is due to face the Senate Banking Committee over how advanced Nvidia AI chips have reached China and the effectiveness of export controls. The hearing spotlights national-security concerns and competing arguments over whether US chip sales abroad help or undermine America’s AI advantage.",
+        "title": "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing",
+        "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
         "category": "ai",
-        "published": "2026-12-01",
-        "source": "House Foreign Affairs Committee",
-        "title": "House committee summarizes Huang interview on chip diversion",
-        "summary": "The Republican committee summary says Huang did not deny reports of chip smuggling. It also points to a separate December 2 interview with NVIDIA general counsel Tim Teter. The summary is not the transcript or a finding of a violation.",
-        "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
         "image": ""
       },
       {
+        "published": "2026-12-03",
+        "source": "NPR",
+        "summary": "In prepared remarks for his Senate appearance, Huang said Nvidia has a clearer understanding of how restricted chips may be obtained and is strengthening its response. Lawmakers are also scrutinizing a Justice Department investigation into possible chip smuggling and Nvidia’s export-control practices.",
+        "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
         "category": "ai",
-        "published": "2026-12-01",
-        "source": "Amazon",
-        "title": "Amazon releases Ergo under an open-weights license",
-        "summary": "Amazon released model weights for Ergo, aimed at software engineering and agent workflows. Its license imposes additional terms on some hosted model services; benchmark claims come from Amazon.",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "image": ""
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4760x2678+0+248/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fab%2Fba34f7d7451496112acdce630221%2Fgettyimages-2307680458.jpg"
       },
       {
+        "published": "2026-12-03",
+        "source": "The Financial Times",
+        "summary": "Former Google chief scientist Jeff Dean has raised $1.2 billion in seed funding for Discovery Loop, an AI startup focused on research and engineering. The unusually large round signals investor appetite for ventures aiming to use AI to automate scientific and technical work.",
+        "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup",
+        "url": "https://uk.finance.yahoo.com/news/former-google-chief-scientist-jeff-171439921.html",
         "category": "ai",
-        "published": "2026-12-01",
-        "source": "Cerebras / NVIDIA",
-        "title": "Cerebras and NVIDIA split inference across two kinds of chips",
-        "summary": "The companies say customer data-center deployments have begun. They did not disclose named customers or measured gains over a GPU-only system.",
-        "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
         "image": ""
       }
     ],
     "quantum": [
       {
+        "published": "2026-12-03",
+        "source": "Quantinuum (company announcement)",
+        "summary": "Quantinuum reported a fault-tolerant logical computation on its Helios machine in which NVIDIA GPU decoding informed operations during a live run. The company said the approach reduced the effective logical error rate from 10.79% to 0.719% per operation layer; the result is described in a newly published paper.",
+        "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+        "url": "https://kyodonewsprwire.jp/release/202612021502",
         "category": "quantum",
-        "published": "2026-12-01",
-        "source": "Brown et al. · arXiv",
-        "title": "Helios tests real-time quantum error decoding",
-        "summary": "The authors report an experimental demonstration pairing a trapped-ion processor with a GPU to decode errors during computation. This is a hardware experiment, not a commercial workload.",
-        "url": "https://arxiv.org/abs/2612.02257",
+        "image": "https://kyodonewsprwire.jp/prwfile/release/M107864/202612021502/_prw_OI1fl_9k9cG9E2.jpg"
+      },
+      {
+        "published": "2026-12-03",
+        "source": "Quantum Computing Report",
+        "summary": "Sparrow Quantum and academic collaborators reported a semiconductor spin–photon interface that exceeded 90% across key device metrics. The preprint also describes Bell-inequality violation and multi-photon entanglement, a potential route to reducing the hardware overhead of photonic quantum computing.",
+        "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics",
+        "url": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-31.png"
+      },
+      {
+        "published": "2026-12-03",
+        "source": "QuantumWire",
+        "summary": "Haiqu released Orqid, a software toolkit for combining quantum error-correction codes with algorithms and evaluating their performance on near-term hardware. The toolkit is aimed at the early fault-tolerant regime, where error correction and error-mitigation methods are used together.",
+        "title": "Haiqu Releases Orqid to Test Error Correction for Quantum Algorithms",
+        "url": "http://quantumwire.com/index.php/article/17962910378203.html",
+        "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-01",
-        "source": "MIT News",
-        "summary": "MIT and Northeastern researchers introduced SOGRAND, a decoding method that uses probability information to identify and correct errors. In simulations, it reduced unfixable errors by more than two orders of magnitude versus standard baselines; hardware testing remains future work.",
-        "title": "New study improves error correction in quantum systems",
-        "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+        "published": "2026-12-03",
+        "source": "The Quantum Insider",
+        "summary": "ParityQC, Pasqal and Thales launched CoPaNA, a three-year European Defence Fund project to develop a scalable, error-tolerant neutral-atom quantum computer. Pasqal is leading hardware development, ParityQC is contributing architecture and error-correction work, and Thales Nederland is defining defense applications.",
+        "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
+        "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
         "category": "quantum",
-        "image": "https://news.mit.edu/sites/default/files/images/202611/MIT-QuantumCodes-01-press.jpg"
+        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/CoPaNA-Kickoff-9-%C2%A9Bernd-Linke-1280x850-1.jpg"
       },
       {
+        "published": "2026-12-03",
+        "source": "QuantumWire",
+        "summary": "NVIDIA described work using its Groq 3 LPX systems for quantum error-correction decoding, reporting up to five times higher accuracy and nearly 14 times faster performance in its tests. The announcement also highlighted a Quantum Machines integration connecting its controller to CUDA-Q decoders through NVQLink.",
+        "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+        "url": "http://quantumwire.com/article/17962703408187.html",
         "category": "quantum",
-        "published": "2026-11-30",
-        "source": "Giortamis et al. · arXiv",
-        "title": "A simulated quantum feedback loop runs under a microsecond",
-        "summary": "The preprint reports 0.91 microseconds at the 99.9th percentile in simulation, with 13 to 410 controllers. It does not report this latency on a physical quantum system.",
-        "url": "https://arxiv.org/abs/2612.00193",
         "image": ""
       },
       {
-        "category": "quantum",
-        "published": "2026-12-01",
-        "source": "Q-CTRL",
-        "title": "Q-CTRL releases a compiler tool for fault-tolerant circuits",
-        "summary": "The first Fire Opal FTQC module reduced logical T-gate counts against open-source comparison tools in company benchmarks. This measures the compiled circuits, not a speedup running on quantum hardware.",
-        "url": "https://q-ctrl.com/blog/fire-opal-ftqc-brings-performance-software-to-fault-tolerant-quantum-computing",
-        "image": ""
-      },
-      {
-        "published": "2026-12-01",
-        "source": "Classiq / Diraq",
-        "summary": "Classiq and silicon-spin-qubit company Diraq announced a collaboration to connect quantum software development with Diraq’s hardware architecture. They said the work will focus on a hardware-aligned path from application development through fault-tolerant compilation and execution planning.",
-        "title": "Classiq and Diraq plan a fault-tolerant software workflow for silicon qubits",
-        "url": "https://www.globenewswire.com/news-release/2026/12/01/3412763/0/en/classiq-and-diraq-collaborate-to-advance-fault-tolerant-quantum-computing-on-silicon.html",
+        "published": "2026-12-02",
+        "source": "Markets Insider",
+        "summary": "IQM announced a purchase agreement with Türkiye’s scientific and technological research council to supply a 54-qubit Radiance R3 system, which it says will be the country’s largest quantum computer. It would be IQM’s first system deployed in Türkiye.",
+        "title": "Quantum Leap: Nvidia takes new quantum error correction approach",
+        "url": "https://markets.businessinsider.com/news/stocks/quantum-leap-nvidia-takes-new-quantum-error-correction-approach-1036819243",
         "category": "quantum",
         "image": ""
       }
