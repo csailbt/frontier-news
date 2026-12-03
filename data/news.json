@@ -4,84 +4,84 @@
     "ai": [
       {
         "published": "2026-12-03",
-        "source": "Reuters",
-        "summary": "Nvidia CEO Jensen Huang is due to face the Senate Banking Committee over how advanced Nvidia AI chips have reached China and the effectiveness of export controls. The hearing spotlights national-security concerns and competing arguments over whether US chip sales abroad help or undermine America’s AI advantage.",
-        "title": "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing",
-        "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+        "source": "U.S. Senate Banking Committee",
+        "summary": "NVIDIA CEO Jensen Huang appeared in a public hearing on export-control oversight. His prepared statement describes the company's account and planned compliance changes; it is not a committee finding.",
+        "title": "Senate reviews NVIDIA and U.S. chip export controls",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-03",
-        "source": "NPR",
-        "summary": "In prepared remarks for his Senate appearance, Huang said Nvidia has a clearer understanding of how restricted chips may be obtained and is strengthening its response. Lawmakers are also scrutinizing a Justice Department investigation into possible chip smuggling and Nvidia’s export-control practices.",
-        "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+        "published": "2026-12-02",
+        "source": "ONCD / NSA / CISA",
+        "summary": "U.S. officials urged faster migration to post-quantum standards after disclosures by AI companies. Their joint assessment does not identify an immediate, widespread threat to the cryptography discussed.",
+        "title": "U.S. agencies urge faster encryption upgrades",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
         "category": "ai",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4760x2678+0+248/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fff%2Fab%2Fba34f7d7451496112acdce630221%2Fgettyimages-2307680458.jpg"
+        "image": ""
       },
       {
-        "published": "2026-12-03",
-        "source": "The Financial Times",
-        "summary": "Former Google chief scientist Jeff Dean has raised $1.2 billion in seed funding for Discovery Loop, an AI startup focused on research and engineering. The unusually large round signals investor appetite for ventures aiming to use AI to automate scientific and technical work.",
-        "title": "Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup",
-        "url": "https://uk.finance.yahoo.com/news/former-google-chief-scientist-jeff-171439921.html",
+        "published": "2026-12-02",
+        "source": "Discovery Loop",
+        "summary": "The startup says Radical Ventures and Khosla Ventures led a seed round for AI-assisted science and engineering. Its early internal experiments do not establish independent performance gains.",
+        "title": "Discovery Loop says it closed a $1.2B seed round",
+        "url": "https://www.discoveryloop.com/blog/our-seed-round/",
         "category": "ai",
         "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-03",
-        "source": "Quantinuum (company announcement)",
-        "summary": "Quantinuum reported a fault-tolerant logical computation on its Helios machine in which NVIDIA GPU decoding informed operations during a live run. The company said the approach reduced the effective logical error rate from 10.79% to 0.719% per operation layer; the result is described in a newly published paper.",
-        "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
-        "url": "https://kyodonewsprwire.jp/release/202612021502",
-        "category": "quantum",
-        "image": "https://kyodonewsprwire.jp/prwfile/release/M107864/202612021502/_prw_OI1fl_9k9cG9E2.jpg"
-      },
-      {
-        "published": "2026-12-03",
-        "source": "Quantum Computing Report",
-        "summary": "Sparrow Quantum and academic collaborators reported a semiconductor spin–photon interface that exceeded 90% across key device metrics. The preprint also describes Bell-inequality violation and multi-photon entanglement, a potential route to reducing the hardware overhead of photonic quantum computing.",
-        "title": "Sparrow Quantum Demonstrates Deterministic Spin–Photon Entanglement Above 90% Fidelity Across All Key Device Metrics",
-        "url": "https://quantumcomputingreport.com/sparrow-quantum-demonstrates-deterministic-spin-photon-entanglement-above-90-fidelity-across-all-key-device-metrics/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-31.png"
-      },
-      {
-        "published": "2026-12-03",
-        "source": "QuantumWire",
-        "summary": "Haiqu released Orqid, a software toolkit for combining quantum error-correction codes with algorithms and evaluating their performance on near-term hardware. The toolkit is aimed at the early fault-tolerant regime, where error correction and error-mitigation methods are used together.",
-        "title": "Haiqu Releases Orqid to Test Error Correction for Quantum Algorithms",
-        "url": "http://quantumwire.com/index.php/article/17962910378203.html",
+        "published": "2026-12-02",
+        "source": "Quantinuum",
+        "summary": "A Helios experiment used GPU decoding to steer a logical operation during the run. This is a specific hardware demonstration, not a larger fault-tolerant computer or commercial workload.",
+        "title": "Helios experiment uses live GPU decoding",
+        "url": "https://www.prnewswire.com/news-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding-302955091.html",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-03",
-        "source": "The Quantum Insider",
-        "summary": "ParityQC, Pasqal and Thales launched CoPaNA, a three-year European Defence Fund project to develop a scalable, error-tolerant neutral-atom quantum computer. Pasqal is leading hardware development, ParityQC is contributing architecture and error-correction work, and Thales Nederland is defining defense applications.",
-        "title": "ParityQC And Partners Launch CoPaNA Project in Innsbruck",
-        "url": "https://thequantuminsider.com/2026/12/03/parityqc-and-partners-launch-copana-project-in-innsbruck/",
-        "category": "quantum",
-        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/CoPaNA-Kickoff-9-%C2%A9Bernd-Linke-1280x850-1.jpg"
-      },
-      {
-        "published": "2026-12-03",
-        "source": "QuantumWire",
-        "summary": "NVIDIA described work using its Groq 3 LPX systems for quantum error-correction decoding, reporting up to five times higher accuracy and nearly 14 times faster performance in its tests. The announcement also highlighted a Quantum Machines integration connecting its controller to CUDA-Q decoders through NVQLink.",
-        "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-        "url": "http://quantumwire.com/article/17962703408187.html",
+        "published": "2026-11-30",
+        "source": "Sárközi et al. · arXiv preprint",
+        "summary": "The experimental device exceeded 90% spin–photon entanglement fidelity. Researchers directly validated entanglement up to four qubits; the extension to 12 was projected.",
+        "title": "Sparrow collaborators report on-demand spin–photon entanglement",
+        "url": "https://arxiv.org/abs/2611.40634",
         "category": "quantum",
         "image": ""
       },
       {
         "published": "2026-12-02",
-        "source": "Markets Insider",
-        "summary": "IQM announced a purchase agreement with Türkiye’s scientific and technological research council to supply a 54-qubit Radiance R3 system, which it says will be the country’s largest quantum computer. It would be IQM’s first system deployed in Türkiye.",
-        "title": "Quantum Leap: Nvidia takes new quantum error correction approach",
-        "url": "https://markets.businessinsider.com/news/stocks/quantum-leap-nvidia-takes-new-quantum-error-correction-approach-1036819243",
+        "source": "Haiqu",
+        "summary": "The software and open QECX format allow researchers to compare error-correction schemes in simulation. The release itself is not a new quantum-hardware result.",
+        "title": "Haiqu releases Orqid for testing error-corrected algorithms",
+        "url": "https://www.haiqu.ai/blog/introducing-orqid",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-02",
+        "source": "NVIDIA Technical Blog",
+        "summary": "The vendor reports decoding benchmarks for specialized classical hardware. These tests are separate from the Quantinuum live GPU experiment and are not an end-to-end quantum workload gain.",
+        "title": "NVIDIA benchmarks Groq hardware on quantum decoding",
+        "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-01",
+        "source": "IQM",
+        "summary": "IQM says TÜBİTAK signed an agreement for a 54-physical-qubit Radiance R3 system, with operations planned in 2027. The announcement does not establish delivery or use.",
+        "title": "IQM announces Türkiye research-system purchase agreement",
+        "url": "https://iqm.tech/press-releases/iqm-to-deploy-turkiyes-largest-quantum-computer-as-the-country-builds-its-quantum-capabilities/",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-11-24",
+        "source": "Pasqal",
+        "summary": "Pasqal announced a three-year European research project with ParityQC and Thales Nederland. The kickoff is a research commitment, not a delivered fault-tolerant system.",
+        "title": "Pasqal announces CoPaNA neutral-atom research collaboration",
+        "url": "https://www.pasqal.com/fr/newsroom/pasqal-leads-european-defence-fund-project-to-advance-fault-tolerant-quantum-computing-with-neutral-atoms/",
         "category": "quantum",
         "image": ""
       }
