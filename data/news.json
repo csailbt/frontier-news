@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-03T15:45:36.280Z",
+  "updated": "2026-12-04T21:26:02.677Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-03",
-        "source": "U.S. Senate Banking Committee",
-        "summary": "NVIDIA CEO Jensen Huang appeared in a public hearing on export-control oversight. His prepared statement describes the company's account and planned compliance changes; it is not a committee finding.",
-        "title": "Senate reviews NVIDIA and U.S. chip export controls",
-        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "published": "2026-12-04",
+        "source": "Axios",
+        "summary": "AI coding startup Cognition said it raised more than $3 billion at a $78 billion post-money valuation. The company reported a $1.4 billion revenue run rate, up from $900 million in September.",
+        "title": "AI coding startup Cognition now worth $78 billion",
+        "url": "http://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-02",
-        "source": "ONCD / NSA / CISA",
-        "summary": "U.S. officials urged faster migration to post-quantum standards after disclosures by AI companies. Their joint assessment does not identify an immediate, widespread threat to the cryptography discussed.",
-        "title": "U.S. agencies urge faster encryption upgrades",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+        "published": "2026-12-04",
+        "source": "Associated Press",
+        "summary": "Nvidia CEO Jensen Huang faced bipartisan Senate scrutiny over export controls and the diversion of AI chips to China. Huang acknowledged that computers containing Nvidia chips were likely being smuggled, while saying the supply chain was difficult to monitor.",
+        "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
+        "url": "https://apnews.com/article/5ef290618ce0d23bce28ceac640e6f44",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-02",
-        "source": "Discovery Loop",
-        "summary": "The startup says Radical Ventures and Khosla Ventures led a seed round for AI-assisted science and engineering. Its early internal experiments do not establish independent performance gains.",
-        "title": "Discovery Loop says it closed a $1.2B seed round",
-        "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+        "published": "2026-12-04",
+        "source": "Le Monde",
+        "summary": "Reporting on Huang’s Senate testimony, Le Monde said he acknowledged that computers with Nvidia chips were being smuggled into China and conceded he should have taken the risk more seriously. The hearing centered on national-security concerns and the effectiveness of export controls.",
+        "title": "'I should have been more careful': Grilled by US senators, Jensen Huang admits Nvidia chips were smuggled to China",
+        "url": "https://www.lemonde.fr/en/international/article/2026/12/04/i-should-have-been-more-careful-grilled-by-us-senators-jensen-huang-admits-nvidia-chips-were-smuggled-to-china_6794944_4.html",
         "category": "ai",
         "image": ""
+      },
+      {
+        "published": "2026-12-04",
+        "source": "LAist / KQED",
+        "summary": "Amazon began removing some AI chatbot toys after consumer groups raised concerns about unsafe conversations with children. Amazon said sellers of AI-enabled toys must receive pre-approval and meet additional safety and privacy requirements.",
+        "title": "Amazon unlists most AI chatbot toys over child safety concerns",
+        "url": "https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns",
+        "category": "ai",
+        "image": "https://scpr.brightspotcdn.com/dims4/default/aa74a0a/2147483647/strip/true/crop/1536x806+0+109/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F07%2F74%2F0bcd266d4df8a9bc47b35aad0851%2F261116-social-companion-toys-md-04-kqed-58f723de-1536x1025.jpg"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-02",
-        "source": "Quantinuum",
-        "summary": "A Helios experiment used GPU decoding to steer a logical operation during the run. This is a specific hardware demonstration, not a larger fault-tolerant computer or commercial workload.",
-        "title": "Helios experiment uses live GPU decoding",
-        "url": "https://www.prnewswire.com/news-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding-302955091.html",
+        "published": "2026-12-04",
+        "source": "DongA Science",
+        "summary": "A team led by researchers at the University of Science and Technology of China demonstrated a set of logical operations on a 107-qubit superconducting processor while using surface-code error correction. The result is a step toward fault-tolerant computation, though the report notes the demonstrated operations remain far from practical performance.",
+        "title": "USTC team advances universal superconducting quantum computer with error-corrected logic gates",
+        "url": "https://dongascience.com/en/news/81260",
+        "category": "quantum",
+        "image": "https://image.dongascience.com/Photo/2026/12/17963674453665.png"
+      },
+      {
+        "published": "2026-12-04",
+        "source": "Quantum Today",
+        "summary": "Quantinuum reported a universal logical computation on its Helios system in which real-time GPU decoding informed decisions during the computation. The demonstration links quantum error correction with classical GPU processing; the company described it as a first for the field.",
+        "title": "Quantinuum Runs First Universal Fault-Tolerant Logic Gates on Helios",
+        "url": "https://quantum-today.com/",
+        "category": "quantum",
+        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+      },
+      {
+        "published": "2026-12-04",
+        "source": "Quantum.world",
+        "summary": "Researchers demonstrated separately fabricated components for a wafer-scale photonics platform combining III–V materials with silicon nitride, including photon sources, lasers, interferometers and detectors. The components have not yet been integrated into a complete platform.",
+        "title": "Researchers combine III–V materials and silicon nitride for quantum photonics",
+        "url": "https://quantum.world/daily/2026-12-04",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-11-30",
-        "source": "Sárközi et al. · arXiv preprint",
-        "summary": "The experimental device exceeded 90% spin–photon entanglement fidelity. Researchers directly validated entanglement up to four qubits; the extension to 12 was projected.",
-        "title": "Sparrow collaborators report on-demand spin–photon entanglement",
-        "url": "https://arxiv.org/abs/2611.40634",
+        "published": "2026-12-04",
+        "source": "AZoQuantum",
+        "summary": "Haiqu announced Orqid, a software toolkit for studying how quantum error-correction codes and algorithms may perform on early fault-tolerant hardware. The toolkit includes compilation and simulation features for comparing codes, decoders and noise models.",
+        "title": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
+        "url": "https://www.azoquantum.com/News.aspx?newsID=11337",
         "category": "quantum",
-        "image": ""
+        "image": "https://www.azoquantum.com/images/news/ThumbForNews_11337_17963560286247906.jpg"
       },
       {
-        "published": "2026-12-02",
-        "source": "Haiqu",
-        "summary": "The software and open QECX format allow researchers to compare error-correction schemes in simulation. The release itself is not a new quantum-hardware result.",
-        "title": "Haiqu releases Orqid for testing error-corrected algorithms",
-        "url": "https://www.haiqu.ai/blog/introducing-orqid",
+        "published": "2026-12-04",
+        "source": "News21",
+        "summary": "Atom Computing announced plans to invest a projected $200 million over five years in a new Boulder facility for research, microfabrication, manufacturing and software validation. The company expects the site to create more than 200 jobs and substantially expand its local workforce.",
+        "title": "Atom Computing plans $200 million Boulder facility",
+        "url": "https://news21.cz/en/archive/",
         "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-02",
-        "source": "NVIDIA Technical Blog",
-        "summary": "The vendor reports decoding benchmarks for specialized classical hardware. These tests are separate from the Quantinuum live GPU experiment and are not an end-to-end quantum workload gain.",
-        "title": "NVIDIA benchmarks Groq hardware on quantum decoding",
-        "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-01",
-        "source": "IQM",
-        "summary": "IQM says TÜBİTAK signed an agreement for a 54-physical-qubit Radiance R3 system, with operations planned in 2027. The announcement does not establish delivery or use.",
-        "title": "IQM announces Türkiye research-system purchase agreement",
-        "url": "https://iqm.tech/press-releases/iqm-to-deploy-turkiyes-largest-quantum-computer-as-the-country-builds-its-quantum-capabilities/",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-11-24",
-        "source": "Pasqal",
-        "summary": "Pasqal announced a three-year European research project with ParityQC and Thales Nederland. The kickoff is a research commitment, not a delivered fault-tolerant system.",
-        "title": "Pasqal announces CoPaNA neutral-atom research collaboration",
-        "url": "https://www.pasqal.com/fr/newsroom/pasqal-leads-european-defence-fund-project-to-advance-fault-tolerant-quantum-computing-with-neutral-atoms/",
-        "category": "quantum",
-        "image": ""
+        "image": "https://news21.cz/assets/og-home-en-v3.jpg"
       }
     ]
   }
