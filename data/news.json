@@ -1,89 +1,116 @@
 {
-  "updated": "2026-12-04T21:26:02.677Z",
+  "updated": "2026-12-05T21:14:19.834Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-04",
-        "source": "Axios",
-        "summary": "AI coding startup Cognition said it raised more than $3 billion at a $78 billion post-money valuation. The company reported a $1.4 billion revenue run rate, up from $900 million in September.",
-        "title": "AI coding startup Cognition now worth $78 billion",
-        "url": "http://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
+        "published": "2026-12-05",
+        "source": "Reuters",
+        "summary": "OpenAI and Anthropic said they will accelerate migration of their systems to post-quantum cryptography, targeting the first half of 2027, after unreleased models helped researchers identify weaknesses in cryptography used to secure the internet. The companies said the findings are not an immediate public threat and do not affect NIST’s post-quantum standards.",
+        "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+        "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-12-05",
+        "source": "Bloomberg",
+        "summary": "Nvidia said it is reevaluating some Taiwan product shipments for compliance with US law. The review comes amid scrutiny over how advanced Nvidia AI chips reached China despite US export restrictions.",
+        "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+        "url": "https://bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-04",
-        "source": "Associated Press",
-        "summary": "Nvidia CEO Jensen Huang faced bipartisan Senate scrutiny over export controls and the diversion of AI chips to China. Huang acknowledged that computers containing Nvidia chips were likely being smuggled, while saying the supply chain was difficult to monitor.",
-        "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
-        "url": "https://apnews.com/article/5ef290618ce0d23bce28ceac640e6f44",
+        "source": "The New Stack",
+        "summary": "Alibaba launched Qwen4-35B-A3B, an open-weight multimodal mixture-of-experts model under the Apache 2.0 license. Alibaba says the model can run on a single GPU when quantized and perform comparably to a considerably larger model in its lineup.",
+        "title": "The Qwen is out of the bottle",
+        "url": "https://thenewstack.io/tns-daily/december-4-2026",
         "category": "ai",
         "image": ""
       },
       {
+        "published": "2026-12-05",
+        "source": "OpenAI",
+        "summary": "OpenAI and Anthropic said researchers at both companies independently found weaknesses in some cryptography protecting internet communications while testing unreleased models. They said they reported the findings to the US government and are speeding up their own post-quantum transition, with critical systems moving sooner.",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "category": "ai",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
+      },
+      {
         "published": "2026-12-04",
-        "source": "Le Monde",
-        "summary": "Reporting on Huang’s Senate testimony, Le Monde said he acknowledged that computers with Nvidia chips were being smuggled into China and conceded he should have taken the risk more seriously. The hearing centered on national-security concerns and the effectiveness of export controls.",
-        "title": "'I should have been more careful': Grilled by US senators, Jensen Huang admits Nvidia chips were smuggled to China",
-        "url": "https://www.lemonde.fr/en/international/article/2026/12/04/i-should-have-been-more-careful-grilled-by-us-senators-jensen-huang-admits-nvidia-chips-were-smuggled-to-china_6794944_4.html",
+        "source": "Financial Times",
+        "summary": "The Financial Times reported that security reviews found OpenAI and Anthropic insufficiently protected against sophisticated state-backed hackers seeking model weights and sensitive research. The report concerned exposure to theft, not a confirmed theft or customer-data breach.",
+        "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06&page=undefined",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-04",
-        "source": "LAist / KQED",
-        "summary": "Amazon began removing some AI chatbot toys after consumer groups raised concerns about unsafe conversations with children. Amazon said sellers of AI-enabled toys must receive pre-approval and meet additional safety and privacy requirements.",
-        "title": "Amazon unlists most AI chatbot toys over child safety concerns",
-        "url": "https://laist.com/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns",
+        "published": "2026-12-05",
+        "source": "The World of AI",
+        "summary": "Google released MedGemma 2, an open model for developers building healthcare applications, according to the publication’s December 5 roundup. The available search results did not provide an original Google announcement URL, so this item links to the roundup reporting the release.",
+        "title": "Google releases MedGemma 2 open models with medical tool calling for healthcare developers",
+        "url": "https://theworldofai.org/ai-news/day/2026-12-05/",
         "category": "ai",
-        "image": "https://scpr.brightspotcdn.com/dims4/default/aa74a0a/2147483647/strip/true/crop/1536x806+0+109/resize/1200x630!/quality/90/?url=http%3A%2F%2Fscpr-brightspot.s3.us-west-2.amazonaws.com%2F07%2F74%2F0bcd266d4df8a9bc47b35aad0851%2F261116-social-companion-toys-md-04-kqed-58f723de-1536x1025.jpg"
+        "image": "https://theworldofai.org/brand/og.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-04",
-        "source": "DongA Science",
-        "summary": "A team led by researchers at the University of Science and Technology of China demonstrated a set of logical operations on a 107-qubit superconducting processor while using surface-code error correction. The result is a step toward fault-tolerant computation, though the report notes the demonstrated operations remain far from practical performance.",
-        "title": "USTC team advances universal superconducting quantum computer with error-corrected logic gates",
-        "url": "https://dongascience.com/en/news/81260",
+        "published": "2026-12-05",
+        "source": "UK Government (GOV.UK)",
+        "summary": "The UK announced more than £140 million for 11 companies to build and evaluate quantum-computing testbeds. The projects span superconducting, trapped-ion, silicon-spin, neutral-atom and photonic approaches, with the results intended to inform future public procurement.",
+        "title": "Britain’s quantum pioneers backed to kickstart new era of reindustrialisation",
+        "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
         "category": "quantum",
-        "image": "https://image.dongascience.com/Photo/2026/12/17963674453665.png"
+        "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
       },
       {
-        "published": "2026-12-04",
-        "source": "Quantum Today",
-        "summary": "Quantinuum reported a universal logical computation on its Helios system in which real-time GPU decoding informed decisions during the computation. The demonstration links quantum error correction with classical GPU processing; the company described it as a first for the field.",
-        "title": "Quantinuum Runs First Universal Fault-Tolerant Logic Gates on Helios",
-        "url": "https://quantum-today.com/",
+        "published": "2026-12-05",
+        "source": "Quantinuum",
+        "summary": "Quantinuum said it was selected for a UK government contract to develop a trapped-ion quantum testbed with Nu Quantum and Riverlane, focused on future fault-tolerant systems. The announcement is part of the wider ProQure programme.",
+        "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+        "url": "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
         "category": "quantum",
-        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+        "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b143aab101b10ee7df29c86_UK-Government-Selects-Quantinuum-Media-Preview.png"
       },
       {
-        "published": "2026-12-04",
-        "source": "Quantum.world",
-        "summary": "Researchers demonstrated separately fabricated components for a wafer-scale photonics platform combining III–V materials with silicon nitride, including photon sources, lasers, interferometers and detectors. The components have not yet been integrated into a complete platform.",
-        "title": "Researchers combine III–V materials and silicon nitride for quantum photonics",
-        "url": "https://quantum.world/daily/2026-12-04",
+        "published": "2026-12-05",
+        "source": "The Quantum Insider",
+        "summary": "Rigetti won a two-year UK contract worth up to £8.4 million to build and operate a full-stack 108-qubit superconducting system at Harwell. Partners will use it to study scaling, error correction, benchmarking and calibration.",
+        "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+        "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+        "category": "quantum",
+        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Rigetti-Quantum-Wavefronts-1.png"
+      },
+      {
+        "published": "2026-12-05",
+        "source": "The Quantum Insider",
+        "summary": "OQC was selected for a ProQure testbed at the UK National Quantum Computing Centre, combining its superconducting hardware with Riverlane’s error-correction technology and Phasecraft’s algorithms. The collaboration plans to explore fault-tolerant computing and materials-modelling applications.",
+        "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+        "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+        "category": "quantum",
+        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png"
+      },
+      {
+        "published": "2026-12-05",
+        "source": "Nasdaq / IQM Quantum Computers",
+        "summary": "IQM will lead the FabriQ consortium under a UK government contract to provide a programmable superconducting quantum-computing testbed. The project will explore quantum error correction and assess technologies and architectures for scaling future systems.",
+        "title": "IQM selected to lead GBP 14 million UK Government quantum computing consortium",
+        "url": "https://view.news.eu.nasdaq.com/view?id=bc2699fcd6d0fbf7feda405eba39e7dae&lang=en&src=listed",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-04",
-        "source": "AZoQuantum",
-        "summary": "Haiqu announced Orqid, a software toolkit for studying how quantum error-correction codes and algorithms may perform on early fault-tolerant hardware. The toolkit includes compilation and simulation features for comparing codes, decoders and noise models.",
-        "title": "Haiqu Launches Orqid, an End-to-End Toolkit for Early Fault-Tolerant Quantum Applications Research",
-        "url": "https://www.azoquantum.com/News.aspx?newsID=11337",
+        "published": "2026-12-05",
+        "source": "QuantumWire",
+        "summary": "Alice & Bob announced a collaboration with Hewlett Packard Enterprise and membership in the Quantum Scaling Alliance. The companies will explore integrating Alice & Bob’s cat-qubit systems with HPE’s high-performance computing, networking, AI and storage capabilities.",
+        "title": "Alice & Bob Announces Strategic Collaboration with HPE and Joins Quantum Scaling Alliance",
+        "url": "http://quantumwire.com/index.php/article/17964451988210.html",
         "category": "quantum",
-        "image": "https://www.azoquantum.com/images/news/ThumbForNews_11337_17963560286247906.jpg"
-      },
-      {
-        "published": "2026-12-04",
-        "source": "News21",
-        "summary": "Atom Computing announced plans to invest a projected $200 million over five years in a new Boulder facility for research, microfabrication, manufacturing and software validation. The company expects the site to create more than 200 jobs and substantially expand its local workforce.",
-        "title": "Atom Computing plans $200 million Boulder facility",
-        "url": "https://news21.cz/en/archive/",
-        "category": "quantum",
-        "image": "https://news21.cz/assets/og-home-en-v3.jpg"
+        "image": ""
       }
     ]
   }
