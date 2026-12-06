@@ -1,116 +1,107 @@
 {
-  "updated": "2026-12-05T21:14:19.834Z",
+  "updated": "2026-12-06T21:10:14.721Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-05",
-        "source": "Reuters",
-        "summary": "OpenAI and Anthropic said they will accelerate migration of their systems to post-quantum cryptography, targeting the first half of 2027, after unreleased models helped researchers identify weaknesses in cryptography used to secure the internet. The companies said the findings are not an immediate public threat and do not affect NIST’s post-quantum standards.",
-        "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
-        "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+        "published": "2026-12-06",
+        "source": "CNBC",
+        "summary": "OpenAI and Anthropic said their unreleased models independently uncovered weaknesses in some cryptography used to protect internet data. The companies reported their findings to the U.S. government and said they are accelerating migration of their own systems to newer cryptographic standards, targeting the first half of 2027.",
+        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+        "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
         "category": "ai",
-        "image": ""
+        "image": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&amp;w=1920&amp;h=1080"
       },
       {
         "published": "2026-12-05",
-        "source": "Bloomberg",
-        "summary": "Nvidia said it is reevaluating some Taiwan product shipments for compliance with US law. The review comes amid scrutiny over how advanced Nvidia AI chips reached China despite US export restrictions.",
-        "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
-        "url": "https://bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+        "source": "Associated Press",
+        "summary": "The companies said the cryptographic weaknesses are not an immediate threat to the public, while emphasizing safeguards to limit misuse of their models. Their disclosure highlights how advanced AI systems may help identify flaws in foundational digital security.",
+        "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+        "url": "https://sentinelcolorado.com/nation-world/nation/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
         "category": "ai",
-        "image": ""
+        "image": "https://sentinelcolorado.com/wp-content/uploads/2026/12/AP26323517703173.jpg"
       },
       {
-        "published": "2026-12-04",
-        "source": "The New Stack",
-        "summary": "Alibaba launched Qwen4-35B-A3B, an open-weight multimodal mixture-of-experts model under the Apache 2.0 license. Alibaba says the model can run on a single GPU when quantized and perform comparably to a considerably larger model in its lineup.",
-        "title": "The Qwen is out of the bottle",
-        "url": "https://thenewstack.io/tns-daily/december-4-2026",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-05",
-        "source": "OpenAI",
-        "summary": "OpenAI and Anthropic said researchers at both companies independently found weaknesses in some cryptography protecting internet communications while testing unreleased models. They said they reported the findings to the US government and are speeding up their own post-quantum transition, with critical systems moving sooner.",
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "category": "ai",
-        "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
-      },
-      {
-        "published": "2026-12-04",
+        "published": "2026-12-06",
         "source": "Financial Times",
-        "summary": "The Financial Times reported that security reviews found OpenAI and Anthropic insufficiently protected against sophisticated state-backed hackers seeking model weights and sensitive research. The report concerned exposure to theft, not a confirmed theft or customer-data breach.",
-        "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06&page=undefined",
+        "summary": "The U.K. business secretary rejected calls to require independent testing of frontier AI models before release, arguing that such a legal requirement would be counterproductive. The position adds to the debate over how governments should oversee increasingly capable AI systems.",
+        "title": "UK business secretary rejects calls to regulate frontier AI models",
+        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-05",
-        "source": "The World of AI",
-        "summary": "Google released MedGemma 2, an open model for developers building healthcare applications, according to the publication’s December 5 roundup. The available search results did not provide an original Google announcement URL, so this item links to the roundup reporting the release.",
-        "title": "Google releases MedGemma 2 open models with medical tool calling for healthcare developers",
-        "url": "https://theworldofai.org/ai-news/day/2026-12-05/",
+        "published": "2026-12-06",
+        "source": "Associated Press",
+        "summary": "A House committee transcript showed Nvidia CEO Jensen Huang repeatedly saying he did not recall or know answers during questioning about chip sales and national-security issues. The testimony puts scrutiny of the company’s role in AI-chip supply chains and export controls in focus.",
+        "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+        "url": "https://lancasteronline.com/business/stock_market/ap-technology-summarybrief-at-4-26-p-m-est/article_a6970ec0-149c-5578-bae6-c1518a51f1da.html",
         "category": "ai",
-        "image": "https://theworldofai.org/brand/og.png"
+        "image": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/custom/image/93da4272-2b56-11eb-811c-8b16acf833b2.jpg?resize=600%2C315"
+      },
+      {
+        "published": "2026-12-06",
+        "source": "Artificial Prism",
+        "summary": "Meta researchers released Mini-Frontier-Lab, a benchmark testing agents on 29 model-development tasks, from pretraining through reinforcement learning. It is designed to measure how effectively agents can carry out AI research work under a fixed compute budget.",
+        "title": "Meta posts Mini-Frontier-Lab to test agent-led model work",
+        "url": "https://artificialprism.com/daily/2026-12-06/",
+        "category": "ai",
+        "image": "https://artificialprism.com/daily/2026-12-06/opengraph-image-1gpc1g?e19302d0f5c0affc"
+      },
+      {
+        "published": "2026-12-06",
+        "source": "AI Business News",
+        "summary": "Stanford researchers reported transferring internal signals among 12 language models spanning eight model families without retraining them. The work explores whether representations learned by different models can be aligned or reused across systems.",
+        "title": "AI models may be building Plato’s vision of one shared factual world",
+        "url": "https://aibusiness.vc/news?open=why-a-10x-surge-in-ai-agents-is-reshaping-custom-silicon-for-aws-and-the-cloud",
+        "category": "ai",
+        "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-05",
-        "source": "UK Government (GOV.UK)",
-        "summary": "The UK announced more than £140 million for 11 companies to build and evaluate quantum-computing testbeds. The projects span superconducting, trapped-ion, silicon-spin, neutral-atom and photonic approaches, with the results intended to inform future public procurement.",
-        "title": "Britain’s quantum pioneers backed to kickstart new era of reindustrialisation",
-        "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+        "published": "2026-12-06",
+        "source": "Quantum Computing Report",
+        "summary": "The UK awarded more than £140 million to 11 companies in the first phase of ProQure, funding prototype testbeds across five quantum hardware approaches. The machines are to undergo independent evaluation, with results informing a possible larger procurement after 2030.",
+        "title": "UK Government Awards Over £140 Million Across 11 Quantum Computing Firms Under ProQure Phase 1",
+        "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
         "category": "quantum",
-        "image": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-81.png"
       },
       {
-        "published": "2026-12-05",
-        "source": "Quantinuum",
-        "summary": "Quantinuum said it was selected for a UK government contract to develop a trapped-ion quantum testbed with Nu Quantum and Riverlane, focused on future fault-tolerant systems. The announcement is part of the wider ProQure programme.",
-        "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-        "url": "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing",
+        "published": "2026-12-06",
+        "source": "Yonhap News Agency / PRNewswire",
+        "summary": "Quantinuum said it won a UK government contract to build a trapped-ion development platform with Nu Quantum and Riverlane. The project is intended to support research toward fault-tolerant systems, including experiments in quantum networking and error correction.",
+        "title": "Quantinuum to Advance Fault-Tolerant Quantum Computing",
+        "url": "https://en.yna.co.kr/view/RPR20261206000500353",
         "category": "quantum",
-        "image": "https://cdn.prod.website-files.com/669960f53cd73aedb80c8f0e/6b143aab101b10ee7df29c86_UK-Government-Selects-Quantinuum-Media-Preview.png"
+        "image": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_en01.jpg"
       },
       {
-        "published": "2026-12-05",
-        "source": "The Quantum Insider",
-        "summary": "Rigetti won a two-year UK contract worth up to £8.4 million to build and operate a full-stack 108-qubit superconducting system at Harwell. Partners will use it to study scaling, error correction, benchmarking and calibration.",
-        "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
-        "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+        "published": "2026-12-06",
+        "source": "The Qubit Report",
+        "summary": "Quantinuum reported a Helios computation using real-time GPU decoding, connected through NVIDIA’s NVQLink platform. The report describes a demonstration integrating decoding, control and logical computation; some supporting decoder performance figures in the article are based on simulated syndromes.",
+        "title": "Quantum Computing Weekly Round-Up: Week Ending December 5, 2026",
+        "url": "https://thequbitreport.com/quantum-computing-weekly-round-up/2026/12/06/quantum-computing-weekly-round-up-week-ending-december-5-2026/",
         "category": "quantum",
-        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Rigetti-Quantum-Wavefronts-1.png"
+        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/X-TQR-Logo-Large-Black-BG-50p.png"
       },
       {
-        "published": "2026-12-05",
-        "source": "The Quantum Insider",
-        "summary": "OQC was selected for a ProQure testbed at the UK National Quantum Computing Centre, combining its superconducting hardware with Riverlane’s error-correction technology and Phasecraft’s algorithms. The collaboration plans to explore fault-tolerant computing and materials-modelling applications.",
-        "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
-        "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
-        "category": "quantum",
-        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-10.24.53-AM.png"
-      },
-      {
-        "published": "2026-12-05",
-        "source": "Nasdaq / IQM Quantum Computers",
-        "summary": "IQM will lead the FabriQ consortium under a UK government contract to provide a programmable superconducting quantum-computing testbed. The project will explore quantum error correction and assess technologies and architectures for scaling future systems.",
-        "title": "IQM selected to lead GBP 14 million UK Government quantum computing consortium",
-        "url": "https://view.news.eu.nasdaq.com/view?id=bc2699fcd6d0fbf7feda405eba39e7dae&lang=en&src=listed",
+        "published": "2026-12-06",
+        "source": "AP News / Business Wire",
+        "summary": "Infleqtion received a £14 million UK ProQure contract to build a neutral-atom quantum computer. The company says the project will explore a dual-species design and work with Riverlane on integrating real-time error correction.",
+        "title": "UK Government Selects Infleqtion to Advance Utility Scale Quantum Computing as Part of Flagship ProQure Programme",
+        "url": "https://apnews.com/press-release/business-wire/press-release-7b011f1d04844d8f8126878566b44fe4",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-05",
-        "source": "QuantumWire",
-        "summary": "Alice & Bob announced a collaboration with Hewlett Packard Enterprise and membership in the Quantum Scaling Alliance. The companies will explore integrating Alice & Bob’s cat-qubit systems with HPE’s high-performance computing, networking, AI and storage capabilities.",
-        "title": "Alice & Bob Announces Strategic Collaboration with HPE and Joins Quantum Scaling Alliance",
-        "url": "http://quantumwire.com/index.php/article/17964451988210.html",
+        "published": "2026-12-06",
+        "source": "Quantum Today",
+        "summary": "The UK named 11 firms for its first ProQure phase, committing more than £140 million to develop and test quantum-computing systems. The programme spans hardware platforms and includes independent verification before a later procurement decision.",
+        "title": "Britain Picks Eleven Quantum Testbeds With £140 Million and a Promise of a Billion More",
+        "url": "https://quantum-today.com/",
         "category": "quantum",
-        "image": ""
+        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
       }
     ]
   }
