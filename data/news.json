@@ -1,107 +1,116 @@
 {
-  "updated": "2026-12-06T21:10:14.721Z",
+  "updated": "2026-12-08T02:53:09.418Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-06",
-        "source": "CNBC",
-        "summary": "OpenAI and Anthropic said their unreleased models independently uncovered weaknesses in some cryptography used to protect internet data. The companies reported their findings to the U.S. government and said they are accelerating migration of their own systems to newer cryptographic standards, targeting the first half of 2027.",
-        "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-        "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "published": "2026-12-08",
+        "source": "Reuters, via NHK World",
+        "summary": "The NSA is weighing restrictions on AI-assisted cryptography research, including security-clearance requirements and getting an early look at significant findings, Reuters reported. The deliberations follow recent reports that OpenAI and Anthropic models uncovered weaknesses in internet cryptography.",
+        "title": "US mulls curbs on AI-powered cryptography work",
+        "url": "https://www3.nhk.or.jp/nhkworld/news/20261208de88133/",
         "category": "ai",
-        "image": "https://image.cnbcfm.com/api/v1/image/108125174-1743618895320-OpenAI_Anth.jpg?v=1770839647&amp;w=1920&amp;h=1080"
+        "image": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88133_E0000251775_L.jpg"
       },
       {
-        "published": "2026-12-05",
-        "source": "Associated Press",
-        "summary": "The companies said the cryptographic weaknesses are not an immediate threat to the public, while emphasizing safeguards to limit misuse of their models. Their disclosure highlights how advanced AI systems may help identify flaws in foundational digital security.",
-        "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-        "url": "https://sentinelcolorado.com/nation-world/nation/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
-        "category": "ai",
-        "image": "https://sentinelcolorado.com/wp-content/uploads/2026/12/AP26323517703173.jpg"
-      },
-      {
-        "published": "2026-12-06",
-        "source": "Financial Times",
-        "summary": "The U.K. business secretary rejected calls to require independent testing of frontier AI models before release, arguing that such a legal requirement would be counterproductive. The position adds to the debate over how governments should oversee increasingly capable AI systems.",
-        "title": "UK business secretary rejects calls to regulate frontier AI models",
-        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06",
+        "published": "2026-12-08",
+        "source": "Reuters",
+        "summary": "Asian markets extended a global selloff as investors questioned the AI sector’s growth outlook. Nvidia remained in focus amid its delayed quarterly filing and scrutiny of its chief executive and chip exports.",
+        "title": "Asian shares extend slump as AI jitters weigh",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-06",
-        "source": "Associated Press",
-        "summary": "A House committee transcript showed Nvidia CEO Jensen Huang repeatedly saying he did not recall or know answers during questioning about chip sales and national-security issues. The testimony puts scrutiny of the company’s role in AI-chip supply chains and export controls in focus.",
-        "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-        "url": "https://lancasteronline.com/business/stock_market/ap-technology-summarybrief-at-4-26-p-m-est/article_a6970ec0-149c-5578-bae6-c1518a51f1da.html",
-        "category": "ai",
-        "image": "https://bloximages.newyork1.vip.townnews.com/lancasteronline.com/content/tncms/custom/image/93da4272-2b56-11eb-811c-8b16acf833b2.jpg?resize=600%2C315"
-      },
-      {
-        "published": "2026-12-06",
-        "source": "Artificial Prism",
-        "summary": "Meta researchers released Mini-Frontier-Lab, a benchmark testing agents on 29 model-development tasks, from pretraining through reinforcement learning. It is designed to measure how effectively agents can carry out AI research work under a fixed compute budget.",
-        "title": "Meta posts Mini-Frontier-Lab to test agent-led model work",
-        "url": "https://artificialprism.com/daily/2026-12-06/",
-        "category": "ai",
-        "image": "https://artificialprism.com/daily/2026-12-06/opengraph-image-1gpc1g?e19302d0f5c0affc"
-      },
-      {
-        "published": "2026-12-06",
-        "source": "AI Business News",
-        "summary": "Stanford researchers reported transferring internal signals among 12 language models spanning eight model families without retraining them. The work explores whether representations learned by different models can be aligned or reused across systems.",
-        "title": "AI models may be building Plato’s vision of one shared factual world",
-        "url": "https://aibusiness.vc/news?open=why-a-10x-surge-in-ai-agents-is-reshaping-custom-silicon-for-aws-and-the-cloud",
+        "published": "2026-12-08",
+        "source": "Reuters",
+        "summary": "U.S. stocks fell as investors reassessed expectations for AI-driven growth, with technology shares under pressure. Nvidia dropped after delaying its quarterly filing and disclosing ineffective internal controls, adding to concerns around the chipmaker.",
+        "title": "Wall Street drops as AI growth worries mount",
+        "url": "https://www.reuters.com/video/watch/idRW387807122026RP1/?chan=business",
         "category": "ai",
         "image": ""
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Reuters",
+        "summary": "A report on the U.S. market selloff highlighted a 6.9% drop in Nvidia shares, following a sharp decline the previous session. Investors were weighing the company’s delayed filing and scrutiny of its controls alongside broader doubts about AI growth prospects.",
+        "title": "Nasdaq, S&P 500 slip as AI growth worries mount",
+        "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-12-08",
+        "source": "AIBriefs",
+        "summary": "MiniMax announced its M4 model, according to the day’s AI briefing. The same briefing says OpenAI and Anthropic confirmed that their researchers had found weaknesses in internet cryptography while testing unreleased models; the labs said the findings were not an immediate public threat.",
+        "title": "AI News Briefing for Tuesday, December 8, 2026",
+        "url": "https://aibriefs.news/briefing/2026-12-08",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Slicast",
+        "summary": "MiniMax says its M4 model running on Huawei’s Ascend 950DT delivers performance comparable to rivals on Nvidia’s GB300, while Nvidia faces questions over chip-shipment tracking and export controls. These are company claims and industry developments summarized in the briefing.",
+        "title": "AI Infrastructure News · December 8, 2026",
+        "url": "https://slicast.com/brief/2026-12-08",
+        "category": "ai",
+        "image": "https://slicast.com/icon-512.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-06",
-        "source": "Quantum Computing Report",
-        "summary": "The UK awarded more than £140 million to 11 companies in the first phase of ProQure, funding prototype testbeds across five quantum hardware approaches. The machines are to undergo independent evaluation, with results informing a possible larger procurement after 2030.",
-        "title": "UK Government Awards Over £140 Million Across 11 Quantum Computing Firms Under ProQure Phase 1",
-        "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+        "published": "2026-12-07",
+        "source": "The Next Web",
+        "summary": "Diraq won a £14 million UK contract to build two silicon-spin quantum-computing testbeds, intended to be open to researchers and industry. The project will focus on quantum error correction and is part of the government’s ProQure programme.",
+        "title": "Diraq wins £14M UK contract to build two quantum computers",
+        "url": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
         "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-81.png"
+        "image": "https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg"
       },
       {
-        "published": "2026-12-06",
-        "source": "Yonhap News Agency / PRNewswire",
-        "summary": "Quantinuum said it won a UK government contract to build a trapped-ion development platform with Nu Quantum and Riverlane. The project is intended to support research toward fault-tolerant systems, including experiments in quantum networking and error correction.",
-        "title": "Quantinuum to Advance Fault-Tolerant Quantum Computing",
-        "url": "https://en.yna.co.kr/view/RPR20261206000500353",
+        "published": "2026-12-07",
+        "source": "TradingView News",
+        "summary": "The UK awarded Infleqtion £14 million to develop a 1,000-qubit neutral-atom system and IonQ £12.9 million to develop its 256-qubit OCTET system. Both projects are slated for the National Quantum Computing Centre and include work on accuracy and error correction.",
+        "title": "Infleqtion, IonQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
+        "url": "https://www.tradingview.com/news/stocktwits:1e859fce7094b:0-infq-ionq-stocks-rise-overnight-two-quantum-computing-companies-won-34m-in-uk-government-contracts/",
         "category": "quantum",
-        "image": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_en01.jpg"
+        "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg"
       },
       {
-        "published": "2026-12-06",
-        "source": "The Qubit Report",
-        "summary": "Quantinuum reported a Helios computation using real-time GPU decoding, connected through NVIDIA’s NVQLink platform. The report describes a demonstration integrating decoding, control and logical computation; some supporting decoder performance figures in the article are based on simulated syndromes.",
-        "title": "Quantum Computing Weekly Round-Up: Week Ending December 5, 2026",
-        "url": "https://thequbitreport.com/quantum-computing-weekly-round-up/2026/12/06/quantum-computing-weekly-round-up-week-ending-december-5-2026/",
+        "published": "2026-12-07",
+        "source": "Resilience Media",
+        "summary": "The UK announced £140 million for 11 companies to build quantum-computing testbeds, with the work intended to inform a potential public procurement of up to £1 billion after 2030. The projects span multiple hardware approaches and emphasize moving toward scalable, error-corrected systems.",
+        "title": "UK commits £140m to sovereign quantum computing as security concerns mount",
+        "url": "https://resiliencemedia.co/uk-commits-140m-to-sovereign-quantum-computing-as-security-concerns-mount/",
         "category": "quantum",
-        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/X-TQR-Logo-Large-Black-BG-50p.png"
+        "image": "https://resiliencemedia.co/wp-content/uploads/2026/12/dd6n63h9szw.jpg"
       },
       {
-        "published": "2026-12-06",
-        "source": "AP News / Business Wire",
-        "summary": "Infleqtion received a £14 million UK ProQure contract to build a neutral-atom quantum computer. The company says the project will explore a dual-species design and work with Riverlane on integrating real-time error correction.",
-        "title": "UK Government Selects Infleqtion to Advance Utility Scale Quantum Computing as Part of Flagship ProQure Programme",
-        "url": "https://apnews.com/press-release/business-wire/press-release-7b011f1d04844d8f8126878566b44fe4",
+        "published": "2026-12-07",
+        "source": "NVIDIA / ITBrief",
+        "summary": "NVIDIA said Groq 3 LPX systems ran quantum error-correction decoding algorithms with up to five times higher accuracy and nearly 14 times faster performance in the cited work. The company also highlighted projects using its tools for processor calibration and code verification.",
+        "title": "NVIDIA says Groq 3 LPX boosts quantum error correction",
+        "url": "https://itbrief.news/story/nvidia-says-groq-3-lpx-boosts-quantum-error-correction",
+        "category": "quantum",
+        "image": "https://itbrief.news/uploads/story/2026/12/08/compatible_quantum-computer-core-qubits-error-correction-lab-illustration-story-327844.jpg"
+      },
+      {
+        "published": "2026-12-07",
+        "source": "Business Wire",
+        "summary": "Canadian quantum-computing company Nord Quantique said its Series A round reached US$64 million after a second close. The company said the funding will support its fault-tolerant computing programme, alongside its reported work on quantum error correction.",
+        "title": "Nord Quantique More Than Doubles Series A to US$64M as Additional Investors Join",
+        "url": "https://www.businesswire.com/news/home/20261207379632/en/Nord-Quantique-More-Than-Doubles-Series-A-to-US$64M-as-Additional-Investors-Join",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-06",
-        "source": "Quantum Today",
-        "summary": "The UK named 11 firms for its first ProQure phase, committing more than £140 million to develop and test quantum-computing systems. The programme spans hardware platforms and includes independent verification before a later procurement decision.",
-        "title": "Britain Picks Eleven Quantum Testbeds With £140 Million and a Promise of a Billion More",
-        "url": "https://quantum-today.com/",
+        "published": "2026-12-08",
+        "source": "Dataquest",
+        "summary": "A Yole Group report highlighted manufacturing and supply-chain capacity as emerging constraints on scaling quantum-computing hardware. Its forecasts put substantial future market value on the arrival of fault-tolerant systems, making progress in error correction a key assumption.",
+        "title": "Quantum computing: From qubit counts to production lines",
+        "url": "https://www.dqindia.com/semiconductors/quantum-computing-from-qubit-counts-to-production-lines-12865338",
         "category": "quantum",
-        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+        "image": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/04/q1-2026-12-04-12-34-52.jpg"
       }
     ]
   }
