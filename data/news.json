@@ -1,116 +1,116 @@
 {
-  "updated": "2026-12-08T02:53:09.418Z",
+  "updated": "2026-12-08T23:58:40.790Z",
   "categories": {
     "ai": [
       {
         "published": "2026-12-08",
-        "source": "Reuters, via NHK World",
-        "summary": "The NSA is weighing restrictions on AI-assisted cryptography research, including security-clearance requirements and getting an early look at significant findings, Reuters reported. The deliberations follow recent reports that OpenAI and Anthropic models uncovered weaknesses in internet cryptography.",
-        "title": "US mulls curbs on AI-powered cryptography work",
-        "url": "https://www3.nhk.or.jp/nhkworld/news/20261208de88133/",
-        "category": "ai",
-        "image": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261208de88133_E0000251775_L.jpg"
-      },
-      {
-        "published": "2026-12-08",
         "source": "Reuters",
-        "summary": "Asian markets extended a global selloff as investors questioned the AI sector’s growth outlook. Nvidia remained in focus amid its delayed quarterly filing and scrutiny of its chief executive and chip exports.",
-        "title": "Asian shares extend slump as AI jitters weigh",
-        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-08/",
+        "summary": "Anthropic said it is prohibiting customers from using Claude to develop new or improved methods for breaking widely used cryptography, extending safeguards across its models and customer programs. The change follows government concern about AI-assisted cryptographic research.",
+        "title": "Anthropic bars Claude use for new methods to break encryption",
+        "url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-08",
-        "source": "Reuters",
-        "summary": "U.S. stocks fell as investors reassessed expectations for AI-driven growth, with technology shares under pressure. Nvidia dropped after delaying its quarterly filing and disclosing ineffective internal controls, adding to concerns around the chipmaker.",
-        "title": "Wall Street drops as AI growth worries mount",
-        "url": "https://www.reuters.com/video/watch/idRW387807122026RP1/?chan=business",
+        "source": "Associated Press",
+        "summary": "Anthropic is restricting Claude’s use for code-breaking research as concerns grow about advanced models’ mathematical capabilities. The report also describes U.S. prosecutors’ allegations that a Chinese electronics executive helped divert Nvidia AI chips to China.",
+        "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development",
+        "url": "https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-5-00-p-m-est/article_f83bce57-3fe0-51d6-bdb9-e83d753df8c0.html",
+        "category": "ai",
+        "image": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/custom/image/21fa4cf2-cde4-11eb-949b-3b99a2a8f984.jpg?resize=600%2C600"
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Cohere / The World of AI",
+        "summary": "Cohere released Transcribe 2, an open-weight speech-recognition model, alongside a smaller Nano version intended to run on consumer devices. The larger model adds word-level timestamps and automatic language detection; performance claims are from the company.",
+        "title": "Cohere launches Transcribe 2 transcription model and smaller Nano version",
+        "url": "https://theworldofai.org/ai-news/835648c3/",
+        "category": "ai",
+        "image": "https://theworldofai.org/brand/og.png"
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Artificial Prism",
+        "summary": "A California proposal called the ASSURE Act would require stronger testing and human oversight for AI systems, with state officials granted emergency powers to pause models. The source describes it as a newly introduced bill; the claims are based on the proposal and its sponsors.",
+        "title": "California bill would embed AI watchdogs inside big labs",
+        "url": "https://artificialprism.com/daily/2026-12-08/",
+        "category": "ai",
+        "image": "https://artificialprism.com/daily/2026-12-08/opengraph-image-1gpc1g?e19302d0f5c0affc"
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Financial Times",
+        "summary": "The Financial Times reports that Chinese chip smugglers are rerouting purchases through Europe amid tighter controls on access to advanced AI chips. The development highlights the ongoing challenge of enforcing restrictions on China’s AI computing supply.",
+        "title": "Chinese smugglers reroute AI chips through Europe",
+        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06&page=1",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-08",
-        "source": "Reuters",
-        "summary": "A report on the U.S. market selloff highlighted a 6.9% drop in Nvidia shares, following a sharp decline the previous session. Investors were weighing the company’s delayed filing and scrutiny of its controls alongside broader doubts about AI growth prospects.",
-        "title": "Nasdaq, S&P 500 slip as AI growth worries mount",
-        "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+        "source": "Fujitsu / Kumitaman News",
+        "summary": "Fujitsu says its PHOTON work improves performance on long-document AI tasks, reporting benchmark results for a 35-billion-parameter model and large throughput gains for a converted model. The reported figures are company test results, not an independent evaluation.",
+        "title": "Fujitsu reports roughly 10× throughput on long texts",
+        "url": "https://dqff.sakura.ne.jp/news/ai/en/2026-12-08.html",
         "category": "ai",
         "image": ""
-      },
-      {
-        "published": "2026-12-08",
-        "source": "AIBriefs",
-        "summary": "MiniMax announced its M4 model, according to the day’s AI briefing. The same briefing says OpenAI and Anthropic confirmed that their researchers had found weaknesses in internet cryptography while testing unreleased models; the labs said the findings were not an immediate public threat.",
-        "title": "AI News Briefing for Tuesday, December 8, 2026",
-        "url": "https://aibriefs.news/briefing/2026-12-08",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-08",
-        "source": "Slicast",
-        "summary": "MiniMax says its M4 model running on Huawei’s Ascend 950DT delivers performance comparable to rivals on Nvidia’s GB300, while Nvidia faces questions over chip-shipment tracking and export controls. These are company claims and industry developments summarized in the briefing.",
-        "title": "AI Infrastructure News · December 8, 2026",
-        "url": "https://slicast.com/brief/2026-12-08",
-        "category": "ai",
-        "image": "https://slicast.com/icon-512.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-07",
-        "source": "The Next Web",
-        "summary": "Diraq won a £14 million UK contract to build two silicon-spin quantum-computing testbeds, intended to be open to researchers and industry. The project will focus on quantum error correction and is part of the government’s ProQure programme.",
-        "title": "Diraq wins £14M UK contract to build two quantum computers",
-        "url": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
-        "category": "quantum",
-        "image": "https://media.thenextweb.com/2026/12/diraq-quantum-computer-render-between-server-racks.jpg"
-      },
-      {
-        "published": "2026-12-07",
-        "source": "TradingView News",
-        "summary": "The UK awarded Infleqtion £14 million to develop a 1,000-qubit neutral-atom system and IonQ £12.9 million to develop its 256-qubit OCTET system. Both projects are slated for the National Quantum Computing Centre and include work on accuracy and error correction.",
-        "title": "Infleqtion, IonQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
-        "url": "https://www.tradingview.com/news/stocktwits:1e859fce7094b:0-infq-ionq-stocks-rise-overnight-two-quantum-computing-companies-won-34m-in-uk-government-contracts/",
-        "category": "quantum",
-        "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg"
-      },
-      {
-        "published": "2026-12-07",
-        "source": "Resilience Media",
-        "summary": "The UK announced £140 million for 11 companies to build quantum-computing testbeds, with the work intended to inform a potential public procurement of up to £1 billion after 2030. The projects span multiple hardware approaches and emphasize moving toward scalable, error-corrected systems.",
-        "title": "UK commits £140m to sovereign quantum computing as security concerns mount",
-        "url": "https://resiliencemedia.co/uk-commits-140m-to-sovereign-quantum-computing-as-security-concerns-mount/",
-        "category": "quantum",
-        "image": "https://resiliencemedia.co/wp-content/uploads/2026/12/dd6n63h9szw.jpg"
-      },
-      {
-        "published": "2026-12-07",
-        "source": "NVIDIA / ITBrief",
-        "summary": "NVIDIA said Groq 3 LPX systems ran quantum error-correction decoding algorithms with up to five times higher accuracy and nearly 14 times faster performance in the cited work. The company also highlighted projects using its tools for processor calibration and code verification.",
-        "title": "NVIDIA says Groq 3 LPX boosts quantum error correction",
-        "url": "https://itbrief.news/story/nvidia-says-groq-3-lpx-boosts-quantum-error-correction",
-        "category": "quantum",
-        "image": "https://itbrief.news/uploads/story/2026/12/08/compatible_quantum-computer-core-qubits-error-correction-lab-illustration-story-327844.jpg"
-      },
-      {
-        "published": "2026-12-07",
-        "source": "Business Wire",
-        "summary": "Canadian quantum-computing company Nord Quantique said its Series A round reached US$64 million after a second close. The company said the funding will support its fault-tolerant computing programme, alongside its reported work on quantum error correction.",
-        "title": "Nord Quantique More Than Doubles Series A to US$64M as Additional Investors Join",
-        "url": "https://www.businesswire.com/news/home/20261207379632/en/Nord-Quantique-More-Than-Doubles-Series-A-to-US$64M-as-Additional-Investors-Join",
+        "published": "2026-12-08",
+        "source": "Business Wire / Atom Computing",
+        "summary": "Atom Computing announced a $355 million Series D funding round at a reported $5.9 billion post-money valuation. The company said the funding will support its quantum-computing roadmap; the announcement also highlighted its neutral-atom platform and error-correction milestones.",
+        "title": "Atom Computing Raises $355 Million Series D",
+        "url": "https://www.businesswire.com/news/home/20261208853186/en",
         "category": "quantum",
         "image": ""
       },
       {
         "published": "2026-12-08",
-        "source": "Dataquest",
-        "summary": "A Yole Group report highlighted manufacturing and supply-chain capacity as emerging constraints on scaling quantum-computing hardware. Its forecasts put substantial future market value on the arrival of fault-tolerant systems, making progress in error correction a key assumption.",
-        "title": "Quantum computing: From qubit counts to production lines",
-        "url": "https://www.dqindia.com/semiconductors/quantum-computing-from-qubit-counts-to-production-lines-12865338",
+        "source": "Business Wire / IQM Quantum Computers",
+        "summary": "IQM said it raised €82.5 million in its first share offering on Nasdaq Helsinki to advance its superconducting-computer roadmap. It plans error-correction demonstrators in 2027 and a processor architecture designed for qLDPC codes in 2027–28.",
+        "title": "IQM Raises €82.5 Million in Its First Nasdaq Helsinki Share Offering",
+        "url": "https://www.businesswire.com/news/home/20261207755989/en",
         "category": "quantum",
-        "image": "https://img-cdn.publive.online/fit-in/1200x675/dq/media/media_files/2026/12/04/q1-2026-12-04-12-34-52.jpg"
+        "image": ""
+      },
+      {
+        "published": "2026-12-08",
+        "source": "PR Newswire / QuEra Computing",
+        "summary": "QuEra announced PPVM, an open-source framework for building digital twins of quantum processors, developed with NVIDIA acceleration. The company says it used the framework to simulate an error-correction routine across more than 1,400 physical qubits, incorporating modeled hardware-specific noise.",
+        "title": "QuEra Publishes Open-Source Quantum Digital-Twin Framework",
+        "url": "https://www.prnewswire.com/news-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia-302960084.html",
+        "category": "quantum",
+        "image": "https://mmx.prnewswire.com/media/MS692121/QuEra-Computing-Logo.jpg?id=OA3119678&amp;p=facebook"
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Quantum Machines / PR Newswire",
+        "summary": "Quantum Machines launched Quanta, an AI system integrated into its quantum-control platform. The company says it can take a previously uncharacterized processor through calibration to gate operations autonomously; this is a company-reported capability, not an independent benchmark.",
+        "title": "Quantum Machines Launches Quanta, an Agentic AI System Built into the Quantum Control Stack",
+        "url": "https://www.prnewswire.com/news-releases/quantum-machines-launches-quanta-the-industrys-first-agentic-ai-system-built-into-the-quantum-control-stack-302960694.html",
+        "category": "quantum",
+        "image": "https://mmx.prnewswire.com/media/MS2047843/QUANTA_overview_v3.mp4?id=OA3118240&amp;p=thumbnail"
+      },
+      {
+        "published": "2026-12-07",
+        "source": "Quantum Computing Report",
+        "summary": "Riverlane was selected as a quantum-error-correction partner on six of 11 UK ProQure Phase 1 projects. The work spans five hardware modalities and is intended to test real-time decoding, feedback, and links to high-performance computing across different systems.",
+        "title": "Riverlane Selected to Provide Quantum Error Correction Across Six UK ProQure Phase 1 Projects",
+        "url": "https://quantumcomputingreport.com/riverlane-selected-to-provide-quantum-error-correction-across-six-uk-proqure-phase-1-projects/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-110.png"
+      },
+      {
+        "published": "2026-12-08",
+        "source": "Business Wire / IonQ",
+        "summary": "IonQ and Notch Compute announced a three-year agreement to deploy a 100-qubit Tempo system in Utah, alongside quantum-key-distribution networking and an optical atomic clock. The planned installation is targeted for late 2027, according to the companies.",
+        "title": "IonQ and Notch Compute Sign Agreement to Deploy a 100-Qubit System in Utah",
+        "url": "https://www.ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
+        "category": "quantum",
+        "image": "https://cdn.prod.website-files.com/68836cf9cff21bf9efa61419/693ac0977541e2da439e7454_OG%20Image%20(5).jpg"
       }
     ]
   }
