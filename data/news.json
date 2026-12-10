@@ -1,116 +1,107 @@
 {
-  "updated": "2026-12-08T23:58:40.790Z",
+  "updated": "2026-12-10T04:00:10.087Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-08",
+        "published": "2026-12-10",
         "source": "Reuters",
-        "summary": "Anthropic said it is prohibiting customers from using Claude to develop new or improved methods for breaking widely used cryptography, extending safeguards across its models and customer programs. The change follows government concern about AI-assisted cryptographic research.",
-        "title": "Anthropic bars Claude use for new methods to break encryption",
-        "url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/",
+        "summary": "A proposed U.S. defense bill would tighten restrictions on China’s access to advanced U.S. AI chips, including a proposed 18-month ban on exporting Nvidia’s Blackwell chips to China and licensing rules for remote access to AI chips.",
+        "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+        "url": "https://www.koreatimes.co.kr/world/20261210/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal",
+        "category": "ai",
+        "image": "https://newsimg.koreatimes.co.kr/2026/12/10/8c438e9e-86ac-492c-9ebf-4e99ce885261.jpg"
+      },
+      {
+        "published": "2026-12-10",
+        "source": "Reuters",
+        "summary": "An armored humanoid robot drew attention at China’s major air show, but analysts cautioned that combat deployment may still be years away. The report notes that robotics firms and military researchers continue to rely on Nvidia modules for some systems.",
+        "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+        "url": "http://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-08",
-        "source": "Associated Press",
-        "summary": "Anthropic is restricting Claude’s use for code-breaking research as concerns grow about advanced models’ mathematical capabilities. The report also describes U.S. prosecutors’ allegations that a Chinese electronics executive helped divert Nvidia AI chips to China.",
-        "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development",
-        "url": "https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-5-00-p-m-est/article_f83bce57-3fe0-51d6-bdb9-e83d753df8c0.html",
+        "published": "2026-12-10",
+        "source": "Moneycontrol",
+        "summary": "India is considering additional requirements—such as testing, risk assessments and human oversight—for high-risk and frontier AI, rather than blanket licensing for all models. The proposals are under discussion as the government prepares a consultation paper for its AI law.",
+        "title": "India likely to propose graded AI obligations, reject blanket licensing of models",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/india-likely-to-propose-graded-ai-obligations-reject-blanket-licensing-of-models-article-14099999.html",
         "category": "ai",
-        "image": "https://bloximages.chicago2.vip.townnews.com/rutlandherald.com/content/tncms/custom/image/21fa4cf2-cde4-11eb-949b-3b99a2a8f984.jpg?resize=600%2C600"
+        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261021055658_AI.png"
       },
       {
-        "published": "2026-12-08",
-        "source": "Cohere / The World of AI",
-        "summary": "Cohere released Transcribe 2, an open-weight speech-recognition model, alongside a smaller Nano version intended to run on consumer devices. The larger model adds word-level timestamps and automatic language detection; performance claims are from the company.",
-        "title": "Cohere launches Transcribe 2 transcription model and smaller Nano version",
-        "url": "https://theworldofai.org/ai-news/835648c3/",
+        "published": "2026-12-09",
+        "source": "The Associated Press",
+        "summary": "Anthropic updated its usage policy to bar use of Claude to develop methods for breaking real-world cryptography. The announcement came amid broader concern about AI models’ growing mathematical capabilities and encryption security.",
+        "title": "Anthropic limits AI’s cryptography work",
+        "url": "https://www.nwaonline.com/news/2026/dec/09/anthropic-limits-ais-cryptography-work/",
         "category": "ai",
-        "image": "https://theworldofai.org/brand/og.png"
+        "image": "https://wehco.media.clients.ellingtoncms.com/static-4/teaser_images/www.nwaonline.com_default.jpg"
       },
       {
-        "published": "2026-12-08",
-        "source": "Artificial Prism",
-        "summary": "A California proposal called the ASSURE Act would require stronger testing and human oversight for AI systems, with state officials granted emergency powers to pause models. The source describes it as a newly introduced bill; the claims are based on the proposal and its sponsors.",
-        "title": "California bill would embed AI watchdogs inside big labs",
-        "url": "https://artificialprism.com/daily/2026-12-08/",
-        "category": "ai",
-        "image": "https://artificialprism.com/daily/2026-12-08/opengraph-image-1gpc1g?e19302d0f5c0affc"
-      },
-      {
-        "published": "2026-12-08",
-        "source": "Financial Times",
-        "summary": "The Financial Times reports that Chinese chip smugglers are rerouting purchases through Europe amid tighter controls on access to advanced AI chips. The development highlights the ongoing challenge of enforcing restrictions on China’s AI computing supply.",
-        "title": "Chinese smugglers reroute AI chips through Europe",
-        "url": "https://www.ft.com/artificial-intelligence?segmentID=45fce4de-dd65-c438-6aa6-46e1fbc6ff06&page=1",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-08",
-        "source": "Fujitsu / Kumitaman News",
-        "summary": "Fujitsu says its PHOTON work improves performance on long-document AI tasks, reporting benchmark results for a 35-billion-parameter model and large throughput gains for a converted model. The reported figures are company test results, not an independent evaluation.",
-        "title": "Fujitsu reports roughly 10× throughput on long texts",
-        "url": "https://dqff.sakura.ne.jp/news/ai/en/2026-12-08.html",
+        "published": "2026-12-09",
+        "source": "The Associated Press",
+        "summary": "Microsoft President Brad Smith urged governments to impose legal limits on dangerous AI capabilities and take a larger role in controlling high-risk development. His call followed concerns about AI-enabled cyber threats and the potential risks to encryption.",
+        "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
+        "url": "https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-11-37-p-m-est/article_f83bce57-3fe0-51d6-bdb9-e83d753df8c0.html",
         "category": "ai",
         "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-08",
-        "source": "Business Wire / Atom Computing",
-        "summary": "Atom Computing announced a $355 million Series D funding round at a reported $5.9 billion post-money valuation. The company said the funding will support its quantum-computing roadmap; the announcement also highlighted its neutral-atom platform and error-correction milestones.",
-        "title": "Atom Computing Raises $355 Million Series D",
-        "url": "https://www.businesswire.com/news/home/20261208853186/en",
+        "published": "2026-12-10",
+        "source": "MIT Physics / MIT News",
+        "summary": "Google Quantum AI and MIT announced a multiyear agreement to install and operate a Google quantum-computing system at MIT’s new Quantum Systems Laboratory. Installation is expected to begin in 2027, with access planned for 2028; the work is to include quantum simulation, error correction, and algorithm development.",
+        "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+        "url": "https://physics.mit.edu/news/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-08",
-        "source": "Business Wire / IQM Quantum Computers",
-        "summary": "IQM said it raised €82.5 million in its first share offering on Nasdaq Helsinki to advance its superconducting-computer roadmap. It plans error-correction demonstrators in 2027 and a processor architecture designed for qLDPC codes in 2027–28.",
-        "title": "IQM Raises €82.5 Million in Its First Nasdaq Helsinki Share Offering",
-        "url": "https://www.businesswire.com/news/home/20261207755989/en",
+        "published": "2026-12-09",
+        "source": "Business Wire",
+        "summary": "BlueQubit and RIKEN reported a quantum-advantage result on Quantinuum’s 98-qubit Helios system, using a conservation-law technique to make a quantum-butterfly-effect measurement more efficient. They also credited AI-assisted research with contributing substantially to the discovery; this is the teams’ reported result, not an independent validation.",
+        "title": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum’s Helios using AI",
+        "url": "https://firstsignalwire.com/editions/2026-12-09-morning/",
+        "category": "quantum",
+        "image": "https://firstsignalwire.com/og-square-globe-v2.png"
+      },
+      {
+        "published": "2026-12-09",
+        "source": "MIT / arXiv",
+        "summary": "MIT and Lincoln Laboratory researchers reported a gate set for spin-cat logical qubits encoded in single trapped ions, designed so that errors from entangling operations can be detected and corrected. The work reported a logical entangling-gate infidelity of 1.9(1.3) × 10⁻⁵; the result is in a research preprint.",
+        "title": "Error-tolerant gate set for single-ion logical qubits",
+        "url": "http://arxiv.org/abs/2611.40935v1",
+        "category": "quantum",
+        "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+      },
+      {
+        "published": "2026-12-09",
+        "source": "AP News / Business Wire",
+        "summary": "Horizon Quantum previewed Carbon, a quantum-algorithm synthesis technology, alongside expanded software libraries and work on error-correction codes. The company also highlighted a method for characterizing control crosstalk in larger quantum systems.",
+        "title": "Horizon Quantum Previews Quantum Algorithm Synthesis Technology—Carbon—and Showcases Progress Across All Levels of The Quantum Software Stack",
+        "url": "https://apnews.com/press-release/business-wire/press-release-eea6949a96034446bfb605a4fe31308d",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-08",
-        "source": "PR Newswire / QuEra Computing",
-        "summary": "QuEra announced PPVM, an open-source framework for building digital twins of quantum processors, developed with NVIDIA acceleration. The company says it used the framework to simulate an error-correction routine across more than 1,400 physical qubits, incorporating modeled hardware-specific noise.",
-        "title": "QuEra Publishes Open-Source Quantum Digital-Twin Framework",
-        "url": "https://www.prnewswire.com/news-releases/quera-computing-publishes-open-source-quantum-digital-twin-framework-an-early-result-of-multi-year-research-collaboration-with-nvidia-302960084.html",
+        "published": "2026-12-09",
+        "source": "TechTimes",
+        "summary": "Quantum Machines launched Quanta, an AI agent intended to calibrate quantum processors with limited device-specific setup. The company reported early lab results of 99.9% median single-qubit fidelity and 98.7% two-qubit fidelity; these are vendor-reported figures.",
+        "title": "Quantum Machines Launches Quanta AI Agent to Calibrate Unseen Quantum Chips; No Baseline Given",
+        "url": "https://www.techtimes.com/articles/332405/20261209/quantum-machines-launches-quanta-ai-agent-calibrate-unseen-quantum-chips-no-baseline-given.htm",
         "category": "quantum",
-        "image": "https://mmx.prnewswire.com/media/MS692121/QuEra-Computing-Logo.jpg?id=OA3119678&amp;p=facebook"
+        "image": "https://d.techtimes.com/en/full/479846/quanta.jpg"
       },
       {
-        "published": "2026-12-08",
-        "source": "Quantum Machines / PR Newswire",
-        "summary": "Quantum Machines launched Quanta, an AI system integrated into its quantum-control platform. The company says it can take a previously uncharacterized processor through calibration to gate operations autonomously; this is a company-reported capability, not an independent benchmark.",
-        "title": "Quantum Machines Launches Quanta, an Agentic AI System Built into the Quantum Control Stack",
-        "url": "https://www.prnewswire.com/news-releases/quantum-machines-launches-quanta-the-industrys-first-agentic-ai-system-built-into-the-quantum-control-stack-302960694.html",
+        "published": "2026-12-09",
+        "source": "MIT / PRX Quantum",
+        "summary": "MIT researchers reported quantum purity amplification, a method that combines imperfect copies of a quantum state to suppress noise without first identifying the noise or state. In tests on IBM quantum processors, the team said it improved the quality of a two-qubit state by up to about 10 percentage points; the reported demonstration is preliminary.",
+        "title": "Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility",
+        "url": "https://www.skynightly.com/reports/MIT_method_cleans_noisy_qubits_by_merging_imperfect_copies_of_the_same_state_999.html",
         "category": "quantum",
-        "image": "https://mmx.prnewswire.com/media/MS2047843/QUANTA_overview_v3.mp4?id=OA3118240&amp;p=thumbnail"
-      },
-      {
-        "published": "2026-12-07",
-        "source": "Quantum Computing Report",
-        "summary": "Riverlane was selected as a quantum-error-correction partner on six of 11 UK ProQure Phase 1 projects. The work spans five hardware modalities and is intended to test real-time decoding, feedback, and links to high-performance computing across different systems.",
-        "title": "Riverlane Selected to Provide Quantum Error Correction Across Six UK ProQure Phase 1 Projects",
-        "url": "https://quantumcomputingreport.com/riverlane-selected-to-provide-quantum-error-correction-across-six-uk-proqure-phase-1-projects/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-110.png"
-      },
-      {
-        "published": "2026-12-08",
-        "source": "Business Wire / IonQ",
-        "summary": "IonQ and Notch Compute announced a three-year agreement to deploy a 100-qubit Tempo system in Utah, alongside quantum-key-distribution networking and an optical atomic clock. The planned installation is targeted for late 2027, according to the companies.",
-        "title": "IonQ and Notch Compute Sign Agreement to Deploy a 100-Qubit System in Utah",
-        "url": "https://www.ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah",
-        "category": "quantum",
-        "image": "https://cdn.prod.website-files.com/68836cf9cff21bf9efa61419/693ac0977541e2da439e7454_OG%20Image%20(5).jpg"
+        "image": "https://www.skynightly.com/images-hg/mit-method-cleans-noisy-qubits-merging-261209-01-hg.jpg"
       }
     ]
   }
