@@ -1,107 +1,116 @@
 {
-  "updated": "2026-12-10T04:00:10.087Z",
+  "updated": "2026-12-11T06:29:39.955Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-10",
-        "source": "Reuters",
-        "summary": "A proposed U.S. defense bill would tighten restrictions on China’s access to advanced U.S. AI chips, including a proposed 18-month ban on exporting Nvidia’s Blackwell chips to China and licensing rules for remote access to AI chips.",
-        "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-        "url": "https://www.koreatimes.co.kr/world/20261210/us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal",
+        "published": "2026-12-11",
+        "source": "Al Jazeera",
+        "summary": "Nvidia CEO Jensen Huang said the company will retain ownership of some AI systems supplied to overseas cloud providers, inspect them periodically and monitor their location. Cloud providers would also identify end users and obtain required U.S. licenses, in a bid to prevent restricted chips being diverted to China.",
+        "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
         "category": "ai",
-        "image": "https://newsimg.koreatimes.co.kr/2026/12/10/8c438e9e-86ac-492c-9ebf-4e99ce885261.jpg"
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918.jpg?resize=770%2C513&amp;quality=80"
+      },
+      {
+        "published": "2026-12-11",
+        "source": "Al Jazeera",
+        "summary": "Anthropic said its assessment of catastrophic risks from AI misalignment and automated AI research and development had risen since August, citing capabilities in its latest internal models. It shifted its assessment of risk from automated AI R&D from “low” to “uncertain.”",
+        "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+        "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "category": "ai",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261119__D8394NG__v7__MidRes__TopshotUsEconomyMarketsTechnologyAiAnthropic-1-1796954098.jpg?resize=770%2C513&amp;quality=80"
       },
       {
         "published": "2026-12-10",
-        "source": "Reuters",
-        "summary": "An armored humanoid robot drew attention at China’s major air show, but analysts cautioned that combat deployment may still be years away. The report notes that robotics firms and military researchers continue to rely on Nvidia modules for some systems.",
-        "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
-        "url": "http://www.reuters.com/world/china/humanoid-robot-soldier-wows-china-air-show-combat-use-may-be-years-away-2026-12-10/",
+        "source": "Tech Xplore",
+        "summary": "The UK’s Competition and Markets Authority opened an investigation into Meta’s exclusion of some third-party AI assistants from WhatsApp. The regulator said it was minded to impose interim measures to keep rival agents available while the investigation proceeds.",
+        "title": "UK opens probe into Meta's AI dominance on WhatsApp",
+        "url": "https://techxplore.com/news/2026-12-uk-probe-meta-ai-dominance.html",
+        "category": "ai",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/whatsapp-1.jpg"
+      },
+      {
+        "published": "2026-12-11",
+        "source": "Deutsche Welle",
+        "summary": "U.S. lawmakers criticized Nvidia over chip diversion concerns even as Huang outlined a new ownership-and-monitoring approach for some overseas AI systems. The proposal includes inspections and checks on operators and users.",
+        "title": "US lawmakers blast Nvidia as it outlines new chip controls",
+        "url": "https://amp.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000",
         "category": "ai",
         "image": ""
       },
       {
+        "published": "2026-12-11",
+        "source": "The Hindu",
+        "summary": "Huang told U.S. lawmakers Nvidia would retain ownership of systems supplied to some foreign cloud providers and introduce physical inspections and location monitoring. The plan would also require cloud providers to identify end users and obtain necessary U.S. export licenses.",
+        "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+        "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+        "category": "ai",
+        "image": "https://th-i.thgim.com/public/incoming/9fafrz/article71802573.ece/alternates/LANDSCAPE_1200/2026-12-10T224323Z_2104931658_RC295PAEO2UZ_RTRMADP_3_NVIDIA-CEO.JPG"
+      },
+      {
         "published": "2026-12-10",
-        "source": "Moneycontrol",
-        "summary": "India is considering additional requirements—such as testing, risk assessments and human oversight—for high-risk and frontier AI, rather than blanket licensing for all models. The proposals are under discussion as the government prepares a consultation paper for its AI law.",
-        "title": "India likely to propose graded AI obligations, reject blanket licensing of models",
-        "url": "https://www.moneycontrol.com/artificial-intelligence/india-likely-to-propose-graded-ai-obligations-reject-blanket-licensing-of-models-article-14099999.html",
+        "source": "AI daily",
+        "summary": "A roundup reports that the UK competition authority is investigating Meta’s restrictions on rival AI assistants on WhatsApp and is considering interim measures to preserve access. This could have implications for competition among AI services distributed through major messaging platforms.",
+        "title": "AI daily Dec 10, 2026",
+        "url": "https://vcdx133.com/2026/12/10/ai-daily-dec-10-2026/",
         "category": "ai",
-        "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261021055658_AI.png"
-      },
-      {
-        "published": "2026-12-09",
-        "source": "The Associated Press",
-        "summary": "Anthropic updated its usage policy to bar use of Claude to develop methods for breaking real-world cryptography. The announcement came amid broader concern about AI models’ growing mathematical capabilities and encryption security.",
-        "title": "Anthropic limits AI’s cryptography work",
-        "url": "https://www.nwaonline.com/news/2026/dec/09/anthropic-limits-ais-cryptography-work/",
-        "category": "ai",
-        "image": "https://wehco.media.clients.ellingtoncms.com/static-4/teaser_images/www.nwaonline.com_default.jpg"
-      },
-      {
-        "published": "2026-12-09",
-        "source": "The Associated Press",
-        "summary": "Microsoft President Brad Smith urged governments to impose legal limits on dangerous AI capabilities and take a larger role in controlling high-risk development. His call followed concerns about AI-enabled cyber threats and the potential risks to encryption.",
-        "title": "Anthropic restricts Claude's cryptography work as concerns mount over AI's rapid development",
-        "url": "https://www.rutlandherald.com/news/business/ap-business-summarybrief-at-11-37-p-m-est/article_f83bce57-3fe0-51d6-bdb9-e83d753df8c0.html",
-        "category": "ai",
-        "image": ""
+        "image": "https://vcdx133.com/img/heroes/hero-ai-si.png"
       }
     ],
     "quantum": [
       {
         "published": "2026-12-10",
-        "source": "MIT Physics / MIT News",
-        "summary": "Google Quantum AI and MIT announced a multiyear agreement to install and operate a Google quantum-computing system at MIT’s new Quantum Systems Laboratory. Installation is expected to begin in 2027, with access planned for 2028; the work is to include quantum simulation, error correction, and algorithm development.",
-        "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-        "url": "https://physics.mit.edu/news/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/",
+        "source": "MIT News",
+        "summary": "Researchers reported a protocol called quantum purity amplification that suppresses noise without requiring detailed knowledge of the noise source. Tests on IBM processors improved the fidelity of a two-qubit state by as much as 10 percentage points; the approach is not a substitute for full quantum error correction.",
+        "title": "New protocol purifies qubits to preserve their fragile states",
+        "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+        "category": "quantum",
+        "image": "https://news.mit.edu/sites/default/files/images/202611/MIT_Quantum-Purity-01-press.jpg"
+      },
+      {
+        "published": "2026-12-10",
+        "source": "Google Quantum AI / MIT (reported by Quantum Computing Report)",
+        "summary": "Google and MIT announced an agreement for Google to install and operate a superconducting quantum computer at MIT’s Quantum Systems Laboratory. Installation is slated to begin in 2027, with researcher access targeted for 2028, bringing dedicated on-site hardware to the academic facility.",
+        "title": "Google Quantum AI and MIT announce on-premises quantum computer deployment",
+        "url": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-151-1024x576.png"
+      },
+      {
+        "published": "2026-12-10",
+        "source": "Cambridge Independent",
+        "summary": "The UK announced more than £140 million for 11 companies through its ProQure programme to develop and test quantum-computing systems. Projects include work on multiple hardware architectures, while Riverlane will contribute error-correction technology to six projects.",
+        "title": "ProQure funding ushers in new era for quantum in Cambridge",
+        "url": "https://www.cambridgeindependent.co.uk/business/proqure-funding-ushers-in-new-era-for-quantum-in-cambridge-9494959/",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-09",
-        "source": "Business Wire",
-        "summary": "BlueQubit and RIKEN reported a quantum-advantage result on Quantinuum’s 98-qubit Helios system, using a conservation-law technique to make a quantum-butterfly-effect measurement more efficient. They also credited AI-assisted research with contributing substantially to the discovery; this is the teams’ reported result, not an independent validation.",
-        "title": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum’s Helios using AI",
-        "url": "https://firstsignalwire.com/editions/2026-12-09-morning/",
-        "category": "quantum",
-        "image": "https://firstsignalwire.com/og-square-globe-v2.png"
-      },
-      {
-        "published": "2026-12-09",
-        "source": "MIT / arXiv",
-        "summary": "MIT and Lincoln Laboratory researchers reported a gate set for spin-cat logical qubits encoded in single trapped ions, designed so that errors from entangling operations can be detected and corrected. The work reported a logical entangling-gate infidelity of 1.9(1.3) × 10⁻⁵; the result is in a research preprint.",
-        "title": "Error-tolerant gate set for single-ion logical qubits",
-        "url": "http://arxiv.org/abs/2611.40935v1",
-        "category": "quantum",
-        "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
-      },
-      {
-        "published": "2026-12-09",
-        "source": "AP News / Business Wire",
-        "summary": "Horizon Quantum previewed Carbon, a quantum-algorithm synthesis technology, alongside expanded software libraries and work on error-correction codes. The company also highlighted a method for characterizing control crosstalk in larger quantum systems.",
-        "title": "Horizon Quantum Previews Quantum Algorithm Synthesis Technology—Carbon—and Showcases Progress Across All Levels of The Quantum Software Stack",
-        "url": "https://apnews.com/press-release/business-wire/press-release-eea6949a96034446bfb605a4fe31308d",
+        "published": "2026-12-10",
+        "source": "IBM / PR Newswire",
+        "summary": "IBM outlined its quantum commercialization plans, projecting nearly $5 billion in annual business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company also highlighted its Nighthawk r2 processor and collaborations on error correction and modular quantum-computer technologies.",
+        "title": "IBM showcases scale of its quantum business; projects annual revenue potential of $30 billion within a decade",
+        "url": "https://au.finance.yahoo.com/news/ibm-showcases-scale-quantum-business-153000069.html",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-09",
-        "source": "TechTimes",
-        "summary": "Quantum Machines launched Quanta, an AI agent intended to calibrate quantum processors with limited device-specific setup. The company reported early lab results of 99.9% median single-qubit fidelity and 98.7% two-qubit fidelity; these are vendor-reported figures.",
-        "title": "Quantum Machines Launches Quanta AI Agent to Calibrate Unseen Quantum Chips; No Baseline Given",
-        "url": "https://www.techtimes.com/articles/332405/20261209/quantum-machines-launches-quanta-ai-agent-calibrate-unseen-quantum-chips-no-baseline-given.htm",
+        "published": "2026-12-10",
+        "source": "Quantum Network",
+        "summary": "JPMorganChase and Infleqtion tested 30 logical qubits on a simulated mortgage-pooling optimization problem. Their error-detection and measurement-reconstruction method increased the number of valid results, but the small-scale experiment did not demonstrate quantum advantage.",
+        "title": "JPMorganChase and Infleqtion test logical qubits on a mortgage pooling problem",
+        "url": "https://quantumnet.org.in/news/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem",
         "category": "quantum",
-        "image": "https://d.techtimes.com/en/full/479846/quanta.jpg"
+        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_13-39-2.png"
       },
       {
-        "published": "2026-12-09",
-        "source": "MIT / PRX Quantum",
-        "summary": "MIT researchers reported quantum purity amplification, a method that combines imperfect copies of a quantum state to suppress noise without first identifying the noise or state. In tests on IBM quantum processors, the team said it improved the quality of a two-qubit state by up to about 10 percentage points; the reported demonstration is preliminary.",
-        "title": "Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility",
-        "url": "https://www.skynightly.com/reports/MIT_method_cleans_noisy_qubits_by_merging_imperfect_copies_of_the_same_state_999.html",
+        "published": "2026-12-10",
+        "source": "Quantum Zeitgeist",
+        "summary": "Horizon Quantum presented Carbon, a system intended to turn programs written in languages including C++, Python, Rust and Fortran into quantum programs. The company also said it had found 500 candidate error-correction codes; those performance claims are company-reported.",
+        "title": "Horizon Quantum’s Carbon ingests C++ and Rust for quantum programs",
+        "url": "https://quantumzeitgeist.com/carbon-algorithms-horizon-quantum-classical/",
         "category": "quantum",
-        "image": "https://www.skynightly.com/images-hg/mit-method-cleans-noisy-qubits-merging-261209-01-hg.jpg"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/horizon-quantums-carbon-ingests-c-and-rust-for-1200x630.jpg"
       }
     ]
   }
