@@ -1,116 +1,89 @@
 {
-  "updated": "2026-12-11T06:29:39.955Z",
+  "updated": "2026-12-12T06:27:12.791Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-11",
-        "source": "Al Jazeera",
-        "summary": "Nvidia CEO Jensen Huang said the company will retain ownership of some AI systems supplied to overseas cloud providers, inspect them periodically and monitor their location. Cloud providers would also identify end users and obtain required U.S. licenses, in a bid to prevent restricted chips being diverted to China.",
-        "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-        "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+        "published": "2026-12-12",
+        "source": "MLex",
+        "summary": "A presidential memorandum directs civilian federal agencies to use AI to scan internet-facing systems for vulnerabilities, assess risks within 90 days and fix flaws where feasible. It also calls for stronger critical-infrastructure defenses and incentives for companies that share threat information and address security gaps.",
+        "title": "Trump presidential order seeks to use AI to fight AI-enabled cyberattacks",
+        "url": "https://www.law360.com/mlex/artificial-intelligence/articles/2566331/trump-presidential-order-seeks-to-use-ai-to-fight-ai-enabled-cyberattacks",
         "category": "ai",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918.jpg?resize=770%2C513&amp;quality=80"
+        "image": "https://www.mlex.com/images/.png"
       },
       {
-        "published": "2026-12-11",
-        "source": "Al Jazeera",
-        "summary": "Anthropic said its assessment of catastrophic risks from AI misalignment and automated AI research and development had risen since August, citing capabilities in its latest internal models. It shifted its assessment of risk from automated AI R&D from “low” to “uncertain.”",
-        "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-        "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "published": "2026-12-12",
+        "source": "AI Daily Digest (DEV Community)",
+        "summary": "OpenAI reportedly released GPT-6.3 Astra with native audio and video perception and a persistent mode for extended tasks. The roundup describes it as a new flagship model, though the available results do not include a direct OpenAI announcement.",
+        "title": "AI Daily Digest December 12, 2026: GPT-6.3 Astra Ships, Anthropic Slows the Frontier, NVIDIA Keeps the Keys",
+        "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6",
         "category": "ai",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261119__D8394NG__v7__MidRes__TopshotUsEconomyMarketsTechnologyAiAnthropic-1-1796954098.jpg?resize=770%2C513&amp;quality=80"
+        "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpfbd8x1egjvxidzdqpnd.png"
       },
       {
-        "published": "2026-12-10",
-        "source": "Tech Xplore",
-        "summary": "The UK’s Competition and Markets Authority opened an investigation into Meta’s exclusion of some third-party AI assistants from WhatsApp. The regulator said it was minded to impose interim measures to keep rival agents available while the investigation proceeds.",
-        "title": "UK opens probe into Meta's AI dominance on WhatsApp",
-        "url": "https://techxplore.com/news/2026-12-uk-probe-meta-ai-dominance.html",
+        "published": "2026-12-12",
+        "source": "ToolSift.ai",
+        "summary": "DeepSeek is reportedly weighing an IPO valuation of about $250 billion and aiming to file for a Shanghai listing by early February, according to people cited by Reuters. The valuation would mark a sharp increase from estimates reported just months earlier.",
+        "title": "Daily AI news, Saturday, 12 December 2026",
+        "url": "https://toolsift.ai/news/2026-12-12/",
         "category": "ai",
-        "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/whatsapp-1.jpg"
-      },
-      {
-        "published": "2026-12-11",
-        "source": "Deutsche Welle",
-        "summary": "U.S. lawmakers criticized Nvidia over chip diversion concerns even as Huang outlined a new ownership-and-monitoring approach for some overseas AI systems. The proposal includes inspections and checks on operators and users.",
-        "title": "US lawmakers blast Nvidia as it outlines new chip controls",
-        "url": "https://amp.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-11",
-        "source": "The Hindu",
-        "summary": "Huang told U.S. lawmakers Nvidia would retain ownership of systems supplied to some foreign cloud providers and introduce physical inspections and location monitoring. The plan would also require cloud providers to identify end users and obtain necessary U.S. export licenses.",
-        "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
-        "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
-        "category": "ai",
-        "image": "https://th-i.thgim.com/public/incoming/9fafrz/article71802573.ece/alternates/LANDSCAPE_1200/2026-12-10T224323Z_2104931658_RC295PAEO2UZ_RTRMADP_3_NVIDIA-CEO.JPG"
-      },
-      {
-        "published": "2026-12-10",
-        "source": "AI daily",
-        "summary": "A roundup reports that the UK competition authority is investigating Meta’s restrictions on rival AI assistants on WhatsApp and is considering interim measures to preserve access. This could have implications for competition among AI services distributed through major messaging platforms.",
-        "title": "AI daily Dec 10, 2026",
-        "url": "https://vcdx133.com/2026/12/10/ai-daily-dec-10-2026/",
-        "category": "ai",
-        "image": "https://vcdx133.com/img/heroes/hero-ai-si.png"
+        "image": "https://toolsift.ai/og/news.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-10",
-        "source": "MIT News",
-        "summary": "Researchers reported a protocol called quantum purity amplification that suppresses noise without requiring detailed knowledge of the noise source. Tests on IBM processors improved the fidelity of a two-qubit state by as much as 10 percentage points; the approach is not a substitute for full quantum error correction.",
-        "title": "New protocol purifies qubits to preserve their fragile states",
-        "url": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+        "published": "2026-12-12",
+        "source": "Quantum Computing Report",
+        "summary": "QuTech and TU Delft researchers received two five-year European Research Council grants of up to €2 million each. One project will explore long-range interconnects for quantum error-correction codes and a prototype logical memory; the other investigates quantum-dot and resonator systems.",
+        "title": "QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware Architectures",
+        "url": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/",
         "category": "quantum",
-        "image": "https://news.mit.edu/sites/default/files/images/202611/MIT_Quantum-Purity-01-press.jpg"
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-164-818x1024.png"
       },
       {
-        "published": "2026-12-10",
-        "source": "Google Quantum AI / MIT (reported by Quantum Computing Report)",
-        "summary": "Google and MIT announced an agreement for Google to install and operate a superconducting quantum computer at MIT’s Quantum Systems Laboratory. Installation is slated to begin in 2027, with researcher access targeted for 2028, bringing dedicated on-site hardware to the academic facility.",
-        "title": "Google Quantum AI and MIT announce on-premises quantum computer deployment",
-        "url": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-151-1024x576.png"
-      },
-      {
-        "published": "2026-12-10",
-        "source": "Cambridge Independent",
-        "summary": "The UK announced more than £140 million for 11 companies through its ProQure programme to develop and test quantum-computing systems. Projects include work on multiple hardware architectures, while Riverlane will contribute error-correction technology to six projects.",
-        "title": "ProQure funding ushers in new era for quantum in Cambridge",
-        "url": "https://www.cambridgeindependent.co.uk/business/proqure-funding-ushers-in-new-era-for-quantum-in-cambridge-9494959/",
+        "published": "2026-12-11",
+        "source": "The Defiant",
+        "summary": "France selected Alice & Bob, Quandela and Quobly to advance to the second phase of its PROQCIMA quantum-computing program, narrowing the field from five companies. The next phase will focus on error correction during operations and early algorithm demonstrations using logical qubits.",
+        "title": "France Narrows Its Quantum Computing Race to Three",
+        "url": "https://thedefiant.io/frontier/technology/france-narrows-its-quantum-computing-race-to-three",
         "category": "quantum",
         "image": ""
       },
       {
-        "published": "2026-12-10",
-        "source": "IBM / PR Newswire",
-        "summary": "IBM outlined its quantum commercialization plans, projecting nearly $5 billion in annual business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company also highlighted its Nighthawk r2 processor and collaborations on error correction and modular quantum-computer technologies.",
-        "title": "IBM showcases scale of its quantum business; projects annual revenue potential of $30 billion within a decade",
-        "url": "https://au.finance.yahoo.com/news/ibm-showcases-scale-quantum-business-153000069.html",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-10",
-        "source": "Quantum Network",
-        "summary": "JPMorganChase and Infleqtion tested 30 logical qubits on a simulated mortgage-pooling optimization problem. Their error-detection and measurement-reconstruction method increased the number of valid results, but the small-scale experiment did not demonstrate quantum advantage.",
-        "title": "JPMorganChase and Infleqtion test logical qubits on a mortgage pooling problem",
-        "url": "https://quantumnet.org.in/news/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem",
-        "category": "quantum",
-        "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_13-39-2.png"
-      },
-      {
-        "published": "2026-12-10",
+        "published": "2026-12-11",
         "source": "Quantum Zeitgeist",
-        "summary": "Horizon Quantum presented Carbon, a system intended to turn programs written in languages including C++, Python, Rust and Fortran into quantum programs. The company also said it had found 500 candidate error-correction codes; those performance claims are company-reported.",
-        "title": "Horizon Quantum’s Carbon ingests C++ and Rust for quantum programs",
-        "url": "https://quantumzeitgeist.com/carbon-algorithms-horizon-quantum-classical/",
+        "summary": "Researchers reported encoding 30 logical qubits on Infleqtion’s Sqale neutral-atom processor using 80 physical qubits. Error detection and postselection improved the accepted samples, though the report does not describe a fully fault-tolerant computation.",
+        "title": "Neutral Atoms Encode 30 Logical Qubits On Infleqtion’s Sqale Processor",
+        "url": "https://quantumzeitgeist.com/logical-qubits-neutral-atoms-encode-infleqtion/",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/horizon-quantums-carbon-ingests-c-and-rust-for-1200x630.jpg"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/neutral-atoms-encode-30-logical-qubits-1200x630.png"
+      },
+      {
+        "published": "2026-12-11",
+        "source": "Quantum Zeitgeist",
+        "summary": "A research team reported a modular trapped-ion architecture that ran circuits with 418 logical qubits across 19 modules at a runtime comparable to a single-system counterpart. The result addresses a major challenge for scaling quantum computers by linking processors without losing computational speed.",
+        "title": "IonQ Team Shows Modular Qubit System Matches Single-chip Speed",
+        "url": "https://quantumzeitgeist.com/trapped-ion-qubits-modular-system-speed-parity/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-team-shows-modular-qubit-system-matches-single-1200x630.png"
+      },
+      {
+        "published": "2026-12-11",
+        "source": "Quantum Zeitgeist",
+        "summary": "A research team reported reusable surface-code logical operations on China’s 107-qubit Zuchongzhi 3.2 superconducting processor, moving beyond demonstrations focused only on storing protected logical information. The work is described as a step toward fault-tolerant operations; the reported code distance was three.",
+        "title": "Chinese Team Builds Reusable Logic Gates For Quantum Error Correction",
+        "url": "https://quantumzeitgeist.com/ustc-reusable-logic-gates-chinese-quantum/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/chinese-reusable-logic-gates-quantum-error-1200x630.png"
+      },
+      {
+        "published": "2026-12-12",
+        "source": "WOWTALE",
+        "summary": "Neutral-atom quantum-computing company Atom Computing raised $355 million in a Series D round at a reported $5.9 billion post-money valuation. The report also cites the company’s government funding and its participation in a U.S. benchmarking initiative.",
+        "title": "Neutral-Atom Quantum Computer Maker Atom Computing Raises $355M Series D",
+        "url": "https://en.wowtale.net/2026/12/12/236375/",
+        "category": "quantum",
+        "image": "https://cdn.wowtale.net/wp-content/uploads/sites/2/2026/12/Atom_Computing_Logo.jpg"
       }
     ]
   }
