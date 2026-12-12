@@ -59,13 +59,12 @@
         "image": "https://quantumzeitgeist.com/wp-content/uploads/neutral-atoms-encode-30-logical-qubits-1200x630.png"
       },
       {
-        "published": "2026-12-11",
-        "source": "Quantum Zeitgeist",
-        "summary": "A research team reported a modular trapped-ion architecture that ran circuits with 418 logical qubits across 19 modules at a runtime comparable to a single-system counterpart. The result addresses a major challenge for scaling quantum computers by linking processors without losing computational speed.",
-        "title": "IonQ Team Shows Modular Qubit System Matches Single-chip Speed",
-        "url": "https://quantumzeitgeist.com/trapped-ion-qubits-modular-system-speed-parity/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/ionq-team-shows-modular-qubit-system-matches-single-1200x630.png"
+        "published": "2026-12-10",
+        "source": "IonQ authors, arXiv preprint",
+        "summary": "IonQ researchers modeled circuits with 418 logical qubits across 19 linked modules. Under the study’s link assumptions, the expected runtime matched that of one modeled quantum computer, with about 64% more physical qubits. This was not a hardware run or a comparison with classical computing.",
+        "title": "IonQ models when 19 linked modules could match one quantum computer",
+        "url": "https://arxiv.org/html/2612.17131v1",
+        "category": "quantum"
       },
       {
         "published": "2026-12-11",
