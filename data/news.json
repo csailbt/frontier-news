@@ -1,88 +1,80 @@
 {
-  "updated": "2026-12-12T06:27:12.791Z",
+  "updated": "2026-12-13T05:08:32.246Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-12",
-        "source": "MLex",
-        "summary": "A presidential memorandum directs civilian federal agencies to use AI to scan internet-facing systems for vulnerabilities, assess risks within 90 days and fix flaws where feasible. It also calls for stronger critical-infrastructure defenses and incentives for companies that share threat information and address security gaps.",
-        "title": "Trump presidential order seeks to use AI to fight AI-enabled cyberattacks",
-        "url": "https://www.law360.com/mlex/artificial-intelligence/articles/2566331/trump-presidential-order-seeks-to-use-ai-to-fight-ai-enabled-cyberattacks",
-        "category": "ai",
-        "image": "https://www.mlex.com/images/.png"
-      },
-      {
-        "published": "2026-12-12",
-        "source": "AI Daily Digest (DEV Community)",
-        "summary": "OpenAI reportedly released GPT-6.3 Astra with native audio and video perception and a persistent mode for extended tasks. The roundup describes it as a new flagship model, though the available results do not include a direct OpenAI announcement.",
-        "title": "AI Daily Digest December 12, 2026: GPT-6.3 Astra Ships, Anthropic Slows the Frontier, NVIDIA Keeps the Keys",
-        "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6",
-        "category": "ai",
-        "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpfbd8x1egjvxidzdqpnd.png"
-      },
-      {
-        "published": "2026-12-12",
-        "source": "ToolSift.ai",
-        "summary": "DeepSeek is reportedly weighing an IPO valuation of about $250 billion and aiming to file for a Shanghai listing by early February, according to people cited by Reuters. The valuation would mark a sharp increase from estimates reported just months earlier.",
-        "title": "Daily AI news, Saturday, 12 December 2026",
-        "url": "https://toolsift.ai/news/2026-12-12/",
-        "category": "ai",
-        "image": "https://toolsift.ai/og/news.png"
-      }
-    ],
-    "quantum": [
-      {
-        "published": "2026-12-12",
-        "source": "Quantum Computing Report",
-        "summary": "QuTech and TU Delft researchers received two five-year European Research Council grants of up to €2 million each. One project will explore long-range interconnects for quantum error-correction codes and a prototype logical memory; the other investigates quantum-dot and resonator systems.",
-        "title": "QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware Architectures",
-        "url": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-164-818x1024.png"
-      },
-      {
         "published": "2026-12-11",
-        "source": "The Defiant",
-        "summary": "France selected Alice & Bob, Quandela and Quobly to advance to the second phase of its PROQCIMA quantum-computing program, narrowing the field from five companies. The next phase will focus on error correction during operations and early algorithm demonstrations using logical qubits.",
-        "title": "France Narrows Its Quantum Computing Race to Three",
-        "url": "https://thedefiant.io/frontier/technology/france-narrows-its-quantum-computing-race-to-three",
-        "category": "quantum",
+        "source": "Reuters",
+        "summary": "OpenAI and Anthropic submitted responses to questions from the EU AI Office, which is assessing them, according to the European Commission. The inquiry concerns the companies’ AI systems and comes amid growing regulatory scrutiny of frontier AI.",
+        "title": "OpenAI, Anthropic file replies to EU questions, Commission says",
+        "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
+        "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-11",
-        "source": "Quantum Zeitgeist",
-        "summary": "Researchers reported encoding 30 logical qubits on Infleqtion’s Sqale neutral-atom processor using 80 physical qubits. Error detection and postselection improved the accepted samples, though the report does not describe a fully fault-tolerant computation.",
-        "title": "Neutral Atoms Encode 30 Logical Qubits On Infleqtion’s Sqale Processor",
-        "url": "https://quantumzeitgeist.com/logical-qubits-neutral-atoms-encode-infleqtion/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/neutral-atoms-encode-30-logical-qubits-1200x630.png"
-      },
+        "source": "OpenAI",
+        "summary": "OpenAI introduced GPT-6.3 Astra, with native audio and video understanding and a persistent mode for longer-running tasks in Codex and its API. The company said the model is rolling out to eligible ChatGPT and Codex users.",
+        "title": "Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/",
+        "category": "ai",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&amp;h=900&amp;fit=fill"
+      }
+    ],
+    "quantum": [
       {
-        "published": "2026-12-10",
-        "source": "IonQ authors, arXiv preprint",
-        "summary": "IonQ researchers modeled circuits with 418 logical qubits across 19 linked modules. Under the study’s link assumptions, the expected runtime matched that of one modeled quantum computer, with about 64% more physical qubits. This was not a hardware run or a comparison with classical computing.",
-        "title": "IonQ models when 19 linked modules could match one quantum computer",
-        "url": "https://arxiv.org/html/2612.17131v1",
-        "category": "quantum"
-      },
-      {
-        "published": "2026-12-11",
-        "source": "Quantum Zeitgeist",
-        "summary": "A research team reported reusable surface-code logical operations on China’s 107-qubit Zuchongzhi 3.2 superconducting processor, moving beyond demonstrations focused only on storing protected logical information. The work is described as a step toward fault-tolerant operations; the reported code distance was three.",
-        "title": "Chinese Team Builds Reusable Logic Gates For Quantum Error Correction",
-        "url": "https://quantumzeitgeist.com/ustc-reusable-logic-gates-chinese-quantum/",
+        "published": "2026-12-13",
+        "source": "Reuters (via Taipei Times)",
+        "summary": "The U.S. is requiring export licenses for selected quantum-related and semiconductor technologies, including large helium refrigeration systems, cryogenic design software and ultra-stable resonator cavities. The controls reflect national-security concerns about quantum capabilities and their potential implications for encryption.",
+        "title": "US to require export licenses for quantum-related tech amid encryption fears",
+        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869391",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/chinese-reusable-logic-gates-quantum-error-1200x630.png"
+        "image": "https://img.taipeitimes.com/images/2026/12/13/p05-261213-new1.jpg"
       },
       {
         "published": "2026-12-12",
-        "source": "WOWTALE",
-        "summary": "Neutral-atom quantum-computing company Atom Computing raised $355 million in a Series D round at a reported $5.9 billion post-money valuation. The report also cites the company’s government funding and its participation in a U.S. benchmarking initiative.",
-        "title": "Neutral-Atom Quantum Computer Maker Atom Computing Raises $355M Series D",
-        "url": "https://en.wowtale.net/2026/12/12/236375/",
+        "source": "EPFL (via SciTechDaily)",
+        "summary": "Researchers led by EPFL reported a superconducting-qubit measurement method that identified a qubit’s state correctly 99.4% of the time in 68 nanoseconds, with 98.4% quantum non-demolition fidelity. The approach also worked without Purcell filters or near-quantum-limited amplifiers, potentially reducing measurement hardware complexity.",
+        "title": "Quantum Breakthrough Makes Qubits Faster and Easier To Read",
+        "url": "https://scitechdaily.com/quantum-breakthrough-makes-qubits-faster-and-easier-to-read/",
         "category": "quantum",
-        "image": "https://cdn.wowtale.net/wp-content/uploads/sites/2/2026/12/Atom_Computing_Logo.jpg"
+        "image": "https://scitechdaily.com/images/Hand-Holding-Quantum-Qubit-Sphere-777x518.jpg"
+      },
+      {
+        "published": "2026-12-13",
+        "source": "Quantum Computing Report",
+        "summary": "Qblox and AMD reported a 2.7-microsecond median round-trip feedback latency between Qblox control hardware and an AMD EPYC CPU. The engineering benchmark targets the fast measurement-and-response loops needed for quantum error correction; it is not presented as a shipping product.",
+        "title": "Qblox and AMD Hit 2.7 Microsecond Quantum Feedback Loop With Direct Memory Path",
+        "url": "https://contentbuffer.com/news/qblox-amd-hit-27-microsecond-quantum-feedback-loop-direct-memory-path-1be86773",
+        "category": "quantum",
+        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/qblox-amd-hit-27-microsecond-quantum-feedback-loop-direct-memory-path-1be86773"
+      },
+      {
+        "published": "2026-12-13",
+        "source": "Quantum Computing Report",
+        "summary": "The Dutch Research Council and Holland High Tech committed more than €15.5 million across eight consortia in quantum and semiconductor integration. The projects include work on spin-qubit automation, quantum memories, error-correction electronics, neutral-atom optics and fabrication tools.",
+        "title": "NWO and Holland High Tech Commit Over €15.5 Million Across Quantum and Semiconductor Projects",
+        "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/Dutch-Quantum-scaled.jpeg"
+      },
+      {
+        "published": "2026-12-12",
+        "source": "The New Money",
+        "summary": "Google and MIT announced a multi-year plan for Google to install and operate a quantum computer at MIT’s future Quantum Systems Laboratory. The system is intended to support research in areas including quantum simulation, error correction and algorithms, and to be accessible to researchers and students.",
+        "title": "Google Is Bringing A Quantum Computer To MIT",
+        "url": "https://www.thenew.money/article/google-is-bringing-a-quantum-computer-to-mit",
+        "category": "quantum",
+        "image": "https://www.thenew.money/og-image/article/google-is-bringing-a-quantum-computer-to-mit.jpg"
+      },
+      {
+        "published": "2026-12-12",
+        "source": "Quantum Computing Report",
+        "summary": "RhymeQ joined the QuEra Quantum Alliance to develop software abstractions and application workflows for neutral-atom quantum hardware, initially focusing on chemistry and materials science. The partnership is preparing workflows for QuEra’s planned fault-tolerant Libra system, slated for cloud deployment in 2028.",
+        "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
+        "url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-189.png"
       }
     ]
   }
