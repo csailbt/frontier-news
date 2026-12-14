@@ -1,80 +1,98 @@
 {
-  "updated": "2026-12-13T05:08:32.246Z",
+  "updated": "2026-12-14T04:18:27.304Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-11",
-        "source": "Reuters",
-        "summary": "OpenAI and Anthropic submitted responses to questions from the EU AI Office, which is assessing them, according to the European Commission. The inquiry concerns the companies’ AI systems and comes amid growing regulatory scrutiny of frontier AI.",
-        "title": "OpenAI, Anthropic file replies to EU questions, Commission says",
-        "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/",
+        "published": "2026-12-14",
+        "source": "AI.info",
+        "summary": "OpenAI introduced GPT-6.3 Astra, describing native audio and video input and a persistent mode that can work on a request for hours. The company also announced higher usage limits for some ChatGPT plans.",
+        "title": "OpenAI releases GPT-6.3 Astra with persistent mode and audio input",
+        "url": "https://ai.info/daily/2026-12-13",
+        "category": "ai",
+        "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2Fd278120a-371a-42f0-9682-46df14b9e3c4.webp&w=1200&q=75"
+      },
+      {
+        "published": "2026-12-14",
+        "source": "AIBriefs",
+        "summary": "AIBriefs reports that Google launched Nano Banana 3 with image-editing features including layer decomposition, transparent backgrounds and higher-resolution output.",
+        "title": "Google launches Nano Banana 3 image model with layer editing",
+        "url": "https://aibriefs.news/briefing/2026-12-14",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-11",
-        "source": "OpenAI",
-        "summary": "OpenAI introduced GPT-6.3 Astra, with native audio and video understanding and a persistent mode for longer-running tasks in Codex and its API. The company said the model is rolling out to eligible ChatGPT and Codex users.",
-        "title": "Introducing GPT-6.3 Astra",
-        "url": "https://openai.com/",
+        "published": "2026-12-14",
+        "source": "AI Chat Daily",
+        "summary": "A researcher says performance traces from recent Tencent and Alibaba models resemble Nvidia Blackwell GPUs. The associated estimate of chip access is uncertain and does not establish where or how the chips were obtained.",
+        "title": "Tencent and Alibaba models carry Nvidia Blackwell fingerprints, researcher says",
+        "url": "https://www.aichatdaily.com/ai-security/tencent-alibaba-models-carry-nvidia-blackwell-fingerprints-researcher",
         "category": "ai",
-        "image": "https://images.ctfassets.net/kftzwdyauwt9/6iFRMxhUWyxFR6zpThf2Am/1f826b5095ca8854064989ecec465049/SEO_Banner_2400x1350_04.png?w=1600&amp;h=900&amp;fit=fill"
+        "image": "https://www.aichatdaily.com/_next/image?url=https%3A%2F%2Fttddxiobppvfaakpgzxz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Farticle-hero-images%2Flibrary%2Ffd14d6d7-4e3e-4725-81ff-00f1c810f362%2F5b837188-9a97-47ad-97fb-e28c2cb01cc8.png&amp;w=1200&amp;q=75"
+      },
+      {
+        "published": "2026-12-14",
+        "source": "The World of AI",
+        "summary": "Former OpenAI and Anthropic safety staff have joined advocacy efforts urging lawmakers to strengthen AI oversight. The proposals they support include state and federal measures addressing frontier-model evaluation and control.",
+        "title": "Former OpenAI and Anthropic safety staff urge lawmakers to tighten AI oversight",
+        "url": "https://theworldofai.org/ai-news/0b5ccf56/",
+        "category": "ai",
+        "image": "https://theworldofai.org/brand/og.png"
+      },
+      {
+        "published": "2026-12-14",
+        "source": "KrASIA (republished Nikkei Asia)",
+        "summary": "Chinese AI companies are shifting some planned spending from Nvidia products toward domestic chip suppliers as US restrictions tighten. The article cites plans by Alibaba and Tencent to expand use of domestic alternatives.",
+        "title": "China AI companies scramble for domestic chips as US clamps down",
+        "url": "https://kr-asia.com/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+        "category": "ai",
+        "image": "https://console.kr-asia.com/wp-content/uploads/2021/12/Artificial-intelligence-_-machine-learning-1.png"
       }
     ],
     "quantum": [
       {
+        "published": "2026-12-14",
+        "source": "Australian Defence Magazine",
+        "summary": "Silex Systems, Silicon Quantum Computing and UNSW say an Australian facility for producing highly enriched silicon-28 is nearing production. The plant is designed to supply material for silicon-based quantum processors, with sample production expected to begin in early 2027.",
+        "title": "Silex and Silicon Quantum Computing accelerate production of quantum silicon",
+        "url": "https://www.australiandefence.com.au/news/news/silex-and-silicon-quantum-computing-accelerate-production-of-quantum-silicon",
+        "category": "quantum",
+        "image": "https://res.cloudinary.com/yaffa-publishing/image/fetch/q_auto:best,c_fill,w_630,h_320,g_faces:center,f_auto/https%3A%2F%2Fcdn%2Eyaffa%2Ecom%2Eau%2Fyaffadsp%2Fimages%2FdmImage%2FSourceImage%2Fimage%2Done13%2Ejpg"
+      },
+      {
+        "published": "2026-12-14",
+        "source": "AI Daily Insights",
+        "summary": "Canada’s Nord Quantique announced a second Series A close, bringing the round to $64 million. The company says it will use the funding to expand its team and advance superconducting quantum computers; its stated goal is a 256-logical-qubit system by 2030.",
+        "title": "Canadian quantum computing company Nord Quantique adds $34 million to close its Series A at $64 million",
+        "url": "https://www.aidailyinsights.cn/en/2026-12-14/4/",
+        "category": "quantum",
+        "image": "https://www.aidailyinsights.cn/_astro/2026-12-14.BYk_-uqB_Z12l4Cg.jpeg"
+      },
+      {
+        "published": "2026-12-14",
+        "source": "The Rundown AI",
+        "summary": "MIT has agreed to pay for dedicated access to a Google Quantum AI system at its new Quantum Systems Laboratory. Installation is expected to start in 2027, with research access anticipated in 2028.",
+        "title": "Google to build and run a quantum computer at MIT",
+        "url": "https://www.therundown.ai/news/google-mit-quantum-computer",
+        "category": "quantum",
+        "image": "https://www.therundown.ai/news/images/f5b253ff86b6b7a99d66e46906081d35c7f9eabaa74d3f7f0c99bfb61f3b876b.webp"
+      },
+      {
         "published": "2026-12-13",
-        "source": "Reuters (via Taipei Times)",
-        "summary": "The U.S. is requiring export licenses for selected quantum-related and semiconductor technologies, including large helium refrigeration systems, cryogenic design software and ultra-stable resonator cavities. The controls reflect national-security concerns about quantum capabilities and their potential implications for encryption.",
-        "title": "US to require export licenses for quantum-related tech amid encryption fears",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869391",
+        "source": "Quantum.world",
+        "summary": "Classiq and ParityQC reported that connectivity-aware compilation reduced an eight-qubit quantum Fourier transform circuit’s depth from 94 to 36 layers. The result was a compilation benchmark, not a demonstration running on quantum hardware.",
+        "title": "Classiq and ParityQC report shallower QFT in compilation test",
+        "url": "https://quantum.world/daily/2026-12-13",
         "category": "quantum",
-        "image": "https://img.taipeitimes.com/images/2026/12/13/p05-261213-new1.jpg"
-      },
-      {
-        "published": "2026-12-12",
-        "source": "EPFL (via SciTechDaily)",
-        "summary": "Researchers led by EPFL reported a superconducting-qubit measurement method that identified a qubit’s state correctly 99.4% of the time in 68 nanoseconds, with 98.4% quantum non-demolition fidelity. The approach also worked without Purcell filters or near-quantum-limited amplifiers, potentially reducing measurement hardware complexity.",
-        "title": "Quantum Breakthrough Makes Qubits Faster and Easier To Read",
-        "url": "https://scitechdaily.com/quantum-breakthrough-makes-qubits-faster-and-easier-to-read/",
-        "category": "quantum",
-        "image": "https://scitechdaily.com/images/Hand-Holding-Quantum-Qubit-Sphere-777x518.jpg"
+        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2F6dcc143b-1a35-4e6d-a730-f4fe61476962.webp&w=1200&q=75"
       },
       {
         "published": "2026-12-13",
-        "source": "Quantum Computing Report",
-        "summary": "Qblox and AMD reported a 2.7-microsecond median round-trip feedback latency between Qblox control hardware and an AMD EPYC CPU. The engineering benchmark targets the fast measurement-and-response loops needed for quantum error correction; it is not presented as a shipping product.",
-        "title": "Qblox and AMD Hit 2.7 Microsecond Quantum Feedback Loop With Direct Memory Path",
-        "url": "https://contentbuffer.com/news/qblox-amd-hit-27-microsecond-quantum-feedback-loop-direct-memory-path-1be86773",
+        "source": "Quantum Zeitgeist",
+        "summary": "A Harvard–MIT team proposed embedding small codes within larger, high-rate quantum low-density parity-check codes to support non-Clifford operations. Their reported comparisons show up to eightfold lower spacetime volume and up to 40-fold lower logical error rates than the protocols they evaluated; this is a theoretical result, not a hardware demonstration.",
+        "title": "Embedding small codes cuts error rates in qLDPC quantum computing",
+        "url": "https://quantumzeitgeist.com/harvard-small-codes-embedding-cuts-error/",
         "category": "quantum",
-        "image": "https://api.kodetra.com/api/v1/content-buffer/og-image/news/qblox-amd-hit-27-microsecond-quantum-feedback-loop-direct-memory-path-1be86773"
-      },
-      {
-        "published": "2026-12-13",
-        "source": "Quantum Computing Report",
-        "summary": "The Dutch Research Council and Holland High Tech committed more than €15.5 million across eight consortia in quantum and semiconductor integration. The projects include work on spin-qubit automation, quantum memories, error-correction electronics, neutral-atom optics and fabrication tools.",
-        "title": "NWO and Holland High Tech Commit Over €15.5 Million Across Quantum and Semiconductor Projects",
-        "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/Dutch-Quantum-scaled.jpeg"
-      },
-      {
-        "published": "2026-12-12",
-        "source": "The New Money",
-        "summary": "Google and MIT announced a multi-year plan for Google to install and operate a quantum computer at MIT’s future Quantum Systems Laboratory. The system is intended to support research in areas including quantum simulation, error correction and algorithms, and to be accessible to researchers and students.",
-        "title": "Google Is Bringing A Quantum Computer To MIT",
-        "url": "https://www.thenew.money/article/google-is-bringing-a-quantum-computer-to-mit",
-        "category": "quantum",
-        "image": "https://www.thenew.money/og-image/article/google-is-bringing-a-quantum-computer-to-mit.jpg"
-      },
-      {
-        "published": "2026-12-12",
-        "source": "Quantum Computing Report",
-        "summary": "RhymeQ joined the QuEra Quantum Alliance to develop software abstractions and application workflows for neutral-atom quantum hardware, initially focusing on chemistry and materials science. The partnership is preparing workflows for QuEra’s planned fault-tolerant Libra system, slated for cloud deployment in 2028.",
-        "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
-        "url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/",
-        "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-189.png"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/embedding-small-codes-cuts-error-rates-1200x630.png"
       }
     ]
   }
