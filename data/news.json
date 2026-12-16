@@ -1,116 +1,107 @@
 {
-  "updated": "2026-12-15T10:42:24.861Z",
+  "updated": "2026-12-16T06:25:35.786Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-15",
-        "source": "Reuters (via The Hindu)",
-        "summary": "A wave of intrusions using AI-assisted tools hit NASA, the U.S. Department of Energy, the Patent Office and nearly 80 other government agencies after a vulnerability in Microsoft’s IIS web-server software was disclosed. Investigators said the exposed attacker data showed stolen credentials and, in NASA’s case, mailbox files; the full impact was not yet clear.",
-        "title": "U.S. space, energy and patent agencies hit by new AI hacking wave, data shows",
-        "url": "https://www.thehindu.com/news/international/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/article71816815.ece",
+        "published": "2026-12-16",
+        "source": "Reuters",
+        "summary": "STMicroelectronics agreed to acquire laser technology and manufacturing capacity from France’s Almae Technologies, aiming to expand its supply of components for AI data centres. Optical links using lasers can move data between AI chips faster and more efficiently than copper, Reuters reported.",
+        "title": "STMicro to buy Almae laser chip technology capacity",
+        "url": "https://www.reuters.com/technology/stmicro-buy-almae-laser-chip-technology-capacity-2026-12-16/",
         "category": "ai",
-        "image": "https://th-i.thgim.com/public/incoming/6wd5nh/article71816868.ece/alternates/LANDSCAPE_1200/US_Lunar_Rover_Theft_258_8.jpg"
+        "image": ""
       },
       {
-        "published": "2026-12-15",
+        "published": "2026-12-16",
         "source": "Reuters",
-        "summary": "Nvidia told Chinese customers it was suspending shipments of several AI chips that comply with U.S. export rules, including the L20 and RTX Pro 5000 and 6000D. The reported halt is a significant shift in the company’s China sales strategy amid heightened scrutiny of chip exports.",
-        "title": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+        "summary": "Nvidia halted shipments to China of several AI chips that comply with current U.S. export rules, according to Reuters’ reporting. The move comes amid heightened scrutiny over the diversion of advanced chips to China.",
+        "title": "Nvidia halts China shipments of several AI chips that meet US export rules",
+        "url": "https://www.reuters.com/technology/",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-15",
         "source": "Reuters",
-        "summary": "Nvidia reportedly gave Amazon up to a year to pay for tens of billions of dollars’ worth of AI chips, according to the Financial Times. The arrangement highlights the scale of financing and investment involved in building out AI infrastructure.",
-        "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-        "url": "https://www.reuters.com/business/retail-consumer/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-2026-12-15",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-15",
-        "source": "ThinkPlus AI",
-        "summary": "OpenAI posted 12 papers produced largely by an unreleased internal model, claiming results on major problems including the abc conjecture and an extended form of the Riemann hypothesis. The claims remain provisional: some arguments have not been independently checked, and only a portion of the main results are written in computer-checkable Lean.",
-        "title": "OpenAI's AI claims proofs of famous math problems, but no expert has checked them yet",
-        "url": "https://www.thinkplus-ai.com/news/2026-12-15-openai-math-proof-claims",
-        "category": "ai",
-        "image": "https://www.thinkplus-ai.com/news/2026-12-15-openai-math-proof-claims/opengraph-image?bd993d9a87f457be"
-      },
-      {
-        "published": "2026-12-15",
-        "source": "Reuters",
-        "summary": "Australian financial regulators urged banks and other institutions to strengthen cyber defenses after attacks affected businesses in sectors including retail, health care and postal services. The report links the broader threat environment to advances in AI, though it does not attribute every incident to AI.",
-        "title": "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
-        "url": "https://www.reuters.com/legal/government/australian-regulators-urge-financial-firms-bolster-cyber-defences-attacks-mount-2026-12-15/",
+        "summary": "Anthropic, OpenAI and Meta said a Russian software firm misused their AI products in a campaign to recruit men from Africa, Asia and South America to fight for Russia in Ukraine. The companies said the operation used deceptive online content and targeted people in as many as 20 countries.",
+        "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+        "url": "https://reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-15",
         "source": "Reuters",
-        "summary": "Reuters reported that Nvidia’s pause on some China-bound AI chip shipments comes as U.S. officials and lawmakers intensify scrutiny of export controls and alleged diversion of advanced chips. Commerce Secretary Howard Lutnick was due to testify to the Senate on the issue on Dec. 17.",
-        "title": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer",
-        "url": "http://www.reuters.com/world/china/global-markets-view-europe-2026-12-15/",
+        "summary": "OpenAI launched Skydive, a feature in ChatGPT’s macOS desktop app that can view the screen and click, type and navigate apps in response to voice or text commands. OpenAI says the feature includes safeguards and advises users to supervise it, particularly when handling sensitive information.",
+        "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+        "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
+        "category": "ai",
+        "image": ""
+      },
+      {
+        "published": "2026-12-15",
+        "source": "Reuters",
+        "summary": "Omdia forecasts that memory-chip supply will exceed demand from 2028, potentially reversing a shortage driven in part by AI data-centre construction. The firm expects DRAM prices to fall in 2028 and again in 2029, according to Reuters.",
+        "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+        "url": "https://reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
         "category": "ai",
         "image": ""
       }
     ],
     "quantum": [
       {
+        "published": "2026-12-16",
+        "source": "arXiv",
+        "summary": "Researchers report three families of logical gates—including six transversal Clifford operations—on four logical qubits encoded in a distance-4 bivariate bicycle code. The demonstration used a 36-qubit superconducting processor and advances these codes beyond quantum-memory demonstrations.",
+        "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
+        "url": "https://arxiv.org/html/2612.22522v1",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-16",
+        "source": "IQM Quantum Computers / Business Wire",
+        "summary": "IQM will lead a £14 million UK consortium to build a programmable 150-qubit superconducting testbed for exploring quantum error correction, to be hosted at EPCC for independent evaluation. The company also announced plans for an Edinburgh R&D hub focused on error correction.",
+        "title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program",
+        "url": "https://www.businesswire.com/news/home/20261215936689/en/",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-16",
+        "source": "Silicon Quantum Computing / PR Newswire",
+        "summary": "Silicon Quantum Computing and Maybell Quantum announced a multi-year partnership to install Maybell’s modular ColdCloud cryogenic platform at SQC’s Sydney facility in 2027. The cooling system is intended to expand capacity as SQC develops its quantum processors.",
+        "title": "SQC and Maybell Partner to Scale Cryogenic Infrastructure for Fault-Tolerant Quantum Computing",
+        "url": "https://s14255.pcdn.co/2026/12/16/tmt-newswire/pr-newswire/sqc-and-maybell-partner-to-scale-cryogenic-infrastructure-for-fault-tolerant-quantum-computing/2490962",
+        "category": "quantum",
+        "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&amp;w=1920&amp;q=75&amp;f=webp&amp;v=1"
+      },
+      {
         "published": "2026-12-15",
-        "source": "IQM Quantum Computers",
-        "summary": "IQM will lead a UK ProQure consortium worth about £14 million to build a programmable 150-qubit superconducting testbed at the University of Edinburgh’s EPCC facility. The project includes error-correction and high-performance-computing partners; IQM also plans an Edinburgh R&D hub focused on quantum error correction.",
-        "title": "IQM selected to lead £14 million UK quantum computing consortium",
-        "url": "https://iqm.tech/press-releases/iqm-selected-to-lead-gbp-14-million-quantum-computing-consortium-as-part-of-uk-governments-proqure-program-announces-plans-to-open-a-new-rd-hub-in-edinburgh-to-support-the-project/",
+        "source": "Quantinuum / PR Newswire",
+        "summary": "Quantinuum announced a $40 million investment in Monarch Quantum, with an option for a further $20 million, to expand their photonics collaboration and U.S. manufacturing capacity. The work supports laser-light-engine components for Quantinuum’s planned Apollo and Lumos systems.",
+        "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
+        "url": "https://www.prnewswire.com/news-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-us-supply-chain-for-utility-scale-quantum-computing-302966981.html",
         "category": "quantum",
-        "image": "https://iqm.tech/wp-content/uploads/2026/12/IQM-PR-Hero-14-Dec-2026.jpg"
+        "image": "https://mmx.prnewswire.com/media/MS1662925/Quantinuum-Logo.jpg?id=OA3130340&amp;p=facebook"
       },
       {
-        "published": "2026-12-14",
-        "source": "New Mexico Economic Development Department",
-        "summary": "New Mexico, Microsoft and the University of New Mexico announced a quantum applications center in Albuquerque, planned to open by May 2027, with Microsoft providing foundational software. A competitive process will seek a hardware partner for a proposed 50-logical-qubit system, with a design goal of scaling beyond 100 logical qubits.",
-        "title": "Governor, Microsoft, UNM announce strategic quantum collaboration",
-        "url": "https://edd.newmexico.gov/press-releases/governor-microsoft-unm-announce-strategic-quantum-collaboration/",
+        "published": "2026-12-15",
+        "source": "Quantum.world",
+        "summary": "A research prototype reported 446 ± 22 nanoseconds of decoding-feedback latency for a distance-3 surface-code workload in an RF-loopback test. The test did not use live qubits, so it measures control-system performance rather than demonstrating error correction on a processor.",
+        "title": "Open-source FPGA system shows sub-microsecond QEC feedback in loopback test",
+        "url": "https://quantum.world/news/open-source-fpga-qec-feedback-loopback",
         "category": "quantum",
-        "image": "https://edd.newmexico.gov/wp-content/uploads/2026/12/Seal_of_the_Governor_of_New_Mexico.png"
+        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F5af35b67-1cbd-4881-8cc2-5b68adec51db.jpg&w=1600&q=75"
       },
       {
-        "published": "2026-12-14",
-        "source": "Scientific Computing World",
-        "summary": "A planqc-led consortium was selected for a nearly £14 million UK project to build a neutral-atom testbed in Cambridge with at least 1,000 physical qubits. The two-year effort targets quantum error correction and applications, bringing together planqc, the University of Cambridge and Phasecraft.",
-        "title": "planqc leads £14m UK project to advance fault-tolerant quantum computing",
-        "url": "https://www.scientific-computing.com/article/planqc-leads-ps14m-uk-project-advance-fault-tolerant-quantum-computing",
+        "published": "2026-12-15",
+        "source": "Quantum.world",
+        "summary": "A preprint reports single-shot correction thresholds for several quantum-code families under a model of general local circuit noise, assuming an ideal final recovery. The result is theoretical, not a hardware demonstration.",
+        "title": "Researchers prove single-shot correction thresholds for circuit noise",
+        "url": "https://quantum.world/daily/2026-12-16",
         "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-14",
-        "source": "NVIDIA via IT Brief Asia",
-        "summary": "NVIDIA outlined collaborations on quantum error-correction decoding, hardware calibration and simulation, including reported decoding benchmarks and real-time GPU-assisted decoding with Quantinuum. The announcements span multiple hardware platforms; the performance claims are company-reported results rather than independent validation in the cited report.",
-        "title": "NVIDIA unveils quantum projects to cut errors and qubits",
-        "url": "https://itbrief.asia/story/nvidia-unveils-quantum-projects-to-cut-errors-qubits",
-        "category": "quantum",
-        "image": "https://itbrief.asia/uploads/story/2026/12/15/compatible_sam-stanwyck-story-328600.jpg"
-      },
-      {
-        "published": "2026-12-14",
-        "source": "Alice & Bob via Des Moines Register",
-        "summary": "Alice & Bob reported a resource estimate for using cat-qubit hardware to calculate the ground-state energy of FeMoco, estimating 6,808 physical qubits and about 23.6 hours for one benchmark version. These figures are projections from the company’s research, not a completed hardware demonstration.",
-        "title": "Cat qubits cut the hardware needed for a landmark quantum chemistry benchmark by up to 39 times",
-        "url": "https://www.desmoinesregister.com/press-release/story/163595/cat-qubits-cut-the-hardware-needed-for-a-landmark-quantum-chemistry-benchmark-by-up-to-39-times/",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-14",
-        "source": "Qedma via PR Newswire",
-        "summary": "Qedma announced “Banana Codes,” a proposed family of quantum error-correcting codes that the company says can improve logical-qubit density while using low-weight checks and modest connectivity. The reported comparisons are based on the company’s work; the announcement does not describe a hardware validation.",
-        "title": "Qedma introduces new quantum error-correcting “Banana Codes”",
-        "url": "https://www.prnewswire.com/il/news-releases/qedma-introduces-new-quantum-error-correcting-banana-codes-achieving-higher-logical-qubit-ratio-302966640.html",
-        "category": "quantum",
-        "image": "https://mmx.prnewswire.com/media/MS2053212/Qedma.jpg?id=OA3129335&amp;p=facebook"
+        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2F2aa4fc04-f974-4c9c-ad3f-53450913014d.webp&w=1200&q=75"
       }
     ]
   }
