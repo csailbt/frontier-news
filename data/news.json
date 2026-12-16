@@ -1,104 +1,113 @@
 {
-  "updated": "2026-12-16T06:25:35.786Z",
+  "updated": "2026-12-16T21:36:48.344Z",
   "categories": {
     "ai": [
       {
         "published": "2026-12-16",
-        "source": "Reuters",
-        "summary": "STMicroelectronics agreed to acquire laser technology and manufacturing capacity from France’s Almae Technologies, aiming to expand its supply of components for AI data centres. Optical links using lasers can move data between AI chips faster and more efficiently than copper, Reuters reported.",
-        "title": "STMicro to buy Almae laser chip technology capacity",
-        "url": "https://www.reuters.com/technology/stmicro-buy-almae-laser-chip-technology-capacity-2026-12-16/",
+        "source": "Associated Press",
+        "summary": "Attorneys general from Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese AI companies. They are asking a federal court to require independent safety reviews and other safeguards before the release of certain high-risk AI systems.",
+        "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
+        "url": "https://apnews.com/article/c04a27399f3094ae1889776549b9e252",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-16",
-        "source": "Reuters",
-        "summary": "Nvidia halted shipments to China of several AI chips that comply with current U.S. export rules, according to Reuters’ reporting. The move comes amid heightened scrutiny over the diversion of advanced chips to China.",
-        "title": "Nvidia halts China shipments of several AI chips that meet US export rules",
-        "url": "https://www.reuters.com/technology/",
+        "source": "Reuters (republished by The Hindu)",
+        "summary": "Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with current U.S. export rules, including the L20 and RTX Pro products, according to people familiar with the matter. The reported move marks a shift in the company’s approach to sales in China.",
+        "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
         "category": "ai",
-        "image": ""
+        "image": "https://th-i.thgim.com/public/incoming/o1ve2z/article71820815.ece/alternates/LANDSCAPE_1200/2026-12-15T054828Z_187248016_RC2MICAH3S6V_RTRMADP_3_NVIDIA-AMAZON-CHIPS.JPG"
       },
       {
-        "published": "2026-12-15",
-        "source": "Reuters",
-        "summary": "Anthropic, OpenAI and Meta said a Russian software firm misused their AI products in a campaign to recruit men from Africa, Asia and South America to fight for Russia in Ukraine. The companies said the operation used deceptive online content and targeted people in as many as 20 countries.",
-        "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-        "url": "https://reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+        "published": "2026-12-16",
+        "source": "The Straits Times",
+        "summary": "The New York Times expanded its commercial relationship with Google to license journalism for Google’s AI products and services. The agreement’s financial terms were not disclosed.",
+        "title": "New York Times signs expanded AI content deal with Google",
+        "url": "https://www.straitstimes.com/business/new-york-times-signs-expanded-ai-content-deal-with-google",
         "category": "ai",
-        "image": ""
+        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/e3e71a8a7f8d67ed1adc900a0d574863f1e47091b71f9c1ab2b38ba6039a3635?t=og"
       },
       {
-        "published": "2026-12-15",
-        "source": "Reuters",
-        "summary": "OpenAI launched Skydive, a feature in ChatGPT’s macOS desktop app that can view the screen and click, type and navigate apps in response to voice or text commands. OpenAI says the feature includes safeguards and advises users to supervise it, particularly when handling sensitive information.",
-        "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
-        "url": "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/",
+        "published": "2026-12-16",
+        "source": "Google DeepMind (reported by Sean Weldon)",
+        "summary": "Google DeepMind announced Gemini Decision 2, a model designed to produce probability scores for decision tasks rather than conventional conversational text. It is available through the Gemini Decisions API in Google AI Studio and in public preview for business users.",
+        "title": "Google ships Gemini Decision 2, a model that returns probability scores, not text",
+        "url": "https://www.sean-weldon.com/blog/2026-12-16-google-ships-gemini-decision-2-a-model-that-returns-probability-scores",
         "category": "ai",
-        "image": ""
+        "image": "https://www.sean-weldon.com/assets/images/og-images/og-blog.jpg"
       },
       {
-        "published": "2026-12-15",
-        "source": "Reuters",
-        "summary": "Omdia forecasts that memory-chip supply will exceed demand from 2028, potentially reversing a shortage driven in part by AI data-centre construction. The firm expects DRAM prices to fall in 2028 and again in 2029, according to Reuters.",
-        "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-        "url": "https://reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
+        "published": "2026-12-16",
+        "source": "Quantumrun",
+        "summary": "Nvidia released Nemotron 3.5 Decision, an open-weight model with about 8 billion parameters intended to help AI agents assess choices. The report describes it as the company’s first decision model release.",
+        "title": "Nvidia Releases Nemotron 3.5 Decision, Its First Open-Weight 8B Decision Model",
+        "url": "https://www.quantumrun.com/nvidia-releases-nemotron-3-5-decision-its-first-open-weight-8b-decision-model/",
         "category": "ai",
-        "image": ""
+        "image": "https://www.quantumrun.com/wp-content/uploads/2026/12/image-32.png"
+      },
+      {
+        "published": "2026-12-16",
+        "source": "The New York Times (republished by The Next Web)",
+        "summary": "The multiyear agreement allows Google to use Times journalism in its AI products, including for model training and AI-generated summaries or excerpts, according to the report. The Times did not disclose the deal’s financial terms.",
+        "title": "The New York Times licenses its journalism to Google’s AI products",
+        "url": "https://thenextweb.com/news/new-york-times-google-ai-licensing-deal",
+        "category": "ai",
+        "image": "https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg"
       }
     ],
     "quantum": [
       {
         "published": "2026-12-16",
-        "source": "arXiv",
-        "summary": "Researchers report three families of logical gates—including six transversal Clifford operations—on four logical qubits encoded in a distance-4 bivariate bicycle code. The demonstration used a 36-qubit superconducting processor and advances these codes beyond quantum-memory demonstrations.",
-        "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
-        "url": "https://arxiv.org/html/2612.22522v1",
+        "source": "Financial Times (company announcement)",
+        "summary": "Connecticut’s QuantumCT agreed to pay $15 million for D-Wave’s first 17-qubit gate-model system. D-Wave says the superconducting dual-rail system is operational and is beginning benchmarks of error-detected and error-corrected operations.",
+        "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612160700BIZWIRE_USPRX____20261216_BW293927-1",
         "category": "quantum",
         "image": ""
       },
       {
         "published": "2026-12-16",
-        "source": "IQM Quantum Computers / Business Wire",
-        "summary": "IQM will lead a £14 million UK consortium to build a programmable 150-qubit superconducting testbed for exploring quantum error correction, to be hosted at EPCC for independent evaluation. The company also announced plans for an Edinburgh R&D hub focused on error correction.",
-        "title": "IQM Selected to Lead GBP 14 Million Quantum Computing Consortium as Part of UK Government’s ProQure Program",
-        "url": "https://www.businesswire.com/news/home/20261215936689/en/",
+        "source": "HPCwire",
+        "summary": "Xanadu released an open beta of PennyLane 2.0, integrating tools for resource estimation, compilation, and workflows that can call classical decoders. The company says the update is intended to help developers design programs for fault-tolerant quantum computers.",
+        "title": "Xanadu Launches PennyLane 2.0 Beta for Fault-Tolerant Quantum Computing",
+        "url": "https://www.hpcwire.com/off-the-wire/xanadu-launches-pennylane-2-0-beta-for-fault-tolerant-quantum-computing/",
         "category": "quantum",
         "image": ""
       },
       {
         "published": "2026-12-16",
-        "source": "Silicon Quantum Computing / PR Newswire",
-        "summary": "Silicon Quantum Computing and Maybell Quantum announced a multi-year partnership to install Maybell’s modular ColdCloud cryogenic platform at SQC’s Sydney facility in 2027. The cooling system is intended to expand capacity as SQC develops its quantum processors.",
-        "title": "SQC and Maybell Partner to Scale Cryogenic Infrastructure for Fault-Tolerant Quantum Computing",
-        "url": "https://s14255.pcdn.co/2026/12/16/tmt-newswire/pr-newswire/sqc-and-maybell-partner-to-scale-cryogenic-infrastructure-for-fault-tolerant-quantum-computing/2490962",
+        "source": "AZoQuantum",
+        "summary": "Alice & Bob reported resource estimates suggesting its cat-qubit architecture, combined with low-density parity-check codes, could use 15–39 times fewer physical qubits than surface-code configurations for specified FeMoco chemistry calculations at comparable runtimes. The figures are estimates from the team’s study, not a demonstration of those calculations on a quantum computer.",
+        "title": "Cat Qubits Cut the Hardware Needed for a Landmark Quantum Chemistry Benchmark by up to 39 Times",
+        "url": "https://www.azoquantum.com/News.aspx?newsID=11352",
         "category": "quantum",
-        "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&amp;w=1920&amp;q=75&amp;f=webp&amp;v=1"
+        "image": "https://www.azoquantum.com/images/news/ThumbForNews_11352_17974218405385356.jpg"
       },
       {
-        "published": "2026-12-15",
-        "source": "Quantinuum / PR Newswire",
-        "summary": "Quantinuum announced a $40 million investment in Monarch Quantum, with an option for a further $20 million, to expand their photonics collaboration and U.S. manufacturing capacity. The work supports laser-light-engine components for Quantinuum’s planned Apollo and Lumos systems.",
-        "title": "Quantinuum Announces Strategic Investment in Monarch Quantum to Strengthen U.S. Supply Chain for Utility-Scale Quantum Computing",
-        "url": "https://www.prnewswire.com/news-releases/quantinuum-announces-strategic-investment-in-monarch-quantum-to-strengthen-us-supply-chain-for-utility-scale-quantum-computing-302966981.html",
+        "published": "2026-12-16",
+        "source": "Quantum Zeitgeist",
+        "summary": "Researchers reported a mean single-qubit gate fidelity of 99.96% on a 49-qubit IQM superconducting processor, including during simultaneous gate operations. Their approach combined model-based frequency optimization with pulse shaping to reduce crosstalk-related errors.",
+        "title": "Model-based Tuning Boosts Qubit Gate Fidelity To 99.96%",
+        "url": "https://quantumzeitgeist.com/iqm-quantum-qubit-99-96-percent/",
         "category": "quantum",
-        "image": "https://mmx.prnewswire.com/media/MS1662925/Quantinuum-Logo.jpg?id=OA3130340&amp;p=facebook"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/based-tuning-boosts-qubit-gate-fidelity-1200x630.png"
       },
       {
-        "published": "2026-12-15",
+        "published": "2026-12-16",
+        "source": "Electronics360",
+        "summary": "MIT researchers tested quantum purity amplification on IBM’s 156-qubit Marrakesh and Boston processors and reported up to roughly a 10-percentage-point improvement in state fidelity. The protocol is a noise-cleanup approach applied after computation, distinct from conventional quantum error correction.",
+        "title": "MIT qubit protocol cuts quantum noise",
+        "url": "https://electronics360.globalspec.com/article/25311/mit-qubit-purification-protocol-cuts-quantum-noise",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-16",
         "source": "Quantum.world",
-        "summary": "A research prototype reported 446 ± 22 nanoseconds of decoding-feedback latency for a distance-3 surface-code workload in an RF-loopback test. The test did not use live qubits, so it measures control-system performance rather than demonstrating error correction on a processor.",
-        "title": "Open-source FPGA system shows sub-microsecond QEC feedback in loopback test",
-        "url": "https://quantum.world/news/open-source-fpga-qec-feedback-loopback",
-        "category": "quantum",
-        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F5af35b67-1cbd-4881-8cc2-5b68adec51db.jpg&w=1600&q=75"
-      },
-      {
-        "published": "2026-12-15",
-        "source": "Quantum.world",
-        "summary": "A preprint reports single-shot correction thresholds for several quantum-code families under a model of general local circuit noise, assuming an ideal final recovery. The result is theoretical, not a hardware demonstration.",
-        "title": "Researchers prove single-shot correction thresholds for circuit noise",
+        "summary": "Researchers reported logical operations on four qubits encoded in a distance-4 bivariate bicycle code using a 36-qubit superconducting processor. The report also describes memory and gate error rates and the preparation of entangled logical states.",
+        "title": "Researchers report logical gates on bivariate bicycle code",
         "url": "https://quantum.world/daily/2026-12-16",
         "category": "quantum",
         "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2F2aa4fc04-f974-4c9c-ad3f-53450913014d.webp&w=1200&q=75"
