@@ -1,116 +1,71 @@
 {
-  "updated": "2026-12-16T21:36:48.344Z",
+  "updated": "2026-12-17T18:16:35.503Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-16",
-        "source": "Associated Press",
-        "summary": "Attorneys general from Rhode Island, Kentucky, New Hampshire and New Mexico sued OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese AI companies. They are asking a federal court to require independent safety reviews and other safeguards before the release of certain high-risk AI systems.",
-        "title": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released",
-        "url": "https://apnews.com/article/c04a27399f3094ae1889776549b9e252",
+        "published": "2026-12-17",
+        "source": "Reuters",
+        "summary": "Physical Intelligence raised more than $1.5 billion at a reported $20.6 billion valuation and unveiled a new robotics model designed to improve performance on complex tasks. The funding underscores investor interest in AI systems that control robots in the physical world.",
+        "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+        "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-16",
-        "source": "Reuters (republished by The Hindu)",
-        "summary": "Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with current U.S. export rules, including the L20 and RTX Pro products, according to people familiar with the matter. The reported move marks a shift in the company’s approach to sales in China.",
-        "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
-        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
+        "published": "2026-12-17",
+        "source": "India Today",
+        "summary": "Meta announced Muse Video 2 and Muse Image 2, models for generating and editing video and images, with features rolling out across Instagram, WhatsApp and its Edits app. The video model can produce clips up to 30 seconds long with audio, according to the report.",
+        "title": "Meta’s Muse can now make and edit longer videos, coming to Instagram and WhatsApp",
+        "url": "https://www.indiatoday.in/amp/technology/news/story/metas-muse-can-now-make-and-edit-longer-videos-coming-to-instagram-and-whatsapp-3062965-2026-12-17",
         "category": "ai",
-        "image": "https://th-i.thgim.com/public/incoming/o1ve2z/article71820815.ece/alternates/LANDSCAPE_1200/2026-12-15T054828Z_187248016_RC2MICAH3S6V_RTRMADP_3_NVIDIA-AMAZON-CHIPS.JPG"
+        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/turn-simple-text-into-30-second-ai-videos-with-metas-new-muse-video-2-175609890-16x9_0.png?VersionId=k8gw6mYAecmP8oy_FIBHQh2Frs8Kb3fx"
       },
       {
-        "published": "2026-12-16",
-        "source": "The Straits Times",
-        "summary": "The New York Times expanded its commercial relationship with Google to license journalism for Google’s AI products and services. The agreement’s financial terms were not disclosed.",
-        "title": "New York Times signs expanded AI content deal with Google",
-        "url": "https://www.straitstimes.com/business/new-york-times-signs-expanded-ai-content-deal-with-google",
+        "published": "2026-12-17",
+        "source": "Bloomberg",
+        "summary": "Anthropic is reportedly in talks with lenders to raise about $17 billion to buy Nvidia AI chips. The negotiations are at an early stage, and the financing would highlight the scale of capital required to secure computing capacity for frontier AI development.",
+        "title": "AI Spending Spree Rolls On",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/ai-spending-spree-rolls-on",
         "category": "ai",
-        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/e3e71a8a7f8d67ed1adc900a0d574863f1e47091b71f9c1ab2b38ba6039a3635?t=og"
+        "image": ""
       },
       {
-        "published": "2026-12-16",
-        "source": "Google DeepMind (reported by Sean Weldon)",
-        "summary": "Google DeepMind announced Gemini Decision 2, a model designed to produce probability scores for decision tasks rather than conventional conversational text. It is available through the Gemini Decisions API in Google AI Studio and in public preview for business users.",
-        "title": "Google ships Gemini Decision 2, a model that returns probability scores, not text",
-        "url": "https://www.sean-weldon.com/blog/2026-12-16-google-ships-gemini-decision-2-a-model-that-returns-probability-scores",
+        "published": "2026-12-17",
+        "source": "Barron's",
+        "summary": "Anthropic is reportedly seeking about $17 billion in debt financing to purchase Nvidia chips, a development that helped drive renewed gains in AI-related stocks. The report describes the financing as a plan under discussion, not a completed deal.",
+        "title": "How Anthropic Just Kickstarted Another AI Rally",
+        "url": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935?refsec=technology",
         "category": "ai",
-        "image": "https://www.sean-weldon.com/assets/images/og-images/og-blog.jpg"
-      },
-      {
-        "published": "2026-12-16",
-        "source": "Quantumrun",
-        "summary": "Nvidia released Nemotron 3.5 Decision, an open-weight model with about 8 billion parameters intended to help AI agents assess choices. The report describes it as the company’s first decision model release.",
-        "title": "Nvidia Releases Nemotron 3.5 Decision, Its First Open-Weight 8B Decision Model",
-        "url": "https://www.quantumrun.com/nvidia-releases-nemotron-3-5-decision-its-first-open-weight-8b-decision-model/",
-        "category": "ai",
-        "image": "https://www.quantumrun.com/wp-content/uploads/2026/12/image-32.png"
-      },
-      {
-        "published": "2026-12-16",
-        "source": "The New York Times (republished by The Next Web)",
-        "summary": "The multiyear agreement allows Google to use Times journalism in its AI products, including for model training and AI-generated summaries or excerpts, according to the report. The Times did not disclose the deal’s financial terms.",
-        "title": "The New York Times licenses its journalism to Google’s AI products",
-        "url": "https://thenextweb.com/news/new-york-times-google-ai-licensing-deal",
-        "category": "ai",
-        "image": "https://media.thenextweb.com/2026/12/new-york-times-building-entrance-sign.jpg"
+        "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-16",
-        "source": "Financial Times (company announcement)",
-        "summary": "Connecticut’s QuantumCT agreed to pay $15 million for D-Wave’s first 17-qubit gate-model system. D-Wave says the superconducting dual-rail system is operational and is beginning benchmarks of error-detected and error-corrected operations.",
-        "title": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
-        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612160700BIZWIRE_USPRX____20261216_BW293927-1",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-16",
-        "source": "HPCwire",
-        "summary": "Xanadu released an open beta of PennyLane 2.0, integrating tools for resource estimation, compilation, and workflows that can call classical decoders. The company says the update is intended to help developers design programs for fault-tolerant quantum computers.",
-        "title": "Xanadu Launches PennyLane 2.0 Beta for Fault-Tolerant Quantum Computing",
-        "url": "https://www.hpcwire.com/off-the-wire/xanadu-launches-pennylane-2-0-beta-for-fault-tolerant-quantum-computing/",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-16",
-        "source": "AZoQuantum",
-        "summary": "Alice & Bob reported resource estimates suggesting its cat-qubit architecture, combined with low-density parity-check codes, could use 15–39 times fewer physical qubits than surface-code configurations for specified FeMoco chemistry calculations at comparable runtimes. The figures are estimates from the team’s study, not a demonstration of those calculations on a quantum computer.",
-        "title": "Cat Qubits Cut the Hardware Needed for a Landmark Quantum Chemistry Benchmark by up to 39 Times",
-        "url": "https://www.azoquantum.com/News.aspx?newsID=11352",
-        "category": "quantum",
-        "image": "https://www.azoquantum.com/images/news/ThumbForNews_11352_17974218405385356.jpg"
-      },
-      {
-        "published": "2026-12-16",
-        "source": "Quantum Zeitgeist",
-        "summary": "Researchers reported a mean single-qubit gate fidelity of 99.96% on a 49-qubit IQM superconducting processor, including during simultaneous gate operations. Their approach combined model-based frequency optimization with pulse shaping to reduce crosstalk-related errors.",
-        "title": "Model-based Tuning Boosts Qubit Gate Fidelity To 99.96%",
-        "url": "https://quantumzeitgeist.com/iqm-quantum-qubit-99-96-percent/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/based-tuning-boosts-qubit-gate-fidelity-1200x630.png"
-      },
-      {
-        "published": "2026-12-16",
-        "source": "Electronics360",
-        "summary": "MIT researchers tested quantum purity amplification on IBM’s 156-qubit Marrakesh and Boston processors and reported up to roughly a 10-percentage-point improvement in state fidelity. The protocol is a noise-cleanup approach applied after computation, distinct from conventional quantum error correction.",
-        "title": "MIT qubit protocol cuts quantum noise",
-        "url": "https://electronics360.globalspec.com/article/25311/mit-qubit-purification-protocol-cuts-quantum-noise",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-16",
+        "published": "2026-12-17",
         "source": "Quantum.world",
-        "summary": "Researchers reported logical operations on four qubits encoded in a distance-4 bivariate bicycle code using a 36-qubit superconducting processor. The report also describes memory and gate error rates and the preparation of entangled logical states.",
-        "title": "Researchers report logical gates on bivariate bicycle code",
-        "url": "https://quantum.world/daily/2026-12-16",
+        "summary": "QuantumCT agreed to buy D-Wave’s operational 17-qubit gate-model system for $15 million, becoming its first gate-model customer. D-Wave says the system is undergoing error-correction benchmarking.",
+        "title": "D-Wave completes 17-qubit system, signs $15 million purchase deal",
+        "url": "https://quantum.world/daily/2026-12-17",
         "category": "quantum",
-        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2F2aa4fc04-f974-4c9c-ad3f-53450913014d.webp&w=1200&q=75"
+        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2Fa29d3fa2-3515-4f05-9afc-3d16ef029b9b.webp&w=1200&q=75"
+      },
+      {
+        "published": "2026-12-17",
+        "source": "Quantum Today",
+        "summary": "Researchers ran logical gates on four logical qubits encoded in a 36-qubit chip using a bivariate bicycle code. The report describes six transversal Clifford gates, two shift automorphisms and a fold-Hadamard, with memory error of 5.83% per cycle.",
+        "title": "Bivariate Bicycle Code Runs Logical Gates on a 36-Qubit Chip, With Memory Error at 5.83% a Cycle",
+        "url": "https://quantum-today.com/tag/news/",
+        "category": "quantum",
+        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+      },
+      {
+        "published": "2026-12-17",
+        "source": "Quantum Computing Report",
+        "summary": "The U.S. Bureau of Industry and Security introduced worldwide export-license requirements covering four technologies used in quantum and semiconductor development. The measure could affect the international supply chain for advanced quantum hardware.",
+        "title": "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
+        "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies",
+        "category": "quantum",
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-213.png"
       }
     ]
   }
