@@ -1,71 +1,116 @@
 {
-  "updated": "2026-12-17T18:16:35.503Z",
+  "updated": "2026-12-18T18:01:52.599Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-17",
+        "published": "2026-12-18",
+        "source": "Mistral AI",
+        "summary": "Mistral announced open-weight previews of Mistral 5 Nano and Flash, developed with Nvidia and the Nemotron Coalition. Mistral says Nano is designed to run on a single Nvidia Hopper GPU; the releases add new competition in open-weight models.",
+        "title": "Mistral previews Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/",
+        "category": "ai",
+        "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp"
+      },
+      {
+        "published": "2026-12-18",
+        "source": "Anthropic",
+        "summary": "Anthropic published Claude Conjectures, a catalog of biology hypotheses generated with Claude agents, and said it would offer grants of up to $100 million for researchers to test them. The hypotheses are candidates for investigation, not established findings.",
+        "title": "Anthropic opens a catalog of AI-generated biology hypotheses",
+        "url": "https://www.anthropic.com/news",
+        "category": "ai",
+        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop"
+      },
+      {
+        "published": "2026-12-18",
         "source": "Reuters",
-        "summary": "Physical Intelligence raised more than $1.5 billion at a reported $20.6 billion valuation and unveiled a new robotics model designed to improve performance on complex tasks. The funding underscores investor interest in AI systems that control robots in the physical world.",
-        "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
-        "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+        "summary": "The U.S. Justice Department sought to question a senior Commerce Department export-control official as investigators examine suspected diversion of Nvidia technology to China. The report adds to growing scrutiny of how restricted AI chips have been tracked and enforced.",
+        "title": "DOJ sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+        "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-17",
-        "source": "India Today",
-        "summary": "Meta announced Muse Video 2 and Muse Image 2, models for generating and editing video and images, with features rolling out across Instagram, WhatsApp and its Edits app. The video model can produce clips up to 30 seconds long with audio, according to the report.",
-        "title": "Meta’s Muse can now make and edit longer videos, coming to Instagram and WhatsApp",
-        "url": "https://www.indiatoday.in/amp/technology/news/story/metas-muse-can-now-make-and-edit-longer-videos-coming-to-instagram-and-whatsapp-3062965-2026-12-17",
-        "category": "ai",
-        "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/turn-simple-text-into-30-second-ai-videos-with-metas-new-muse-video-2-175609890-16x9_0.png?VersionId=k8gw6mYAecmP8oy_FIBHQh2Frs8Kb3fx"
-      },
-      {
-        "published": "2026-12-17",
-        "source": "Bloomberg",
-        "summary": "Anthropic is reportedly in talks with lenders to raise about $17 billion to buy Nvidia AI chips. The negotiations are at an early stage, and the financing would highlight the scale of capital required to secure computing capacity for frontier AI development.",
-        "title": "AI Spending Spree Rolls On",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/ai-spending-spree-rolls-on",
+        "published": "2026-12-18",
+        "source": "Reuters",
+        "summary": "Commerce Secretary Howard Lutnick faced bipartisan questions at a Senate hearing about the enforcement of controls after reports that Nvidia chips were diverted to China. Senators said they would seek testimony from Nvidia board members and its top lawyer, keeping export oversight in the spotlight.",
+        "title": "Howard Lutnick faces Senate scrutiny over Nvidia chip exports",
+        "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-17",
-        "source": "Barron's",
-        "summary": "Anthropic is reportedly seeking about $17 billion in debt financing to purchase Nvidia chips, a development that helped drive renewed gains in AI-related stocks. The report describes the financing as a plan under discussion, not a completed deal.",
-        "title": "How Anthropic Just Kickstarted Another AI Rally",
-        "url": "https://www.barrons.com/articles/anthropic-stock-sandisk-marvell-ai-rally-2db54935?refsec=technology",
+        "published": "2026-12-18",
+        "source": "SiliconANGLE",
+        "summary": "Anthropic announced Claude Conjectures, an effort to publish biology hypotheses generated by AI and fund external researchers to investigate them. The initiative highlights a growing push to apply AI models to scientific discovery while requiring experimental validation.",
+        "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+        "url": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical/",
+        "category": "ai",
+        "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Chainsaw-Showdown-on-Capitol-Hill-800x533.png"
+      },
+      {
+        "published": "2026-12-18",
+        "source": "Reuters",
+        "summary": "Micron warned of demand headwinds tied to export controls, weakness in China and tighter data-center regulations, weighing on chip shares after a recent rally. The developments underscore how trade policy and data-center demand are affecting suppliers to the AI infrastructure buildout.",
+        "title": "Wall St set for lower open as Micron results stall chip-led rally; Nike slides",
+        "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3XN1BM?channel=FBi345",
         "category": "ai",
         "image": ""
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-17",
-        "source": "Quantum.world",
-        "summary": "QuantumCT agreed to buy D-Wave’s operational 17-qubit gate-model system for $15 million, becoming its first gate-model customer. D-Wave says the system is undergoing error-correction benchmarking.",
-        "title": "D-Wave completes 17-qubit system, signs $15 million purchase deal",
-        "url": "https://quantum.world/daily/2026-12-17",
+        "published": "2026-12-18",
+        "source": "The Korea Economic Daily (MK)",
+        "summary": "South Korea plans to invest 99 billion won from 2027 to 2029 in a private-sector-led effort to develop a domestically built quantum computer. The government aims to select about five consortium teams and bring a complete system to market by 2029.",
+        "title": "South Korea Backs Homegrown Quantum Computer With 99 Billion Won, Targets 2029 Launch",
+        "url": "https://www.mk.co.kr/en/it/12237862",
         "category": "quantum",
-        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2Fa29d3fa2-3515-4f05-9afc-3d16ef029b9b.webp&w=1200&q=75"
+        "image": "https://pimg.mk.co.kr/news/cms/202612/18/rcv.YNA.20261125.PYH2026112517420006500_R.jpg"
       },
       {
-        "published": "2026-12-17",
-        "source": "Quantum Today",
-        "summary": "Researchers ran logical gates on four logical qubits encoded in a 36-qubit chip using a bivariate bicycle code. The report describes six transversal Clifford gates, two shift automorphisms and a fold-Hadamard, with memory error of 5.83% per cycle.",
-        "title": "Bivariate Bicycle Code Runs Logical Gates on a 36-Qubit Chip, With Memory Error at 5.83% a Cycle",
-        "url": "https://quantum-today.com/tag/news/",
+        "published": "2026-12-18",
+        "source": "Quantum Computing Digest",
+        "summary": "A team working with Quantinuum’s Helios processor reports running circuits with up to 1,000 logical T gates. Distance-five color codes achieved a lower reported logical error rate than distance-three codes, at the cost of substantially more physical gate operations.",
+        "title": "Color codes on Quantinuum Helios reach about 8e-5 logical error per cycle; 1,000 T gates run",
+        "url": "https://quantumcomputingdigest.net/color-codes-on-quantinuum-helios-reach-about-8e-5-logical-error-per-cycle-1-000/",
         "category": "quantum",
-        "image": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg"
+        "image": "https://quantumcomputingdigest.net/share-card.png"
       },
       {
-        "published": "2026-12-17",
+        "published": "2026-12-18",
+        "source": "Photonics Spectra",
+        "summary": "ORCA Computing announced a £32 million Series B round to support commercial deployment of its photonic quantum accelerator. The same report says QphoX raised €25 million in Series A funding for quantum interconnect development.",
+        "title": "Australian University Opens Advanced Laser Research Hub: Week in Brief: 12/18/2026",
+        "url": "https://www.photonics.com/Articles/Australian-University-Opens-Advanced-Laser/p5/a72863",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-18",
         "source": "Quantum Computing Report",
-        "summary": "The U.S. Bureau of Industry and Security introduced worldwide export-license requirements covering four technologies used in quantum and semiconductor development. The measure could affect the international supply chain for advanced quantum hardware.",
-        "title": "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
-        "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies",
+        "summary": "The U.S. Air Force Office of Scientific Research and the Laboratory for Physical Sciences opened a funding call for up to eight projects on novel qubit architectures for gate-based, fault-tolerant quantum computing. The solicitation emphasizes approaches beyond incremental improvements.",
+        "title": "AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems",
+        "url": "https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems/",
         "category": "quantum",
-        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-213.png"
+        "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-227-1024x576.png"
+      },
+      {
+        "published": "2026-12-18",
+        "source": "arXiv",
+        "summary": "A newly posted theoretical result describes a fault-tolerant simulation of quantum circuits that can tolerate a constant fraction of adversarial physical faults at each time step, with constant space overhead under the paper’s stated assumptions. The result is a theoretical construction, not a demonstration on quantum hardware.",
+        "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors",
+        "url": "https://arxiv.org/pdf/2612.29299",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-17",
+        "source": "arXiv",
+        "summary": "Researchers modeled Floquet quantum error-correcting codes for a hybrid spin-photon architecture, including photon loss and other hardware errors. Their simulations suggest adaptive measurement schedules using loss signals could improve fault-tolerance performance in some regimes.",
+        "title": "CSS Floquet Codes in a Spin-Photon Hybrid Architecture",
+        "url": "https://arxiv.org/pdf/2612.29040v1",
+        "category": "quantum",
+        "image": ""
       }
     ]
   }
