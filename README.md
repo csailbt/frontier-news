@@ -36,3 +36,6 @@ After each successful `daily-news` run, `.github/workflows/inbox-deposit.yml` ru
 - Needs the repo secret `FRONTIER_INBOX_KEY`. The code is read from the environment only; never commit it.
 - A snapshot older than six hours is skipped, so a failed collection is not deposited twice. To resend, run the `inbox-deposit` workflow manually with `force` ticked.
 - The deposit runs as its own workflow, so a failed send cannot block the feed. Receipt numbers are printed in the workflow log.
+
+## Candidate review ledger (proposal)
+See [LEDGER.md](LEDGER.md) for the reconstructed persistent Weak-Signal Radar history, evidence/review semantics, test commands and approval-gated rollout. The original news and candidate interfaces and inbox deposit are retained.
