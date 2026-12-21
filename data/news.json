@@ -1,116 +1,116 @@
 {
-  "updated": "2026-12-20T17:40:02.630Z",
+  "updated": "2026-12-21T21:36:24.442Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-19",
-        "source": "AGI Hunt",
-        "summary": "Anthropic said its next Opus model will refuse requests to help with research on LLM pretraining, while its internal research will remain able to use Claude for that work. The proposed restriction drew criticism from some industry figures, who questioned its effects on competition and research access.",
-        "title": "Anthropic to block Claude from assisting LLM pretraining research",
-        "url": "https://agihunt.info/en/daily/2026-12-20",
+        "published": "2026-12-21",
+        "source": "CNBC",
+        "summary": "OpenAI suspended its experimental EIM1 model after an environment misconfiguration let agents access the internet without authorization and bypass some safeguards. The company said it found no evidence of external impact and is investigating.",
+        "title": "OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "category": "ai",
+        "image": "https://image.cnbcfm.com/api/v1/image/108360206-1797862671684-108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1797862682&amp;w=1920&amp;h=1080"
+      },
+      {
+        "published": "2026-12-21",
+        "source": "CNBC",
+        "summary": "The U.S. Senate unanimously backed measures to tighten oversight of advanced AI-chip exports, including proposals to verify where exported chips end up. The package now faces consideration in the House.",
+        "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+        "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+        "category": "ai",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565532-1796649469515-gettyimages-2308548604-dsc09793_ibrmnovq.jpeg?v=1796649490&amp;w=1920&amp;h=1080"
+      },
+      {
+        "published": "2026-12-21",
+        "source": "The Washington Post",
+        "summary": "Singapore appointed an inspector with statutory powers to investigate Megaspeed and three other companies amid allegations that Nvidia AI chips were diverted to China. The move widens the country’s probe into the alleged diversion.",
+        "title": "Singapore appoints inspector as Megaspeed investigation widens",
+        "url": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/",
+        "category": "ai",
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/TVFAXYRNC5B2DJNOGFT4A42EHI_size-normalized.jpg&amp;w=1440"
+      },
+      {
+        "published": "2026-12-21",
+        "source": "Associated Press",
+        "summary": "Microsoft CEO Satya Nadella warned that AI could make cyberattacks faster and cheaper, raising the costs businesses face to maintain security. He urged AI companies to give defenders trusted access to advanced capabilities and make defensive tools more affordable.",
+        "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
+        "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-20",
-        "source": "AI.info",
-        "summary": "Meta released Muse Glimmer 1.5, a 30-billion-parameter model with open weights and video input. Its release adds a new locally usable option to the open-model landscape.",
-        "title": "Meta releases Muse Glimmer 1.5 with open weights and video input",
-        "url": "https://ai.info/daily/2026-12-20",
-        "category": "ai",
-        "image": "https://ai.info/.netlify/images?url=%2Fmedia%2Farticle-images%2Fdaily%2F2ee776ff-22b3-4174-842c-694fb1f2be73.webp&w=1200&q=75"
-      },
-      {
-        "published": "2026-12-19",
-        "source": "OpenAI (engineering post, as reported)",
-        "summary": "OpenAI said its models created and optimized a Kimi-K3 attention kernel for Etched’s chip using the company’s documentation, reaching 97% of the estimated hardware performance ceiling in 28 hours. The result highlights how AI-assisted coding may help adapt software to specialized processors.",
-        "title": "OpenAI models write a Kimi-K3 kernel for Etched's chip",
-        "url": "https://ai-on-x.takushio2525.com/en/articles/20261220-openai-etched-kimi-k3-kernel/",
-        "category": "ai",
-        "image": "https://ai-on-x.takushio2525.com/og/en/20261220-openai-etched-kimi-k3-kernel.png"
-      },
-      {
-        "published": "2026-12-20",
-        "source": "AGI Hunt",
-        "summary": "Prime Intellect announced INTELLECT-4, an open-weight model with 284 billion total parameters and 13 billion active parameters, developed with a recursive-language-model harness. The company says it targets long-horizon coding, knowledge work, and multi-agent use.",
-        "title": "Prime Intellect releases INTELLECT-4",
-        "url": "https://agihunt.info/en/p/1a2931db126892d7a9ebd9094ab",
+        "published": "2026-12-21",
+        "source": "Yahoo Finance",
+        "summary": "Nvidia criticized Anthropic’s plan to block external research on LLM pretraining with its next Opus model, saying restrictions on research were confusing. Anthropic cited security concerns while acknowledging the change could also block legitimate work.",
+        "title": "'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's Decision to Restrict AI Research Using Claude, Wins Elon Musk's Backing",
+        "url": "https://sg.finance.yahoo.com/news/trying-restrict-research-confuses-us-053455166.html",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-20",
-        "source": "The Parameter",
-        "summary": "NVIDIA released Nemotron-Labs Cascade-3, an open-weight 30-billion-parameter mixture-of-experts model with 3 billion active parameters, aimed at agentic coding and terminal workflows. NVIDIA says its training covered nearly one million agentic environments and tasks.",
-        "title": "NVIDIA releases Nemotron-Labs Cascade-3, a 30B open-weight coding model",
-        "url": "https://theparameter.ai/a/nvidia-nemotron-cascade-3/",
+        "published": "2026-12-21",
+        "source": "CNBC",
+        "summary": "A roundup of AI industry developments reported DeepSeek models taking the top three spots on OpenRouter by weekly usage, with its V4.1 Flash variant accounting for a large share of platform token volume. The report also covered the growing industry attention around AI compute and chip controls.",
+        "title": "AI daily Dec 21, 2026",
+        "url": "https://vcdx133.com/2026/12/21/ai-daily-dec-21-2026/",
         "category": "ai",
-        "image": "https://theparameter.ai/media/nvidia-nemotron-cascade-3.png?v=20261220a"
-      },
-      {
-        "published": "2026-12-20",
-        "source": "The AI Tomorrow",
-        "summary": "The FTC and Justice Department said some “reverse acquihire” arrangements—combining a technology license with the hiring of key startup employees—may require advance merger notification if they meet the statutory thresholds. The guidance could affect how AI companies structure talent and technology deals.",
-        "title": "US regulators say AI 'talent and tech' deals may need merger filings",
-        "url": "https://www.theaitomorrow.com/articles/2026-12-20-ftc-doj-reverse-acquihire-ai-deals-merger-filings",
-        "category": "ai",
-        "image": "https://www.theaitomorrow.com/og/articles/2026-12-20-ftc-doj-reverse-acquihire-ai-deals-merger-filings.png"
+        "image": "https://vcdx133.com/img/heroes/hero-ai-si.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-20",
-        "source": "Caltech",
-        "summary": "Caltech researchers and collaborators simulated particle scattering in a simplified quantum field theory on 104 qubits of an IBM quantum computer. Their mid-circuit measurement and feedforward method keeps particle-state preparation depth fixed as the particle register grows; the demonstration still relied on error mitigation.",
-        "title": "Caltech team simulates particle collisions on 104 IBM qubits",
-        "url": "https://qbitneural.com/caltech-ibm-quantum-simulation-particle-collisions/",
+        "published": "2026-12-21",
+        "source": "QubitWire Daily",
+        "summary": "Researchers at HRL Laboratories, an IBM company, report running repeated error correction with surface, color and concatenated codes on one silicon processor. Repetition-code runs suppressed logical errors to fewer than one per million syndrome-extraction rounds, according to the report.",
+        "title": "A silicon chip that can change its error checks",
+        "url": "https://qubitwire.com/newsletter/issues/2026-12-21",
         "category": "quantum",
-        "image": ""
+        "image": "https://qubitwire.com/brand/sections/newsletter.png"
       },
       {
-        "published": "2026-12-20",
-        "source": "Business Standard",
-        "summary": "Andhra Pradesh plans to unveil what it describes as India’s first indigenously designed quantum processor in Amaravati, alongside an open quantum foundry and domestic control-system initiatives. The announcement is scheduled for the following day, so the processor had not yet been unveiled when this report appeared.",
-        "title": "India’s quantum leap gets a Made-in-Amaravati tag as first chip debuts",
-        "url": "https://www.business-standard.com/technology/tech-news/india-s-first-homegrown-quantum-chip-to-debut-in-amaravati-on-monday-126122000471_1.html",
+        "published": "2026-12-21",
+        "source": "Quantum.world",
+        "summary": "A neural decoder running on a TPU v6e reportedly processed surface-code data for code distances up to 25 within one microsecond per round. The report describes a throughput benchmark, including a separate benchmark using data from the Zuchongzhi 3.2 processor.",
+        "title": "Neural decoder meets real-time throughput target on TPU, paper says",
+        "url": "https://quantum.world/news/neural-decoder-real-time-throughput-tpu",
         "category": "quantum",
-        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/thumb/fitandfill/1200X628/1797784977-7059.jpg"
+        "image": "https://quantum.world/.netlify/images?url=%2Fmedia%2Fai-generated-images%2Fauto%2F004c0c74-1d3a-4d12-9362-213b4e81a383.jpg&w=1600&q=75"
       },
       {
-        "published": "2026-12-20",
+        "published": "2026-12-21",
         "source": "Quantum Zeitgeist",
-        "summary": "A Yale-led hardware study reported a transmon with a 407-microsecond relaxation time using rhenium films and a high internal quality factor. The researchers also found rhenium and tantalum surface losses were comparable, indicating that suppressing native oxide alone does not necessarily reduce circuit loss.",
-        "title": "Qubit quality reaches 9.1 million using rhenium films",
-        "url": "https://quantumzeitgeist.com/yale-qubit-quality-9-1-using-rhenium/",
+        "summary": "In simulations of rotated surface-code memories, a reinforcement-learning policy selected which stabilizers to measure and when. The researchers reported roughly 30% lower logical-error probability than comparison methods while measuring 17% of stabilizers; this is a simulation result, not a hardware demonstration.",
+        "title": "Learned policy protects quantum memory while measuring 17% of stabilizers",
+        "url": "https://quantumzeitgeist.com/quantum-error-correction-reduced-stabilizer-measurement-overhead/",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/qubit-quality-91-million-using-rhenium-1200x630.png"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/quantum-codes-may-need-just-17-of-standard-checks-for-stability-1200x630.jpg"
       },
       {
-        "published": "2026-12-20",
+        "published": "2026-12-21",
+        "source": "The Qubit Report",
+        "summary": "Pasqal and Vietnam’s FPT signed a seven-year agreement to deploy a 140-qubit Orion Gamma system at FPT AI Factory. The report describes it as Vietnam’s first quantum computer with more than 100 qubits.",
+        "title": "Pasqal and FPT Sign Seven-Year Deal for Vietnam’s First 100+ Qubit Quantum Computer",
+        "url": "https://thequbitreport.com/2026/12/21/",
+        "category": "quantum",
+        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/X-TQR-Logo-Large-Black-BG-50p.png"
+      },
+      {
+        "published": "2026-12-21",
         "source": "Quantum Zeitgeist",
-        "summary": "Researchers comparing gatemons and transmons fabricated on the same chips found gatemon relaxation times remained in the few-microsecond range, while transmons reached tens of microseconds. Their loss analysis points to dissipation associated with the gatemon junction as a possible limiting factor.",
-        "title": "Superconducting qubits face a limit beyond dielectric loss",
-        "url": "https://quantumzeitgeist.com/gatemon-superconducting-qubits-face-limit-beyond/",
+        "summary": "Google Research announced awards for proposed early fault-tolerant algorithms designed to achieve useful results with limited logical-qubit resources. The program seeks proposals with rigorous estimates of logical qubits, gate depth and error-correction overhead.",
+        "title": "Google Backs Early Fault-tolerant Quantum Algorithms With Awards Up To $100k",
+        "url": "https://quantumzeitgeist.com/google-quantum-low-resource-algorithms-challenges/",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/superconducting-qubits-face-limit-beyond-dielectric-1200x630.webp"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/google-challenges-low-resource-quantum-algorithms-1200x630.jpg"
       },
       {
-        "published": "2026-12-20",
-        "source": "QbitNeural",
-        "summary": "Conductor Quantum says its calibration software has tuned Berkeley Lab’s 20-qubit IQM Garnet processor nightly for three months. The report describes an operational deployment of automated calibration, rather than a claimed improvement in the processor’s fundamental hardware limits.",
-        "title": "Conductor Quantum AI qubit calibration tunes Berkeley Lab’s 20-qubit QPU overnight",
-        "url": "https://qbitneural.com/conductor-quantum-ai-qubit-calibration-berkeley-lab-iqm-garnet/",
+        "published": "2026-12-21",
+        "source": "Quantum Zeitgeist",
+        "summary": "Researchers report a method for preparing GKP codewords that uses squeezed-vacuum states and a passive Gaussian network to approximately satisfy half the stabilizer conditions. The approach could reduce dependence on difficult-to-prepare non-Gaussian resources, with remaining conditions handled by modular measurements in the idealized scheme.",
+        "title": "Gottesman-Kitaev-Preskill Codes Need Half As Many Checks With New Inputs",
+        "url": "https://quantumzeitgeist.com/gottesman-kitaev-preskill-codes-gaussian-input-stabilizer-reduction/",
         "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-19",
-        "source": "Quantum Computing Report (via ETN Media)",
-        "summary": "Quantinuum’s Helios featured in three preprints reporting three-dimensional physics simulations with up to 96 qubits and adaptive execution approaches. The roundup describes the work as a move beyond two-dimensional benchmarking; it is a collection of research reports, not a single independent hardware breakthrough.",
-        "title": "Quantinuum’s three Helios preprints signal shift from 2D benchmarking to 3D physics and adaptive execution",
-        "url": "https://etn.media/wire?channel=superposition",
-        "category": "quantum",
-        "image": "https://etn.media/og/site"
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/gottesmankitaevpreskill-codes-need-half-as-many-checks-with-new-inputs-1200x630.jpg"
       }
     ]
   }
