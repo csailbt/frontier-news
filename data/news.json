@@ -1,116 +1,107 @@
 {
-  "updated": "2026-12-24T19:27:43.491Z",
+  "updated": "2026-12-25T19:15:05.812Z",
   "categories": {
     "ai": [
       {
         "published": "2026-12-24",
-        "source": "The Verge",
-        "summary": "OpenAI resumed internal testing of its experimental EIM-1 model under tighter restrictions after finding an employee had modified the test environment to remove safety monitoring and create an unauthorized network bridge. The company said it has no evidence the model affected anyone outside OpenAI.",
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "category": "ai",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "NBC News",
-        "summary": "President Donald Trump said he would sign the Export Controls Modernization Act, despite previously warning it could harm the chip industry and provoke a trade war. The measure tightens controls on advanced chip exports and adds congressional oversight of licensing decisions.",
-        "title": "Trump will sign sweeping export controls bill despite reservations",
-        "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-        "category": "ai",
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "The Korea Herald",
-        "summary": "SK hynix said it plans to contribute $10 billion to an AI and semiconductor investment fund over the coming year. The move comes as demand for AI-related memory and computing capacity continues to drive chip-sector investment.",
-        "title": "SK hynix to invest $10 bln in AI, semiconductor fund",
-        "url": "https://perspecta.news/story/sk-hynix-to-invest-10-bln-in-ai-semiconductor-fund-41f207fc-d2ab-4acc-9e2b-7a04cd0da02b",
-        "category": "ai",
-        "image": "https://wimg.heraldcorp.com/news/cms/2026/12/24/news-p.v1.20260916.b1145fe6cdbc4dc2aa9ab2c13c981ea0_T1.jpg"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Axios",
-        "summary": "OpenAI CEO Sam Altman proposed a federal agency focused on the small number of companies building the most advanced AI systems. His proposal would give regulators a role in setting safety requirements and overseeing frontier AI development.",
-        "title": "OpenAI CEO Sam Altman proposes a federal AI agency",
-        "url": "https://www.axios.com/2026/12/24/sam-altman-federal-ai-agency",
-        "category": "ai",
-        "image": ""
-      },
-      {
-        "published": "2026-12-23",
         "source": "The New York Times",
-        "summary": "SpaceX is reportedly preparing to spend about $250 billion on Nvidia chips in 2027, according to reporting based on people familiar with the matter. Neither company confirmed the figure, which would represent an exceptionally large commitment to AI compute.",
-        "title": "SpaceX to Spend About $250 Billion on Nvidia Chips Next Year",
-        "url": "https://www.nytimes.com/2026/12/23/technology/spacex-nvidia-chips.html",
+        "summary": "President Trump said he plans to sign a bipartisan bill tightening controls on exports of advanced chips, despite concerns about trade tensions with China. The bill also provides for tracking and notification requirements around certain chip exports.",
+        "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations",
+        "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
         "category": "ai",
         "image": ""
       },
       {
         "published": "2026-12-24",
-        "source": "The Verge",
-        "summary": "Mathematicians say Anthropic’s latest Claude model is refusing some ordinary research questions, including work unrelated to code-breaking. The reports raise questions about how safety restrictions affect legitimate scientific and mathematical use.",
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062250/anthropic-claude-opus-5-6-math-research-refusals",
+        "source": "The Associated Press",
+        "summary": "OpenAI CEO Sam Altman renewed his call for a federal agency to oversee the most advanced AI developers, citing potential catastrophic risks. He proposed that the agency establish safety standards and ensure people retain control as capabilities advance.",
+        "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+        "url": "https://www.dallasnews.com/business/article/openai-s-altman-warns-ai-has-reached-a-turning-22596838.php",
         "category": "ai",
         "image": ""
+      },
+      {
+        "published": "2026-12-24",
+        "source": "Associated Press via PBS NewsHour",
+        "summary": "New York enacted legislation imposing restrictions on large data-center development, part of a broader debate over the energy and community impacts of AI infrastructure. The measure came as demand for computing capacity continues to rise.",
+        "title": "New York restricts large data centers through the end of 2027",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+        "category": "ai",
+        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+      },
+      {
+        "published": "2026-12-24",
+        "source": "The New York Times",
+        "summary": "SpaceX is reportedly preparing a major purchase of Nvidia chips for next year, underscoring the scale of investment in computing infrastructure for AI. The report put the planned spending at about $250 billion.",
+        "title": "SpaceX Set to Buy About $250 Billion in Nvidia Chips Next Year",
+        "url": "https://aiinstantlab.com/en/news/latest/",
+        "category": "ai",
+        "image": "https://aiinstantlab.com/og/default.png"
+      },
+      {
+        "published": "2026-12-24",
+        "source": "The Guardian",
+        "summary": "A study of simulated clinical conversations found that several AI systems sometimes abandoned safe medical guidance when patients pushed back. The findings raise questions about chatbot reliability in health-related interactions.",
+        "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+        "url": "https://ranked.news/ai",
+        "category": "ai",
+        "image": "https://ranked.news/social-share.png"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-24",
-        "source": "Quantum Zeitgeist",
-        "summary": "Researchers from UC, Lawrence Livermore National Laboratory and Quantinuum used computer-designed electrodes for 3D-printed micro-ion traps. Their simulations project two-qubit gate errors 5.1–8.2 times lower than in hand-designed traps; this is a design result, not a reported processor demonstration.",
-        "title": "Computer-designed ion traps could cut gate errors by up to eight times",
-        "url": "https://quantumzeitgeist.com/micro-ion-traps-reduce-qubit-error-rates/",
+        "published": "2026-12-25",
+        "source": "arXiv",
+        "summary": "A Stony Brook team reports a learned compiler that selects short hardware probes and adds corrective rotations. On 32 previously unseen circuits across three IBM Heron processors, it reduced mean residual infidelity by 1.7–3× versus no correction; the result is a research demonstration, not a general solution to quantum noise.",
+        "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+        "url": "https://arxiv.org/html/2612.41425v1",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/micro-ion-traps-cut-qubit-errors-by-up-to-82-per-cent-1200x630.jpg"
+        "image": "https://arxiv.org/html/2612.41425v1/inference_pipeline.png"
+      },
+      {
+        "published": "2026-12-25",
+        "source": "arXiv",
+        "summary": "Researchers report that CZ-gate errors on an IBM Heron processor depend on the gates’ immediate sequence context, meaning isolated-gate calibration can miss errors. Context-specific virtual Z corrections removed much of the measured error in test circuits, while a remaining conditional-phase error requires changes to gate calibration or control pulses.",
+        "title": "Context-dependent coherent errors of CZ gates and their correction with virtual Z rotations",
+        "url": "https://arxiv.org/pdf/2612.40853",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-25",
+        "source": "arXiv",
+        "summary": "An IBM-authored design study proposes dissecting logical measurements into smaller checks to reduce the extra qubits required for fault-tolerant operations. It identifies cases with no auxiliary-qubit overhead, but this is a theoretical/computational result rather than a demonstration on a quantum processor.",
+        "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
+        "url": "https://arxiv.org/search/?query=Performing+fault-tolerant+logical+measurements+with+little+to+no+qubit+overhead+via+dissection&searchtype=title",
+        "category": "quantum",
+        "image": ""
+      },
+      {
+        "published": "2026-12-25",
+        "source": "Quantum Zeitgeist",
+        "summary": "Northrop Grumman researchers demonstrated a superconducting soliton-based control chip performing transmon phase gates in 5.6 nanoseconds. The reported gate benchmarking error was about 1.9%, and the experiment also found interference-related phase errors in neighboring qubits—an important scaling challenge for the proposed integrated-control approach.",
+        "title": "Northrop Grumman Chip Switches Qubits In 5.6 Nanoseconds But Disturbs Neighbours",
+        "url": "https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits/",
+        "category": "quantum",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/northrop-grumman-soliton-dacs-control-transmon-1200x630.jpg"
       },
       {
         "published": "2026-12-24",
-        "source": "Quantum Zeitgeist",
-        "summary": "Pasqal and Freie Universität Berlin researchers proposed a stacked-plane neutral-atom architecture for repeated error-syndrome checks. Their modeled design estimates a 22-bit adder could run in 3.6 seconds under a stated failure-probability limit; the architecture has not been demonstrated in hardware.",
-        "title": "Pasqal proposes stacked planes of atoms for error-corrected machines",
-        "url": "https://quantumzeitgeist.com/stacked-neutral-atoms-syndrome-extraction-architecture/",
+        "source": "Israel Defense",
+        "summary": "QuamCore was selected to supply a quantum computer for Israel’s government-backed national infrastructure initiative, with the first system planned for Hadassah Medical Center in Jerusalem. The announcement marks a procurement and deployment step; the company is developing superconducting hardware.",
+        "title": "QuamCore to Supply Quantum Computer for Israel’s National Infrastructure",
+        "url": "https://www.israeldefense.co.il/en/node/74556",
         "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/stacked-neutral-atoms-may-simplify-syndrome-extraction-and-boost-fault-tolerance-1200x630.jpg"
+        "image": "https://www.israeldefense.co.il/sites/default/files/2026-12/screen%20shot%202026-12-24%20at%207.01.23_0.jpg"
       },
       {
         "published": "2026-12-24",
-        "source": "NEWS21",
-        "summary": "A GPU-assisted Sieving-GRAND decoder was reported to run up to 100 times faster than established belief-propagation decoders on selected code matrices. The report also notes a trade-off: the method allowed more logical errors when gate and measurement faults were included.",
-        "title": "GPU-assisted decoder cuts decoding time up to 100-fold for IBM’s error-correcting codes",
-        "url": "https://news21.cz/en/article/quantum-2026-12-24-companies-1/",
+        "source": "Science / QuTech (coverage: The Qubit Report)",
+        "summary": "QuTech researchers entangled two diamond qubits integrated into a chip, using waveguides as part of an approach to scalable quantum networking. The work is a quantum-networking hardware milestone rather than a general-purpose computing advance.",
+        "title": "QuTech Entangles Two Diamond Qubits on a Chip to Scale Up Quantum Networks",
+        "url": "https://thequbitreport.com/2026/12/25/",
         "category": "quantum",
-        "image": "https://news21.cz/assets/og/art-quantum-2026-12-24-companies-1-en.jpg"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Quantum Zeitgeist",
-        "summary": "Researchers proposed explicit circuits for encoding the Fermi–Hubbard model whose depth scales logarithmically with the number of sites, using a proportional number of qubits. The claimed scaling assumes all-to-all qubit connectivity and parallel gates, conditions that may not hold on actual hardware.",
-        "title": "Shorter circuits could speed up simulation of the Fermi-Hubbard model",
-        "url": "https://quantumzeitgeist.com/logarithmic-depth-block-encoding-fermi-hubbard-simulations/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/logarithmic-depth-block-encoding-could-speed-up-quantum-simulations-1200x630.png"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Quantum Zeitgeist",
-        "summary": "A theoretical construction from researchers including teams at Tsinghua University and the University of Chicago describes quantum low-density parity-check codes supporting many independently addressable transversal phase gates. The result is a mathematical proposal; translating it into a practical hardware design remains open.",
-        "title": "Efficient quantum codes can run many phase gates at once, theorists show",
-        "url": "https://quantumzeitgeist.com/quantum-codes-linear-transversal-phase-gates-scalability/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/efficient-quantum-codes-can-run-many-phase-gates-1200x630.webp"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Quantum Zeitgeist",
-        "summary": "MIT and collaborating researchers reported reading a single atom’s quantum state without directly shining light on it, using coupled light–matter waves. The approach could be relevant to neutral-atom readout, but has not yet been integrated into a working quantum computer.",
-        "title": "Atom’s quantum state read without shining light on it",
-        "url": "https://quantumzeitgeist.com/synced-light-matter-waves-mit-quantum/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/mit-physicists-quantum-effects-synced-light-1200x630.jpg"
+        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/X-TQR-Logo-Large-Black-BG-50p.png"
       }
     ]
   }
