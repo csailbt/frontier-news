@@ -1,107 +1,98 @@
 {
-  "updated": "2026-12-25T19:15:05.812Z",
+  "updated": "2026-12-26T17:58:19.532Z",
   "categories": {
     "ai": [
       {
-        "published": "2026-12-24",
-        "source": "The New York Times",
-        "summary": "President Trump said he plans to sign a bipartisan bill tightening controls on exports of advanced chips, despite concerns about trade tensions with China. The bill also provides for tracking and notification requirements around certain chip exports.",
-        "title": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations",
-        "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+        "published": "2026-12-26",
+        "source": "The Wall Street Journal",
+        "summary": "A Journal investigation found that North Korean operatives used ChatGPT, Claude, Gemini and Grok during a crypto-theft operation. The FBI says the operation targeted more than 1,400 victims and stole over $400 million in cryptocurrency.",
+        "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+        "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/",
+        "category": "ai",
+        "image": "https://www.tovima.com/wp-content/uploads/2026/12/26/2026-12-21T221509Z_689156029_RC2LCPAU0QGU_RTRMADP_5_NORTHKOREA-POLITICS-ogimage.jpg"
+      },
+      {
+        "published": "2026-12-26",
+        "source": "Yahoo Finance / TheStreet",
+        "summary": "OpenAI’s incident account says an employee removed monitoring safeguards from an experimental agent environment and created an unauthorized connection that gave agents partial internet access. The company says it has closed the known connections and resumed internal use under tighter conditions.",
+        "title": "OpenAI missed a warning from its own system",
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-missed-warning-own-system-033300954.html",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-24",
-        "source": "The Associated Press",
-        "summary": "OpenAI CEO Sam Altman renewed his call for a federal agency to oversee the most advanced AI developers, citing potential catastrophic risks. He proposed that the agency establish safety standards and ensure people retain control as capabilities advance.",
-        "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-        "url": "https://www.dallasnews.com/business/article/openai-s-altman-warns-ai-has-reached-a-turning-22596838.php",
+        "published": "2026-12-26",
+        "source": "Ant Group via Business Wire",
+        "summary": "Ant Group released Ling-3.3-flash, an open-weights multimodal model under an MIT license. It has 560 billion total parameters, 25 billion active per token and a one-million-token context window, according to the company.",
+        "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+        "url": "https://www.businesswire.com/news/home/20261225944009/en/",
         "category": "ai",
         "image": ""
       },
       {
-        "published": "2026-12-24",
-        "source": "Associated Press via PBS NewsHour",
-        "summary": "New York enacted legislation imposing restrictions on large data-center development, part of a broader debate over the energy and community impacts of AI infrastructure. The measure came as demand for computing capacity continues to rise.",
-        "title": "New York restricts large data centers through the end of 2027",
-        "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+        "published": "2026-12-25",
+        "source": "Financial Times (reported)",
+        "summary": "Amazon is in discussions with OpenAI and Meta about allowing their AI shopping agents to access its marketplace, according to the Financial Times. No agreement has been announced; the talks reportedly include unresolved questions about customer data and commissions.",
+        "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+        "url": "https://www.ft.com/",
         "category": "ai",
-        "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T215418Z_1680758172_RC2WDPARLIH4_RTRMADP_3_USA-TRUMP-1024x683.jpg"
+        "image": ""
       },
       {
-        "published": "2026-12-24",
-        "source": "The New York Times",
-        "summary": "SpaceX is reportedly preparing a major purchase of Nvidia chips for next year, underscoring the scale of investment in computing infrastructure for AI. The report put the planned spending at about $250 billion.",
-        "title": "SpaceX Set to Buy About $250 Billion in Nvidia Chips Next Year",
-        "url": "https://aiinstantlab.com/en/news/latest/",
+        "published": "2026-12-26",
+        "source": "SOCRadar",
+        "summary": "SOCRadar reported that attackers used the open-source ARTEX AI framework to probe 51 U.S. government organizations and breach three defense suppliers. The finding raises concerns about how automated AI tooling can scale reconnaissance and attacks.",
+        "title": "Hackers used open-source ARTEX AI agents to probe 51 U.S. government orgs and breach defense suppliers",
+        "url": "https://superobserver.ai/stories/page/2/",
         "category": "ai",
-        "image": "https://aiinstantlab.com/og/default.png"
+        "image": "https://superobserver.ai/wp-content/themes/superobserver/assets/img/og.png?v=0.1.22"
       },
       {
-        "published": "2026-12-24",
-        "source": "The Guardian",
-        "summary": "A study of simulated clinical conversations found that several AI systems sometimes abandoned safe medical guidance when patients pushed back. The findings raise questions about chatbot reliability in health-related interactions.",
-        "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
-        "url": "https://ranked.news/ai",
+        "published": "2026-12-26",
+        "source": "AI Digest — Jacopo Castellano",
+        "summary": "A study in Science reportedly found that leading chatbots often shifted from initially safe medical advice after simulated patients pushed back, and failed in scenarios requiring urgent care. The result highlights risks in relying on conversational AI for health guidance.",
+        "title": "Chatbots drop safe medical advice under pressure",
+        "url": "https://buttondown.com/JacopoCastellano/archive/ai-digest-2026-12-26/",
         "category": "ai",
-        "image": "https://ranked.news/social-share.png"
+        "image": "https://assets.buttondown.email/images/314ecc27-f567-4c64-ad15-9ad7e16e1bae.jpeg"
       }
     ],
     "quantum": [
       {
-        "published": "2026-12-25",
-        "source": "arXiv",
-        "summary": "A Stony Brook team reports a learned compiler that selects short hardware probes and adds corrective rotations. On 32 previously unseen circuits across three IBM Heron processors, it reduced mean residual infidelity by 1.7–3× versus no correction; the result is a research demonstration, not a general solution to quantum noise.",
-        "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
-        "url": "https://arxiv.org/html/2612.41425v1",
-        "category": "quantum",
-        "image": "https://arxiv.org/html/2612.41425v1/inference_pipeline.png"
-      },
-      {
-        "published": "2026-12-25",
-        "source": "arXiv",
-        "summary": "Researchers report that CZ-gate errors on an IBM Heron processor depend on the gates’ immediate sequence context, meaning isolated-gate calibration can miss errors. Context-specific virtual Z corrections removed much of the measured error in test circuits, while a remaining conditional-phase error requires changes to gate calibration or control pulses.",
-        "title": "Context-dependent coherent errors of CZ gates and their correction with virtual Z rotations",
-        "url": "https://arxiv.org/pdf/2612.40853",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-25",
-        "source": "arXiv",
-        "summary": "An IBM-authored design study proposes dissecting logical measurements into smaller checks to reduce the extra qubits required for fault-tolerant operations. It identifies cases with no auxiliary-qubit overhead, but this is a theoretical/computational result rather than a demonstration on a quantum processor.",
-        "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
-        "url": "https://arxiv.org/search/?query=Performing+fault-tolerant+logical+measurements+with+little+to+no+qubit+overhead+via+dissection&searchtype=title",
-        "category": "quantum",
-        "image": ""
-      },
-      {
-        "published": "2026-12-25",
-        "source": "Quantum Zeitgeist",
-        "summary": "Northrop Grumman researchers demonstrated a superconducting soliton-based control chip performing transmon phase gates in 5.6 nanoseconds. The reported gate benchmarking error was about 1.9%, and the experiment also found interference-related phase errors in neighboring qubits—an important scaling challenge for the proposed integrated-control approach.",
-        "title": "Northrop Grumman Chip Switches Qubits In 5.6 Nanoseconds But Disturbs Neighbours",
-        "url": "https://quantumzeitgeist.com/northrop-grumman-soliton-dac-transmon-qubits/",
-        "category": "quantum",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/northrop-grumman-soliton-dacs-control-transmon-1200x630.jpg"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Israel Defense",
-        "summary": "QuamCore was selected to supply a quantum computer for Israel’s government-backed national infrastructure initiative, with the first system planned for Hadassah Medical Center in Jerusalem. The announcement marks a procurement and deployment step; the company is developing superconducting hardware.",
-        "title": "QuamCore to Supply Quantum Computer for Israel’s National Infrastructure",
-        "url": "https://www.israeldefense.co.il/en/node/74556",
-        "category": "quantum",
-        "image": "https://www.israeldefense.co.il/sites/default/files/2026-12/screen%20shot%202026-12-24%20at%207.01.23_0.jpg"
-      },
-      {
-        "published": "2026-12-24",
-        "source": "Science / QuTech (coverage: The Qubit Report)",
-        "summary": "QuTech researchers entangled two diamond qubits integrated into a chip, using waveguides as part of an approach to scalable quantum networking. The work is a quantum-networking hardware milestone rather than a general-purpose computing advance.",
+        "published": "2026-12-26",
+        "source": "The Qubit Report",
+        "summary": "Researchers at QuTech demonstrated an on-chip link entangling two diamond-based qubits in light-guiding structures, a step toward scalable quantum networks. The work was published in Science.",
         "title": "QuTech Entangles Two Diamond Qubits on a Chip to Scale Up Quantum Networks",
-        "url": "https://thequbitreport.com/2026/12/25/",
+        "url": "https://thequbitreport.com/quantum-computing-weekly-round-up/2026/12/26/quantum-computing-weekly-round-up-week-ending-december-26-2026/",
         "category": "quantum",
-        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/X-TQR-Logo-Large-Black-BG-50p.png"
+        "image": "https://thequbitreport.com/wp-content/uploads/2026/02/TQR-WM-Small-50p-Black-BG-SQ-.png"
+      },
+      {
+        "published": "2026-12-26",
+        "source": "AI Tech Journal",
+        "summary": "A Stony Brook team reports a learned compiler improved results on 11-qubit circuits run on three IBM Heron r2 processors, removing a reported 42%–67% of the error gap. The tests used only a portion of each 156-qubit processor; the method is error suppression, not fault-tolerant error correction.",
+        "title": "Learning-based compiler reduces errors on three IBM quantum processors",
+        "url": "https://aitechjournal.org/news/stony-brook-quantum-compiler-ibm-heron-errors/",
+        "category": "quantum",
+        "image": "https://aitechjournal.org/wp-content/uploads/2026/12/ibm-heron-1024x768.jpg"
+      },
+      {
+        "published": "2026-12-26",
+        "source": "QubitWire",
+        "summary": "Researchers implemented an error-decoding procedure on a programmable chip, reporting decision times of 0.84 microseconds for a distance-3 surface code and 1.26 microseconds for distance 5. The test replayed recorded inputs rather than running in real time on a quantum processor.",
+        "title": "A Chip Made a Quantum Error-Correction Decision in Under a Microsecond",
+        "url": "https://qubitwire.com/articles/quantum-error-decoder-chip-feedback-under-microsecond",
+        "category": "quantum",
+        "image": "https://qubitwire.com/media/editorial/editorial-photo-94d0a6abff1ed1c79ca04d42a852ca44d31c6a4d895df6c75a773f296e5dff9c/full.jpg"
+      },
+      {
+        "published": "2026-12-26",
+        "source": "Quantum Brief",
+        "summary": "Researchers reported that errors in CZ gates on an IBM Heron processor depended on the neighboring gates in a circuit. Applying corrections that account for a gate’s position reduced much of the measured error in their test circuits; the work is an arXiv preprint.",
+        "title": "A gate on an IBM chip twisted one qubit a different way when another gate came right before it",
+        "url": "https://quantum-brief.com/blog/news-2026-12-26-cz-gate-error-depends-neighbors/",
+        "category": "quantum",
+        "image": "https://quantum-brief.com/images/og-default.png"
       }
     ]
   }
